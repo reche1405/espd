@@ -32,14 +32,14 @@ def create_app():
     app.config['MAIL_USE_SSL'] = os.environ.get('MAIL_USE_SSL') in ['True', 'true', '1', 1]
     app.config['MAIL_USERNAME'] = os.environ.get('MAIL_USERNAME')
     app.config['MAIL_PASSWORD'] = os.environ.get('MAIL_PASSWORD')
-    app.config['MAIL_DEFAULT_SENDER'] = os.environ.get('MAIL_DEFAULT_SENDER', 'info@therokgroup.co.uk')
+    app.config['MAIL_DEFAULT_SENDER'] = os.environ.get('MAIL_DEFAULT_SENDER', 'info@eastsussexpropertydevelopments.co.uk')
     app.config['INBOUND_MAIL'] = os.environ.get('INBOUND_MAIL')
     app.config['MAIL_DEBUG'] = True
     app_env = os.environ.get('FLASK_ENV')
     if app_env is None:
         app_env = 'production'
     app.config['FLASK_ENV'] = app_env
-
+    print("The debug mode should be: " + app.config['FLASK_ENV'])
     app.config['CACHE_TYPE'] = 'SimpleCache'
     app.config['CACHE_DEFAULT_TIMEOUT'] = 86400 # Cache for 24 hours by default
 

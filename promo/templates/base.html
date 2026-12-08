@@ -27,15 +27,15 @@
     {% elif article %}
     <title>{{ article.title }}</title>
     <meta name="description" content="{{ article.short_desc }}">
-    <meta name="keywords" content="ROK Blog, {{article.title}}">
+    <meta name="keywords" content="ESPD Blog, {{article.title}}">
     {% elif location %}
     <title>{{  location.title }}</title>
     <meta name="description" content="{{ location.short_desc }}">
-    <meta name="keywords" content="{{ ' ROK Group, ' + location.area.title + ', ' + location.title }}">
+    <meta name="keywords" content="{{ ' ESPD, ' + location.area.title + ', ' + location.title }}">
         {% elif policy %}
     <title>{{ policy.title }}</title>
-    <meta name="description" content="The ROK Group -{{ policy.title }}">
-    <meta name="keywords" content="ROK Group, {{ policy.title }}">
+    <meta name="description" content="East Sussex Property Developments -{{ policy.title }}">
+    <meta name="keywords" content="ESPD, {{ policy.title }}">
 
     {% endif %}
     
@@ -64,7 +64,10 @@
       {% endif %}
     {% endwith %}
     {% block hero %} {% endblock hero %}
+    {% block breadcrumbs %}
+    
     {% include "breadcrumbs.html" %}
+    {% endblock breadcrumbs %}
     
     {% block main %} {% endblock main %}
 

@@ -105,8 +105,10 @@ def hello_rok():
     lists = List.get_for_tags(['why-rok', 'home-hero'])
     if not lists:
         return abort(404)
+    projects = Project.get_featured()
+   
     context = {
-        'projects' : Project.get_featured(),
+        'projects' : projects,
         'services' : Service.get_home(),
         'areas' : Area.get_home(),
         'page' : Page.get_by_tag('Home'),
@@ -156,7 +158,7 @@ def service_location(s_slug, l_slug):
 def project_list():
     page_no = request.args.get('page')
     page_no = 1 if page_no is  None else int(page_no)
-    per_page = 9
+    per_page = 3
     project_count = max(1, Project.count())
     print(f"Project Count: {project_count}")
     _page_count = project_count / per_page
@@ -347,7 +349,7 @@ def policy(slug):
 
 @main_bp.route("/sitemap.txt")
 def sitemap():
-    base_url = "https://therokgroup.co.uk"
+    base_url = "https://eastsussexpropertydevelopments.co.uk"
     urls = [
         base_url,
         create_url(base_url, 'services'),
@@ -390,7 +392,7 @@ def robots():
     content_str = """User-aagent: *
 Disallow: /admin/
 Disallow: /login/
-Sitemap: https://therokgroup.co.uk/sitemap.txt
+Sitemap: https://eastsussexpropertydevelopments.co.uk/sitemap.txt
 """
     return Response(content_str, mimetype="text/plain")
    

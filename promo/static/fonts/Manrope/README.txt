@@ -1,4 +1,4 @@
-Manrope Variable Font
+Inter Font
 =====================
 
 This download contains Manrope as both a variable font and static fonts.

@@ -31,6 +31,7 @@ class Project(db.Model):
     tag = db.Column(db.Enum(ProjectTag), default=ProjectTag.LRG, nullable=False )
     location_id = db.Column(db.Integer, db.ForeignKey('locations.id'), nullable=False)
     location = db.relationship('Location', backref=db.backref('projects', lazy=True))
+    completed_at = db.Column(db.Date, nullable=True)
 
     services = db.relationship(
         'Service', 

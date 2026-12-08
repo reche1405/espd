@@ -21,7 +21,7 @@ jobs:
         key: ${{ secrets.VPS_SSH_KEY }}
         port: 22
         script: |
-          cd /home/rokgroup/therokgroup
+          cd /var/www/espd
           
           # Pull latest code
           git pull origin main
@@ -31,4 +31,4 @@ jobs:
           pip install -r requirements.txt
           
           # Restart the service to apply changes
-          sudo systemctl restart flaskapp
+          systemctl restart esdp

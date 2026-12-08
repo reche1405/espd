@@ -4,6 +4,7 @@ class Category(db.Model):
     __tablename__ = "categories"
     id = db.Column(db.Integer, primary_key=True)
     title = db.Column(db.String(255), unique=True, nullable=False )
+    description = db.Column(db.Text, nullable=True)
 
     def __repr__(self):
         return self.title
@@ -22,6 +23,7 @@ class Service(db.Model):
     __tablename__ = 'services'
     id = db.Column(db.Integer, primary_key=True)
     title = db.Column(db.String(255), unique=True, nullable=False )
+    trade_title = db.Column(db.String(255), unique=True, nullable=False )
     short_desc = db.Column(db.String(500), nullable=False)
     desc = db.Column(db.Text, nullable=False)
     svg = db.Column(db.Text, nullable=True)

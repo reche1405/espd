@@ -18,26 +18,42 @@ def seed_database():
     
     cat_data = [
         {
+            "title" : "Foundational",
+            "description" : (
+                "We clear sites, offer premium plumbing and elecrical work so projects can hit the ground running."
+                "Our foundational services are provided in isolation or incorporated in wider projects. "
+            )
+        },
+        {
             "title" : "Structural",
+            "description" : (
+                "We offer a full range of structural services, ideal for a wide variety of properties."
+                "ESPD specializes in both ground-up developments and renovations, with an unparralelled attention to detail."
+            )
         },
         {
             "title" : "Decorative",
+            "description" : (
+                "We offer a full range of structural services, ideal for a wide variety of properties."
+                "ESPD specializes in both ground-up developments and renovations, with an unparralelled attention to detail."
+            )
 
         }
     ]
     
     services_data = [
         {
-            "title": "Groundworks & Excavation",
+            "title": "Groundworks",
+            "trade_title" : "Excavators",
             "category_id" : 1,
-            "slug": "groundworks-and-excavation",
+            "slug": "groundworks",
             "short_desc": "We engineer stable structural baselines, executing deep excavations and pouring reinforced foundations to eliminate future settlement risks.",
             "desc": (
                 "Set the fundamental parameters of your structure with our high-intensity groundworks and concrete division. "
                 "We execute deep topographical excavations, install complex subsurface drainage paths, construct robust earth-retaining walls, and pour steel-reinforced concrete ground beams. "
                 "Our engineers focus entirely on geotechnically sound preparation to eliminate future settlement risks."
             ),
-            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-pickaxe-icon lucide-pickaxe"><path d="m14 13-8.381 8.38a1 1 0 0 1-3.001-3L11 9.999"/><path d="M15.973 4.027A13 13 0 0 0 5.902 2.373c-1.398.342-1.092 2.158.277 2.601a19.9 19.9 0 0 1 5.822 3.024"/><path d="M16.001 11.999a19.9 19.9 0 0 1 3.024 5.824c.444 1.369 2.26 1.676 2.603.278A13 13 0 0 0 20 8.069"/><path d="M18.352 3.352a1.205 1.205 0 0 0-1.704 0l-5.296 5.296a1.205 1.205 0 0 0 0 1.704l2.296 2.296a1.205 1.205 0 0 0 1.704 0l5.296-5.296a1.205 1.205 0 0 0 0-1.704z"/></svg>',
+            "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="Icons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><path d="M18,22H6c-2.2,0-4,1.8-4,4s1.8,4,4,4h12c2.2,0,4-1.8,4-4S20.2,22,18,22z M7.9,26.4c0,0.1-0.1,0.2-0.2,0.3 C7.5,26.9,7.3,27,7,27c-0.1,0-0.1,0-0.2,0c-0.1,0-0.1,0-0.2-0.1c-0.1,0-0.1-0.1-0.2-0.1c0,0-0.1-0.1-0.1-0.1 c-0.1-0.1-0.2-0.2-0.2-0.3C6,26.3,6,26.1,6,26c0-0.3,0.1-0.5,0.3-0.7c0,0,0.1-0.1,0.1-0.1c0.1,0,0.1-0.1,0.2-0.1 c0.1,0,0.1,0,0.2-0.1c0.3-0.1,0.7,0,0.9,0.3C7.9,25.5,8,25.7,8,26C8,26.1,8,26.3,7.9,26.4z M12.9,26.4c0,0.1-0.1,0.2-0.2,0.3 c0,0-0.1,0.1-0.2,0.1c0,0-0.1,0.1-0.2,0.1c-0.1,0-0.1,0-0.2,0.1c-0.1,0-0.1,0-0.2,0c-0.3,0-0.5-0.1-0.7-0.3 c-0.1-0.1-0.2-0.2-0.2-0.3c0-0.1-0.1-0.3-0.1-0.4c0-0.3,0.1-0.5,0.3-0.7c0.2-0.2,0.6-0.3,0.9-0.3c0.1,0,0.1,0,0.2,0.1 c0.1,0,0.1,0.1,0.2,0.1c0.1,0,0.1,0.1,0.2,0.1c0,0,0.1,0.1,0.1,0.1c0,0.1,0.1,0.1,0.1,0.2c0,0.1,0,0.1,0.1,0.2c0,0.1,0,0.1,0,0.2 C13,26.1,13,26.3,12.9,26.4z M17.7,26.7c0,0-0.1,0.1-0.2,0.1c0,0-0.1,0.1-0.2,0.1c-0.1,0-0.1,0-0.2,0.1c-0.1,0-0.1,0-0.2,0 c-0.1,0-0.1,0-0.2,0c-0.1,0-0.1,0-0.2-0.1c-0.1,0-0.1-0.1-0.2-0.1c0,0-0.1-0.1-0.1-0.1C16.1,26.5,16,26.3,16,26c0-0.1,0-0.1,0-0.2 c0-0.1,0-0.1,0.1-0.2c0-0.1,0-0.1,0.1-0.2c0-0.1,0.1-0.1,0.1-0.1c0,0,0.1-0.1,0.1-0.1c0.1,0,0.1-0.1,0.2-0.1c0.1,0,0.1,0,0.2-0.1 c0.1,0,0.3,0,0.4,0c0.1,0,0.1,0,0.2,0.1c0.1,0,0.1,0.1,0.2,0.1c0.1,0,0.1,0.1,0.2,0.1c0,0,0.1,0.1,0.1,0.1c0,0.1,0.1,0.1,0.1,0.2 c0,0.1,0,0.1,0.1,0.2c0,0.1,0,0.1,0,0.2C18,26.3,17.9,26.5,17.7,26.7z"/><path d="M30,14c0-0.1,0-0.2-0.1-0.3c0,0,0,0,0,0l-5-11C24.7,2.2,24.4,2,24,2h-3c0,0,0,0,0,0h-4c-0.2,0-0.3,0-0.5,0.1 c0,0-0.1,0-0.1,0.1c0,0,0,0,0,0v0c-0.1,0.1-0.2,0.1-0.2,0.2l-6,8c0,0.1-0.1,0.1-0.1,0.2c0,0,0,0,0,0.1c0,0.1-0.1,0.2-0.1,0.3 c0,0,0,0,0,0v4H8c-2.8,0-5,2.2-5,5c0,0.6,0.4,1,1,1h15c0.6,0,1-0.4,1-1v-4c0-0.1,0-0.2-0.1-0.4c0,0,0-0.1-0.1-0.1 c0-0.1,0-0.1-0.1-0.2l-3.7-4.6L17.8,4h2.6L25,14.1l-2,0.6V14c0-0.6-0.4-1-1-1s-1,0.4-1,1v2c0,0,0,0,0,0.1c0,0.1,0,0.1,0,0.2 c0,0.1,0.1,0.2,0.1,0.3c0,0,0,0.1,0,0.1l1.1,1.7c0.7,1.1,2,1.8,3.3,1.8c1.9,0,3.5-1.3,3.9-3.2l0.5-2.6C30,14.1,30,14.1,30,14 C30,14,30,14,30,14z M12,12h2.5l2.4,3h-0.4c-0.8,0-1.6-0.5-2-1.4c-0.2-0.4-0.5-0.6-0.9-0.6H12V12z M14.8,7.6L14.2,10H13L14.8,7.6z  M22.6,4h0.8l4.3,9.4l-0.7,0.2L22.6,4z"/></svg>',
             "benefits_list": [
                 "Provides an unyielding, geotechnically verified structural footprint.",
                 "Diverts destructive surface stormwater safely away from foundations.",
@@ -48,7 +64,8 @@ def seed_database():
         },
         {
             "title": "Bricklaying",
-            "category_id" : 1,
+            "trade_title" : "Bricklayers",
+            "category_id" : 2,
             "slug": "bricklaying",
             "short_desc": "We build high-capacity load-bearing envelopes and hand-dress premium facades to secure the physical durability of your building asset.",
             "desc": (
@@ -56,7 +73,7 @@ def seed_database():
                 "We construct load-bearing exterior brick envelopes, internal blockwork acoustic partitions, retaining earth walls, and elegant natural stone features. "
                 "Our bricklayers focus heavily on meticulous alignment, structurally verified mortar mixes, and seamless historical pointing matching."
             ),
-            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cuboid-icon lucide-cuboid"><path d="M10 22v-8"/><path d="M2.336 8.89 10 14l11.715-7.029"/><path d="M22 14a2 2 0 0 1-.971 1.715l-10 6a2 2 0 0 1-2.138-.05l-6-4A2 2 0 0 1 2 16v-6a2 2 0 0 1 .971-1.715l10-6a2 2 0 0 1 2.138.05l6 4A2 2 0 0 1 22 8z"/></svg>',
+            "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="bricklaying-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><g><path d="M9,19v-4c0-0.6-0.4-1-1-1H1c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h7C8.6,20,9,19.6,9,19z"/><path d="M31,14h-7c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h7c0.6,0,1-0.4,1-1v-4C32,14.4,31.6,14,31,14z"/><path d="M12,14c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h8c0.6,0,1-0.4,1-1v-4c0-0.6-0.4-1-1-1H12z"/><path d="M6,12h8c0.6,0,1-0.4,1-1V7c0-0.6-0.4-1-1-1H6C5.4,6,5,6.4,5,7v4C5,11.6,5.4,12,6,12z"/><path d="M18,12h8c0.6,0,1-0.4,1-1V7c0-0.6-0.4-1-1-1h-8c-0.6,0-1,0.4-1,1v4C17,11.6,17.4,12,18,12z"/><path d="M14,22H6c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h8c0.6,0,1-0.4,1-1v-4C15,22.4,14.6,22,14,22z"/><path d="M26,22h-8c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h8c0.6,0,1-0.4,1-1v-4C27,22.4,26.6,22,26,22z"/></g></svg>',
             "benefits_list": [
                 "Maximum load-bearing capacities for multi-story additions.",
                 "Outstanding built-in fire-resistance characteristics.",
@@ -67,7 +84,8 @@ def seed_database():
         },
         {
             "title": "Carpentry",
-            "category_id" : 1,
+            "trade_title" : "Carpenters",
+            "category_id" : 2,
             "slug": "carpentry",
             "short_desc": "We erect precision structural timber frameworks, configure complex heavy formwork, and install bespoke millwork to optimize internal space layouts.",
             "desc": (
@@ -75,7 +93,7 @@ def seed_database():
                 "We execute first-fix roofing frameworks, heavy concrete shuttering formwork, and precise window/door installations. "
                 "Our joiners also craft premium second-fix details including skirting, bespoke fitted cabinetry, and high-end millwork pieces."
             ),
-            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-fence-icon lucide-fence"><path d="M4 3 2 5v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M6 8h4"/><path d="M6 18h4"/><path d="m12 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/><path d="M14 8h4"/><path d="M14 18h4"/><path d="m20 3-2 2v15c0 .6.4 1 1 1h2c.6 0 1-.4 1-1V5Z"/></svg>',
+            "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32" xml:space="preserve"><path d="M31,22.9h-1.9c0.3-2.1,0.3-4.1-0.1-6.1c-0.1-0.3-0.3-0.6-0.6-0.7c-0.3-0.1-0.6-0.1-0.9,0l-0.6,0.4c-0.7-1.9-1.8-3.7-3.2-5.2 c-0.2-0.2-0.5-0.4-0.8-0.3c-0.3,0-0.6,0.2-0.8,0.5l-0.4,0.6c-1.6-1.3-3.4-2.3-5.4-3C16,9,15.7,9.1,15.4,9.3C15.2,9.5,15,9.8,15,10.1 v0.7c-2.1-0.3-4.1-0.3-6.1,0.1c-0.3,0.1-0.6,0.3-0.7,0.6s-0.1,0.6,0,0.9l0.4,0.6c-1.9,0.7-3.7,1.8-5.2,3.2C3.1,16.5,3,16.8,3,17.1 c0,0.3,0.2,0.6,0.5,0.8l0.6,0.4c-1.2,1.4-2,3-2.7,4.7H1c-0.6,0-1,0.4-1,1s0.4,1,1,1h1.2h5.8h16.2h3.8H31c0.6,0,1-0.4,1-1 S31.6,22.9,31,22.9z M19,22.9c0-1.6-1.3-2.9-3-2.9s-3,1.3-3,2.9H7c0.5-4.5,4.4-8.1,9-8.1s8.5,3.5,9,8.1H19z"/></svg>',
             "benefits_list": [
                 "Structural precision for perfectly plumb walls and roofs.",
                 "Bespoke, custom-tailored storage and design layout options.",
@@ -86,7 +104,8 @@ def seed_database():
         },
         {
             "title": "Roofing",
-            "category_id" : 1,
+            "trade_title" : "Roofers",
+            "category_id" : 2,
             "slug": "roofing",
             "short_desc": "We seal the entire building envelope against harsh elements, deploying multi-layer waterproofing barriers to eliminate water damage vectors.",
             "desc": (
@@ -94,7 +113,7 @@ def seed_database():
                 "We specialize in full structural roof installations, localized leak repairs, tile replacements, flat-roof GRP systems, and advanced below-grade basement tanking. "
                 "Our team deploys cutting-edge weather protection wrappers and liquid membranes to keep your entire asset completely dry."
             ),
-            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-right-icon lucide-triangle-right"><path d="M22 18a2 2 0 0 1-2 2H3c-1.1 0-1.3-.6-.4-1.3L20.4 4.3c.9-.7 1.6-.4 1.6.7Z"/></svg>',
+            "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><g><path d="M29,19h-4.5c-0.3,0-0.5-0.1-0.7-0.3L16,10.5l-7.8,8.2C8,18.9,7.8,19,7.5,19H3c-0.4,0-0.8-0.2-0.9-0.6 C1.9,18,2,17.6,2.3,17.3l13-14c0.4-0.4,1.1-0.4,1.5,0l13,14c0.3,0.3,0.3,0.7,0.2,1.1C29.8,18.8,29.4,19,29,19z"/></g><path d="M24.5,21c-0.8,0-1.6-0.3-2.2-0.9L16,13.4l-6.3,6.7C9.1,20.7,8.3,21,7.5,21H6v7c0,0.6,0.4,1,1,1h18c0.6,0,1-0.4,1-1v-7H24.5z"/></svg>',
             "benefits_list": [
                 "Guarantees total weatherproofing against harsh elements.",
                 "Prevents expensive timber rot and internal structural damage.",
@@ -105,7 +124,8 @@ def seed_database():
         },
         {
             "title": "Drywall & Partitioning",
-            "category_id" : 1,
+            "trade_title" : "Drywall installers",
+            "category_id" : 2,
             "slug": "drywall-and-partitioning",
             "short_desc": "We isolate internal thermal and acoustic pathways, assembling specialized fire-rated partitions to maximize room-to-room containment.",
             "desc": (
@@ -123,16 +143,17 @@ def seed_database():
             ]
         },
         {
-            "title": "Plastering & Rendering",
-            "category_id" : 1,
-            "slug": "plastering-and-rendering",
+            "title": "Plastering",
+            "trade_title" : "Plasterers",
+            "category_id" : 2,
+            "slug": "plastering",
             "short_desc": "We flatten and restore damaged structural substrates, applying crisp skim coats and external render to establish ideal paint-ready surfaces.",
             "desc": (
                 "Achieve flat, flawless, and highly durable surfaces with our professional plastering and rendering services. "
                 "We handle premium internal skimming, crisp dry-lining installations, and intensive surface restorations. "
                 "For exterior envelopes, our high-grade rendering shields your masonry from weather damage while modernizing your property's exterior aesthetic."
             ),
-            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rectangle-horizontal-icon lucide-rectangle-horizontal"><rect width="20" height="12" x="2" y="6" rx="2"/></svg>',
+            "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><path d="M28.4,3.6c-0.7-0.7-1.6-0.9-2.5-0.8h0l-14,2.7C10.6,5.8,9.6,6.7,9.2,8c-0.4,1.2-0.1,2.5,0.8,3.4l4.6,4.6l-0.9,0.9l-0.8-0.8 c-0.4-0.4-1-0.4-1.4-0.1l-7.6,6.4c-0.9,0.7-1.4,1.8-1.4,2.9c0,1.1,0.4,2.2,1.2,3c0.8,0.8,1.8,1.2,2.9,1.2c0.1,0,0.1,0,0.2,0 c1.1,0,2.2-0.6,2.9-1.4l6.4-7.6c0.3-0.4,0.3-1-0.1-1.4l-0.8-0.8l0.9-0.9l4.6,4.6c0.7,0.7,1.5,1,2.4,1c0.3,0,0.7-0.1,1-0.2 c1.2-0.4,2.2-1.4,2.4-2.7l2.7-14C29.3,5.2,29,4.3,28.4,3.6z"/></svg>',
             "benefits_list": [
                 "Creates perfectly smooth surfaces for seamless painting.",
                 "Greatly improves property insulation and thermal efficiency.",
@@ -142,16 +163,17 @@ def seed_database():
             ]
         },
         {
-            "title": "Electrical & Mechanical Engineering",
+            "title": "Electrical Work",
+            "trade_title" : "Electricians",
             "category_id" : 1,
-            "slug": "electrical-and-mechanical-engineering",
+            "slug": "electrical-work",
             "short_desc": "We eliminate power and gas hazards, implementing fully certified rewires, modern consumer units, and energy-efficient heating networks.",
             "desc": (
                 "Our certified electrical and mechanical services provide complete safety, compliance, and modern functionality for your property infrastructure. "
                 "We handle everything from full house rewires and consumer unit upgrades to high-efficiency boiler installations and complex central heating layouts. "
                 "Every job is strictly tested and certified to adhere to current safety and building regulations."
             ),
-            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-cable-icon lucide-cable"><path d="M17 19a1 1 0 0 1-1-1v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2a1 1 0 0 1-1 1z"/><path d="M17 21v-2"/><path d="M19 14V6.5a1 1 0 0 0-7 0v11a1 1 0 0 1-7 0V10"/><path d="M21 21v-2"/><path d="M3 5V3"/><path d="M4 10a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2z"/><path d="M7 5V3"/></svg>',
+            "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"> <path d="M29.7,17.3l-13-14c-0.4-0.4-1.1-0.4-1.5,0l-13,14C2,17.6,1.9,18,2.1,18.4C2.2,18.8,2.6,19,3,19h3v9c0,0.6,0.4,1,1,1h7 c0.6,0,1-0.4,1-1s-0.4-1-1-1H8v-8.2c0.1,0,0.2-0.1,0.2-0.2l7.8-8.2l7.8,8.2c0.1,0.1,0.1,0.1,0.2,0.2V27h-5c-1.1,0-2-0.9-2-2 c0,0,0-0.1,0-0.1c1.7-0.4,3-2,3-3.9v-3c0-0.6-0.4-1-1-1v-2c0-0.6-0.4-1-1-1s-1,0.4-1,1v2h-2v-2c0-0.6-0.4-1-1-1s-1,0.4-1,1v2	c-0.6,0-1,0.4-1,1v3c0,1.9,1.3,3.4,3,3.9c0,0,0,0.1,0,0.1c0,2.2,1.8,4,4,4h6c0.6,0,1-0.4,1-1v-9h3c0.4,0,0.8-0.2,0.9-0.6 C30.1,18,30,17.6,29.7,17.3z"/></svg>',
             "benefits_list": [
                 "Full regulatory compliance and safety certification.",
                 "Eliminates dangerous fire, electrical shock, and leak hazards.",
@@ -161,16 +183,39 @@ def seed_database():
             ]
         },
         {
-            "title": "Glazing & Storefront Facades",
+                    "title": "Plumbing",
+                    "trade_title" : "Plumbers",
+                    "category_id" : 1,
+                    "slug": "plumbing",
+                    "short_desc": "We eliminate power and gas hazards, implementing fully certified rewires, modern consumer units, and energy-efficient heating networks.",
+                    "desc": (
+                        "Our certified electrical and mechanical services provide complete safety, compliance, and modern functionality for your property infrastructure. "
+                        "We handle everything from full house rewires and consumer unit upgrades to high-efficiency boiler installations and complex central heating layouts. "
+                        "Every job is strictly tested and certified to adhere to current safety and building regulations."
+                    ),
+                    "svg" : '<svg fill="currentColor" width="24px" height="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g> <path d="M18.8,25c-0.5,0.5-0.8,1.2-0.8,2v2c0,0.6,0.4,1,1,1h10c0.6,0,1-0.4,1-1v-2c0-0.8-0.3-1.5-0.8-2H18.8z"></path> <path d="M13.2,7C13.7,6.5,14,5.8,14,5V3c0-0.6-0.4-1-1-1H3C2.4,2,2,2.4,2,3v2c0,0.8,0.3,1.5,0.8,2H13.2z"></path> <path d="M18.7,20h1.1c0.1,0,0.2,0.1,0.2,0.2V23h8v-4c0-3.9-3.1-7-7-7h-2.3c-0.3-0.6-1-1-1.7-1h-2c-0.7,0-1.4,0.4-1.7,1h-1.1 c-0.1,0-0.2-0.1-0.2-0.2V9H4v4c0,3.9,3.1,7,7,7h2.3c0.3,0.6,1,1,1.7,1h2C17.7,21,18.4,20.6,18.7,20z"></path> </g> </g></svg>',
+                    "benefits_list": [
+                        "Full regulatory compliance and safety certification.",
+                        "Eliminates dangerous fire, electrical shock, and leak hazards.",
+                        "Reduces energy bills with modern, smart control systems and boilers.",
+                        "Ensures consistent, reliable power delivery and hot water distribution.",
+                        "Future-proofs your property for high-load modern appliances."
+                    ]
+                },
+                
+        
+        {
+            "title": "Glazing",
+            "trade_title" : "Glazers",
             "category_id" : 2,
-            "slug": "glazing-and-storefront-facades",
+            "slug": "glazing",
             "short_desc": "We reinforce building frontages and optimize daylight capture, installing high-security double/triple glazing with strict weather seals.",
             "desc": (
                 "Maximize natural light capture and thermal performance with our advanced glazing solutions. "
                 "We coordinate the safe installation of structural double/triple glazed window frameworks, glass bi-fold entries, robust retail storefront facades, and sprawling multistory curtain walls. "
                 "Our glass technicians enforce perfect weatherproofing seals and heavy-duty hardware alignment on every pane."
             ),
-            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-store-icon lucide-store"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg>',
+            "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><g><path d="M17,15h13V3c0-0.6-0.4-1-1-1H17V15z M25.7,5.3c0.4,0.4,0.4,1,0,1.4l-5,5C20.5,11.9,20.3,12,20,12s-0.5-0.1-0.7-0.3 c-0.4-0.4-0.4-1,0-1.4l5-5C24.7,4.9,25.3,4.9,25.7,5.3z M19.3,6.3l1-1c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1,1C20.5,7.9,20.3,8,20,8 s-0.5-0.1-0.7-0.3C18.9,7.3,18.9,6.7,19.3,6.3z"/><path d="M15,15V2H3C2.4,2,2,2.4,2,3v12H15z M4.3,6.3l1-1c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1,1C5.5,7.9,5.3,8,5,8S4.5,7.9,4.3,7.7 C3.9,7.3,3.9,6.7,4.3,6.3z M4.3,10.3l5-5c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-5,5C5.5,11.9,5.3,12,5,12s-0.5-0.1-0.7-0.3 C3.9,11.3,3.9,10.7,4.3,10.3z"/><path d="M15,17H2v12c0,0.6,0.4,1,1,1h12V17z M4.3,20.3l1-1c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1,1C5.5,21.9,5.3,22,5,22 s-0.5-0.1-0.7-0.3C3.9,21.3,3.9,20.7,4.3,20.3z M5.7,25.7C5.5,25.9,5.3,26,5,26s-0.5-0.1-0.7-0.3c-0.4-0.4-0.4-1,0-1.4l5-5 c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4L5.7,25.7z"/><path d="M17,17v13h12c0.6,0,1-0.4,1-1V17H17z M19.3,20.3l1-1c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1,1C20.5,21.9,20.3,22,20,22 s-0.5-0.1-0.7-0.3C18.9,21.3,18.9,20.7,19.3,20.3z M25.7,20.7l-5,5C20.5,25.9,20.3,26,20,26s-0.5-0.1-0.7-0.3c-0.4-0.4-0.4-1,0-1.4 l5-5c0.4-0.4,1-0.4,1.4,0S26.1,20.3,25.7,20.7z"/></g></svg>',
             "benefits_list": [
                 "Advanced U-value optimization to trap internal ambient heat.",
                 "Outstanding noise reduction from bustling urban streets.",
@@ -180,9 +225,10 @@ def seed_database():
             ]
         },
         {
-            "title": "Floor & Wall Tiling",
-            "category_id" : 2,
-            "slug": "floor-and-wall-tiling",
+            "title": "Floor Tiling",
+            "trade_title" : "Floor Tilers",
+            "category_id" : 3,
+            "slug": "floor-tiling",
             "short_desc": "We level subfloors and seal wet zones, installing precision-aligned hardwood, porcelain, and safety vinyl to handle heavy daily wear.",
             "desc": (
                 "Get a professional surface transformation using our comprehensive covering and tiling services. "
@@ -198,10 +244,31 @@ def seed_database():
                 "Extremely easy to clean and maintain over time."
             ]
         },
+         {
+                    "title": "Wall Tiling",
+                "trade_title" : "Wall tilers",
+                    "category_id" : 3,
+                    "slug": "wall-tiling",
+                    "short_desc": "We level subfloors and seal wet zones, installing precision-aligned hardwood, porcelain, and safety vinyl to handle heavy daily wear.",
+                    "desc": (
+                        "Get a professional surface transformation using our comprehensive covering and tiling services. "
+                        "We carefully analyze subfloor moisture levels, apply self-leveling screeds, and install premium ceramic, porcelain, solid hardwood, or Luxury Vinyl Tiles (LVT). "
+                        "From geometric layouts to complete wet-room tanking, we guarantee watertight, long-lasting finishes."
+                    ),
+                    "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-inspection-panel-icon lucide-inspection-panel"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>',
+                    "benefits_list": [
+                        "Flawlessly level surfaces without squeaks or structural dips.",
+                        "Highly durable composition designed for punishing foot traffic.",
+                        "Complete water and moisture resistance for wet zones and bathrooms.",
+                        "Provides an insulated underfoot barrier that dampens impact sound.",
+                        "Extremely easy to clean and maintain over time."
+                    ]
+                },
         {
-            "title": "Painting & Decorating",
-            "category_id" : 2,
-            "slug": "painting-and-decorating",
+            "title": "Painting",
+            "trade_title" : "Painters",
+            "category_id" : 3,
+            "slug": "painting",
             "short_desc": "We resolve substrate defects via power sanding and priming, delivering premium architectural paint and wallpaper coatings.",
             "desc": (
                 "Bring your spaces to life with our comprehensive painting and decorating services. "
@@ -217,17 +284,38 @@ def seed_database():
                 "Boosts competitive buyer interest when listing on the market."
             ]
         },
+         {
+                    "title": "Decorating",
+                    "trade_title" : "Decorators",
+                    "category_id" : 3,
+                    "slug": "decorating",
+                    "short_desc": "We resolve substrate defects via power sanding and priming, delivering premium architectural paint and wallpaper coatings.",
+                    "desc": (
+                        "Bring your spaces to life with our comprehensive painting and decorating services. "
+                        "We specialize in meticulous surface preparation—including power sanding, defect filling, and specialized stain-blocking primers—to guarantee a long-lasting finish. "
+                        "From interior walls and woodwork trim to weather-resistant exterior rendering coatings and professional wallpaper hanging, we use premium materials to achieve a stunning aesthetic."
+                    ),
+                    "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-paint-bucket-icon lucide-paint-bucket"><path d="M11 7 6 2"/><path d="M18.992 12H2.041"/><path d="M21.145 18.38A3.34 3.34 0 0 1 20 16.5a3.3 3.3 0 0 1-1.145 1.88c-.575.46-.855 1.02-.855 1.595A2 2 0 0 0 20 22a2 2 0 0 0 2-2.025c0-.58-.285-1.13-.855-1.595"/><path d="m8.5 4.5 2.148-2.148a1.205 1.205 0 0 1 1.704 0l7.296 7.296a1.205 1.205 0 0 1 0 1.704l-7.592 7.592a3.615 3.615 0 0 1-5.112 0l-3.888-3.888a3.615 3.615 0 0 1 0-5.112L5.67 7.33"/></svg>',
+                    "benefits_list": [
+                        "Dramatically improves overall property curb appeal.",
+                        "Complete color and space customization to your unique taste.",
+                        "Erases surface wear and tear while protecting structural substrates.",
+                        "Makes aged living and working environments feel brand new.",
+                        "Boosts competitive buyer interest when listing on the market."
+                    ]
+                },
         {
-            "title": "Demolition & Site Clearance",
+            "title": "Site Clearance",
+            "trade_title" : "Clearers",
             "category_id" : 1,
-            "slug": "demolition-and-site-clearance",
+            "slug": "site-clearance",
             "short_desc": "We isolate site hazards and fast-track development timelines, executing clean structural strip-outs and certified waste clearance.",
             "desc": (
                 "Prepare your site safely and efficiently with our expert demolition and strip-out services. "
                 "We orchestrate controlled structural deconstructions, internal commercial strip-outs, and precise site clearance operations. "
                 "Our licensed workflows place critical focus on rigorous safety measures, toxic or hazardous material containment, and maximum recycling of structural wreckage."
             ),
-            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-triangle-alert-icon lucide-triangle-alert"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>',
+            "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><path d="M31,25h-0.6l-7.7-8.7c-0.3-0.3-0.7-0.4-1.1-0.3C21.3,16.2,21,16.6,21,17h-2.2l-1.5-7.5c0-0.2-0.1-0.3-0.1-0.5H19 c0.6,0,1-0.4,1-1s-0.4-1-1-1h-4.7H12h-1c-1.7,0-3,1.3-3,3v3H4v-2c0-0.6-0.4-1-1-1s-1,0.4-1,1v2.2c-1.2,0.4-2,1.5-2,2.8v4 c0,0.5,0.1,1,0.3,1.4C0.1,21.9,0,22.4,0,23c0,2.2,1.8,4,4,4s4-1.8,4-4h4c0,2.2,1.8,4,4,4s4-1.8,4-4c0-1-0.4-2-1.1-2.7 c0-0.1,0.1-0.2,0.1-0.3v-1h2v3.6c0,1.2,0.5,2.3,1.3,3.1c0.8,0.8,1.9,1.3,3.1,1.3H30c0,0,0,0,0,0c0,0,0,0,0,0h1c0.6,0,1-0.4,1-1 S31.6,25,31,25z M14.3,9c0.5,0,0.9,0.4,1,0.9l1.3,6.4L13,14.7V9H14.3z M11,9v4.8l-1-0.4V10C10,9.4,10.4,9,11,9z M4,25 c-1.1,0-2-0.9-2-2s0.9-2,2-2s2,0.9,2,2S5.1,25,4,25z M16,25c-1.1,0-2-0.9-2-2s0.9-2,2-2s2,0.9,2,2S17.1,25,16,25z"/></svg>',
             "benefits_list": [
                 "Maintains rigorous site safety standards to eliminate risk.",
                 "Accelerates follow-on construction schedules via fast clearances.",
@@ -251,6 +339,7 @@ def seed_database():
             ),
             "featured": True,
             "type": "Commerical",
+            "completed_at" : datetime.date(year=2026, month=2, day=19),
             "units": [
                 {
                     "title": "Flat One",
@@ -297,8 +386,8 @@ def seed_database():
             ]
         },
         {
-            "title": "Air BnB Worthing",
-            "slug": "air-bnb-worthing",
+            "title": "Langley Play House Installation",
+            "slug": "langley-play-house",
             "short_desc": "Full-scale structural restoration, internal modernization, and extensive environmental landscaping of a traditional agricultural barn and its surrounding acreage.",
             "desc": (
                 "This comprehensive project focused on rescuing and transforming a neglected heritage barn while completely rejuvenating the surrounding topography. "
@@ -306,11 +395,12 @@ def seed_database():
             ),
             "featured": True,
             "type" : "Residential",
+            "completed_at" : datetime.date(year=2026, month=10, day=5),
             
         },
         {
-            "title": "Erith Full Refurb",
-            "slug": "erith-full-refurb",
+            "title": "Polegate Renovation",
+            "slug": "polegate-renovation",
             "short_desc": "Complete commercial fit-out, advanced electrical infrastructure installation, and bespoke interior design transformation for a premium late-night entertainment venue in Eastbourne.",
             "desc": (
                 "This major commercial project involved turning a vacant seaside footprint into a striking, multi-room nightclub experience requiring cutting-edge technological integration and high-end construction. "
@@ -318,10 +408,11 @@ def seed_database():
             ),
             "featured": True,
             "type": "Residential",
+            "completed_at" : datetime.date(year=2026, month=7, day=13),
         },
         {
-            "title": "Aylesbury Av Landscape",
-            "slug": "Aylesbury-avenue-landscape",
+            "title": "Hampden Park Mezzanine",
+            "slug": "hampden-park-mezzanine",
             "short_desc": "Complete commercial fit-out, advanced electrical infrastructure installation, and bespoke interior design transformation for a premium late-night entertainment venue in Eastbourne.",
             "desc": (
                 "This major commercial project involved turning a vacant seaside footprint into a striking, multi-room nightclub experience requiring cutting-edge technological integration and high-end construction. "
@@ -329,10 +420,11 @@ def seed_database():
             ),
             "featured": True,
             "type": "Residential",
+            "completed_at" : datetime.date(year=2026, month=4, day=8),
         },
         {
-            "title": "The Circus",
-            "slug": "the-circus",
+            "title": "Seaford Kitchen Installation",
+            "slug": "seaford-kitchen",
             "short_desc": "Complete commercial fit-out, advanced electrical infrastructure installation, and bespoke interior design transformation for a premium late-night entertainment venue in Eastbourne.",
             "desc": (
                 "This major commercial project involved turning a vacant seaside footprint into a striking, multi-room nightclub experience requiring cutting-edge technological integration and high-end construction. "
@@ -340,6 +432,8 @@ def seed_database():
             ),
             "featured": True,
             "type": "Residential",
+            "completed_at" : datetime.date(year=2026, month=5, day=26),
+
         },
         {
             "title": "Render Stones Cross",
@@ -351,99 +445,127 @@ def seed_database():
             ),
             "featured": True,
             "type": "Residential",
+            "completed_at" : datetime.date(year=2026, month=2, day=11),
         }
     ]
 
     area_data = [
+       
         {
-            "title": "Greater London",
-            "short_desc": "Comprehensive construction, electrical, plumbing, and decorating services across all London boroughs and commercial zones."
+            "title": "Bexhill",
+            "short_desc": "A popular coastal town featuring a mix of Victorian properties, 1930s detached homes, modern developments, and seafront apartments. Bexhill attracts retirees, families, and professionals seeking spacious housing, creating strong demand for extensions, renovations, electrical upgrades, and general home improvements."
         },
         {
-            "title": "Kent",
-            "short_desc": "Reliable domestic and commercial trade engineering throughout the Garden of England, including Maidstone, Canterbury, and coastal regions."
+            "title": "Hastings",
+            "short_desc": "A historic seaside town with a diverse housing stock ranging from character-filled cottages and Victorian terraces to modern family homes. Many properties require sympathetic renovations, structural improvements, loft conversions, and modernisation work while preserving period features."
         },
         {
-            "title": "Sussex",
-            "short_desc": "Premium renovations, maintenance, and emergency property services covering East and West Sussex, from Brighton to Eastbourne."
+            "title": "Eastbourne",
+            "short_desc": "A thriving coastal resort town known for its elegant Victorian and Edwardian homes, family-friendly suburbs, and contemporary housing developments. Homeowners frequently invest in extensions, refurbishments, energy-efficiency upgrades, and bespoke improvements to maximise living space and property value."
         },
         {
-            "title": "Surrey",
-            "short_desc": "High-end residential refurbishments, extensions, and structural modernization services throughout Surrey and the surrounding home counties."
+            "title": "Brighton",
+            "short_desc": "A vibrant city combining Regency townhouses, Victorian terraces, converted flats, and modern apartments. The varied property landscape drives demand for high-specification renovations, structural alterations, apartment refurbishments, loft conversions, and premium residential development projects."
         }
+        
     ]
 
     location_data = [
-    # --- Greater London Locations ---
         {
-            "area_title": "Greater London",
-            "slug" : "croydon-south-east",
-            "title": "Croydon & South London",
-            "short_description": "Premium domestic extensions, certified electrical rewires, and commercial fit-outs across Croydon and South London.",
-            "long_description": "Serving the bustling residential and commercial hubs of South London, our team delivers top-tier structural brickwork, modern plastering, and fully certified gas and electrical engineering. We specialize in adapting period properties for modern living while meeting strict urban building regulations."
+            "area_title": "Bexhill",
+            "slug": "little-common",
+            "title": "Little Common",
+            "short_description": "A leafy residential suburb featuring detached family homes, bungalows, and quiet cul-de-sacs popular with retirees and growing families.",
+            "long_description": "Little Common is a sought-after residential area on the western side of Bexhill, known for spacious detached properties, modern family homes, and well-maintained gardens. Many properties benefit from extensions, loft conversions, kitchen renovations, electrical upgrades, and energy-efficiency improvements."
         },
         {
-            "area_title": "Greater London",
-            "slug" : "stratford-east-london",
-            "title": "Stratford & East London",
-            "short_description": "High-end retail fit-outs, multi-unit apartment modernizations, and professional decorating services.",
-            "long_description": "In the rapidly developing landscapes of East London, we provide comprehensive contracting services for both landlords and commercial developers. From full multi-unit flat refurbishments to high-end interior decorating, our multi-trade team ensures swift, premium execution."
-        },
-        
-        # --- Kent Locations ---
-        {
-            "area_title": "Kent",
-            "slug" : "maidestone-central-kent",
-            "title": "Maidstone & Central Kent",
-            "short_description": "Expert structural alterations, residential plumbing installations, and heritage restoration services.",
-            "long_description": "Operating across Maidstone and the heart of Kent, we provide homeowners and businesses with robust property solutions. Our services range from structural brickwork for extensions to complete central heating upgrades and decorative plaster skimming, all backed by industry-leading certifications."
+            "area_title": "Bexhill",
+            "slug": "cooden",
+            "title": "Cooden",
+            "short_description": "An affluent coastal neighbourhood with large detached homes, seaside properties, and exclusive residential developments.",
+            "long_description": "Cooden is renowned for its premium coastal housing and attractive residential streets. The area contains substantial detached houses, luxury homes, and properties requiring bespoke extensions, structural alterations, modern electrical systems, and high-end refurbishment work."
         },
         {
-            "area_title": "Kent",
-            "slug" : "tumbridge-wells",
-            "title": "Tunbridge Wells",
-            "short_description": "Bespoke painting and decorating, luxury bathroom installations, and premium residential renovations.",
-            "long_description": "Catering to the high-end residential market of Royal Tunbridge Wells, our decorating and plumbing teams specialize in premium finishes. We install luxury bathroom suites, execute flawless wallpapering, and manage meticulous interior transformations with minimal disruption to your home."
-        },
-
-        # --- Sussex Locations ---
-        {
-            "area_title": "Sussex",
-            "title": "Brighton & Hove",
-            "slug" : "brighton-hove",
-
-            "short_description": "Contemporary commercial refurbishments, emergency plumbing repairs, and architectural plastering.",
-            "long_description": "From vibrant seafront commercial venues to historic residential terrace maintenance, our Brighton-based operations cover a diverse array of projects. We provide robust electrical infrastructure updates, comprehensive drainage solutions, and pristine internal rendering."
+            "area_title": "Bexhill",
+            "slug": "sidley",
+            "title": "Sidley",
+            "short_description": "A well-established residential community with a mix of traditional family housing, terraces, and post-war developments.",
+            "long_description": "Sidley offers a diverse housing stock ranging from terraced homes to semi-detached family properties. Homeowners frequently invest in property improvements including extensions, rewiring, boiler replacements, plastering, and general modernisation projects."
         },
         {
-            "area_title": "Sussex",
-            "title": "Eastbourne",
-            "slug" : "eastbourne",
-
-            "short_description": "Flagship commercial venue construction, bespoke nightclub builds, and comprehensive local trade support.",
-            "long_description": "As the proud home of our major late-night venue project, Eastbourne represents a key service hub. We offer complete multi-trade capabilities here, managing complex commercial electrical engineering grids, structural masonry builds, and durable exterior rendering designed to withstand coastal weather."
+            "area_title": "Hastings",
+            "slug": "old-town",
+            "title": "Old Town",
+            "short_description": "A historic seaside district characterised by period cottages, listed buildings, and unique coastal properties.",
+            "long_description": "Hastings Old Town is rich in character and heritage, featuring centuries-old cottages and period homes. Renovation projects often require specialist building work, sympathetic restorations, electrical upgrades, and structural improvements that preserve the area's historic charm."
         },
-
-        # --- Surrey Locations ---
         {
-        "area_title": "Surrey",
-        "title": "Guildford & West Surrey",
-        "slug" : "guildford-west-surrey",
-        "short_description": "Large-scale structural barn restorations, eco-friendly heating upgrades, and complete home modernizations.",
-        "long_description": "In Guildford and its surrounding countryside, we handle substantial residential contracts and structural conversions. Our team is expert at integrating discreet, modern electrical and plumbing systems into complex architectural layouts, alongside extensive environmental landscaping."
-    }
-]
-
+            "area_title": "Hastings",
+            "slug": "st-leonards-on-sea",
+            "title": "St Leonards-on-Sea",
+            "short_description": "A vibrant coastal neighbourhood known for elegant Victorian architecture, converted apartments, and family homes.",
+            "long_description": "St Leonards-on-Sea combines grand period properties with modern residential developments. Many homes benefit from refurbishment projects, apartment conversions, electrical installations, plastering work, and structural improvements tailored to older buildings."
+        },
+        {
+            "area_title": "Hastings",
+            "slug": "ore",
+            "title": "Ore",
+            "short_description": "A popular residential area offering family housing, modern estates, and a mix of traditional homes.",
+            "long_description": "Ore features a broad range of housing styles, from Victorian terraces to contemporary developments. Residents often undertake home improvements such as extensions, garage conversions, upgraded heating systems, and electrical modernisation projects."
+        },
+        {
+            "area_title": "Eastbourne",
+            "slug": "meads",
+            "title": "Meads",
+            "short_description": "An affluent residential area with elegant period homes, seafront properties, and spacious family residences.",
+            "long_description": "Meads is one of Eastbourne's most desirable neighbourhoods, featuring large Victorian and Edwardian properties alongside luxury apartments. Property owners frequently commission high-quality renovations, extensions, electrical upgrades, and conservation-focused restoration work."
+        },
+        {
+            "area_title": "Eastbourne",
+            "slug": "langney",
+            "title": "Langney",
+            "short_description": "A growing family-friendly area with modern housing developments, detached homes, and suburban estates.",
+            "long_description": "Langney offers a blend of modern family housing and established residential streets. Common projects include kitchen extensions, garage conversions, boiler installations, electrical rewiring, and general home improvement works designed for modern living."
+        },
+        {
+            "area_title": "Eastbourne",
+            "slug": "hampden-park",
+            "title": "Hampden Park",
+            "short_description": "A well-connected suburban neighbourhood with semi-detached houses, family homes, and established residential streets.",
+            "long_description": "Hampden Park provides a mix of traditional and modern housing popular with families and professionals. Homeowners regularly invest in loft conversions, rear extensions, electrical upgrades, plastering, and energy-efficiency improvements."
+        },
+        {
+            "area_title": "Brighton",
+            "slug": "hove",
+            "title": "Hove",
+            "short_description": "A desirable coastal area featuring elegant townhouses, seafront apartments, and premium family homes.",
+            "long_description": "Hove combines period architecture with modern developments, creating demand for high-specification property improvements. Projects commonly include full refurbishments, structural alterations, electrical installations, and extensions that maximise living space."
+        },
+        {
+            "area_title": "Brighton",
+            "slug": "kemptown",
+            "title": "Kemptown",
+            "short_description": "A vibrant seaside district known for Regency terraces, converted flats, and character-filled townhouses.",
+            "long_description": "Kemptown's distinctive period architecture often requires specialist renovation and maintenance work. Property owners regularly undertake electrical upgrades, structural repairs, flat refurbishments, and sympathetic restorations of historic features."
+        },
+        {
+            "area_title": "Brighton",
+            "slug": "hanover",
+            "title": "Hanover",
+            "short_description": "A popular residential neighbourhood with colourful terraced houses and a strong community atmosphere.",
+            "long_description": "Hanover is characterised by tightly knit residential streets and traditional Victorian terraces. Typical projects include loft conversions, kitchen extensions, internal remodelling, rewiring, and renovations designed to maximise space in period homes."
+        }
+    ]
     meta_data = [
         {
-            "title": "Welcome to the ROK Group | Premium Construction & Trade Services",
-            "description": "The ROK Group delivers expert, fully certified construction, electrical, plumbing, plastering, and decorating services across Greater London and the Home Counties.",
-            "keywords": "ROK Group, construction services, commercial fit-out, home renovations, certified electricians, professional plumbing, plastering contracting, London decorators"
+            "title": "Welcome to East Sussex Property Developments | Premium Construction & Trade Services",
+            "description": "East Sussex Property Developments delivers expert, fully certified construction, electrical, plumbing, plastering, and decorating services across Greater London and the Home Counties.",
+            "keywords": "ESPD, construction services, commercial fit-out, home renovations, certified electricians, professional plumbing, plastering contracting, London decorators"
         },
         {
             "title": "Our Portfolio | Commercial Builds & Residential Modernization",
             "description": "Explore our recent trade projects, including historic barn restorations, high-end commercial nightclub builds in Eastbourne, and multi-unit flat renovations.",
-            "keywords": "construction portfolio, building case studies, nightclub fit-out Eastbourne, barn restoration, structural brickwork examples, ROK Group projects"
+            "keywords": "construction portfolio, building case studies, nightclub fit-out Eastbourne, barn restoration, structural brickwork examples, ESPD projects"
         },
         {
             "title": "Our Services | Certified Electrical, Gas, Plumbing & Building",
@@ -451,19 +573,19 @@ def seed_database():
             "keywords": "accredited electrical engineering, boiler installation, home extensions, plastering rendering, interior decorating, commercial plumbing services"
         },
         {
-            "title": "Contact The ROK Group | Request a Project Consultation",
+            "title": "Contact East Sussex Property Developments | Request a Project Consultation",
             "description": "Get in touch with our team today for a comprehensive consultation on your upcoming residential or commercial build across London, Kent, Sussex, and Surrey.",
-            "keywords": "contact ROK Group, hire builders London, emergency plumbing Sussex, commercial trade quote, request electrical inspection, construction consultation"
+            "keywords": "contact ESPD, hire builders London, emergency plumbing Sussex, commercial trade quote, request electrical inspection, construction consultation"
         },
         {
-            "title": "Areas We Serve | London, Surrey, Kent, Susssex",
-            "description": "Looking for reliable tradesmen in Eastbourne and the surrounding areas? The ROK Group provides expert electrical, plumbing, gas, building, and decorating services straight to your doorstep. Check our coverage map and see if we serve your postcode today.",
-            "keywords": "ROK Group areas covered, ROK trade services, local plumbers, emergency electrician, builders near me, property maintenance Sussex, multi-trade company Eastbourne, gas engineers near me, local decorators, garden maintenance coverage area"
+            "title": "Areas We Serve | Eastbourne, Hastings, Bexhill, Brighton",
+            "description": "Looking for reliable tradesmen in Eastbourne and the surrounding areas? East Sussex Property Developments provides expert electrical, plumbing, gas, building, and decorating services straight to your doorstep. Check our coverage map and see if we serve your postcode today.",
+            "keywords": "ESPD areas covered, ESPD trade services, local plumbers, emergency electrician, builders near me, property maintenance Sussex, multi-trade company Eastbourne, gas engineers near me, local decorators, garden maintenance coverage area"
         },
         {
-            "title": "The ROK Blog | Thoughts & Musings from The ROK Team",
-            "description": "Get expert home maintenance advice, seasonal property tips, and trade insights from the pros at The ROK Group. Learn how to care for your plumbing, electrics, heating, and garden with our practical guides.",
-            "keywords": "The ROK Group blog, home maintenance tips, trade insights Eastbourne, DIY property advice, plumbing guides, electrical safety tips, renovation advice, seasonal garden maintenance, local building advice, ROK group news"
+            "title": "The ESPD Blog | Thoughts & Musings from The ESPD Team",
+            "description": "Get expert home maintenance advice, seasonal property tips, and trade insights from the pros at East Sussex Property Developments. Learn how to care for your plumbing, electrics, heating, and garden with our practical guides.",
+            "keywords": "East Sussex Property Developments blog, home maintenance tips, trade insights Eastbourne, DIY property advice, plumbing guides, electrical safety tips, renovation advice, seasonal garden maintenance, local building advice, ESPD news"
         },
     ]
 
@@ -472,12 +594,12 @@ def seed_database():
             "title": "TRUSTED BUILDERS ACROSS THE SOUTHEAST",
             "tag": "Home",
             "subtitle" : (
-                "The Rok Group unifies the full spectrum of trades under one master standard of management."
+                "East Sussex Property Developments unifies the full spectrum of trades under one master standard of management."
             )
               
         },
         {
-            "title": "Examples of Our Work",
+            "title": "Our Portfolio",
             "tag" : "Projects",
             "subtitle": (
                 "A curated showcase of recent projects, highlighting our expertise and the impact we deliver for our clients."
@@ -485,14 +607,14 @@ def seed_database():
 
         },
         {
-            "title" : "What We Can Do for You",
+            "title" : "Our Services",
             "tag": "Services",
             "subtitle" : (
                 "Professional electric, plumbing, gas, building, and landscaping services delivered by skilled local tradespeople."
             )
         },
         {
-            "title" : "Contact The Rok Group",
+            "title" : "Contact Us",
             "tag": "Contact",
 
             "subtitle" : (
@@ -500,7 +622,7 @@ def seed_database():
             )
         },
         {
-            "title" : "Our Coverage Areas",
+            "title" : "Our Coverage",
             "tag": "Areas",
 
             "subtitle" : (
@@ -508,7 +630,7 @@ def seed_database():
             )
         },
          {
-            "title" : "Latest Articles from Our Blog",
+            "title" : "Our Blog",
             "tag": "Blog",
 
             "subtitle" : (
@@ -626,7 +748,7 @@ def seed_database():
                 <p>Water your garden a day before installation to reduce dust and dirt. Remove pets and children from the area during construction for safety. Having a clean, prepared site will facilitate the work and minimize delays.</p>
                 <p>Preparing your garden properly sets the stage for a beautiful and durable deck that will be the centerpiece of your summer outdoor enjoyment.</p>
 
-                <p>If you’re ready to transform your garden with a custom deck, <a href="/contact">contact The ROK Group</a> for a professional quote tailored to your space and vision. Let the experts help you bring your outdoor dreams to life this summer.</p>
+                <p>If you’re ready to transform your garden with a custom deck, <a href="/contact">contact East Sussex Property Developments</a> for a professional quote tailored to your space and vision. Let the experts help you bring your outdoor dreams to life this summer.</p>
                 """,
             "author" : "Fred Durst",
             "published_date" : datetime.date(datetime.datetime.now().year, datetime.datetime.now().month, datetime.datetime.now().day),
@@ -680,7 +802,7 @@ def seed_database():
 
                 <p>For many, hiring a professional is a smart investment that ensures lasting beauty and function in the kitchen. However, if you have the skills, tools, and patience, DIY can be a fulfilling project.</p>
 
-                <p>Ready to get your kitchen tiled with expert precision? Contact <a href="/contact">The ROK Group</a> for professional tiling services tailored to your style and needs. Let us help you create a kitchen that’s both stunning and durable.</p>
+                <p>Ready to get your kitchen tiled with expert precision? Contact <a href="/contact">East Sussex Property Developments</a> for professional tiling services tailored to your style and needs. Let us help you create a kitchen that’s both stunning and durable.</p>
             
             """,
             "author" : "Fred Durst",
@@ -720,7 +842,7 @@ def seed_database():
                     <li>Peace of mind knowing the job is done right.</li>
                 </ul>
 
-                <p>Thinking about upgrading your older home with smart technology? Contact The ROK Group for premium electrical services and expert smart home rewiring solutions designed to bring your property into the modern age safely and efficiently.</p>
+                <p>Thinking about upgrading your older home with smart technology? Contact East Sussex Property Developments for premium electrical services and expert smart home rewiring solutions designed to bring your property into the modern age safely and efficiently.</p>
             """,
             "author" : "Fred Durst",
             "published_date" : datetime.date(datetime.datetime.now().year, datetime.datetime.now().month, datetime.datetime.now().day),
@@ -888,7 +1010,7 @@ def seed_database():
         {
             "project_id": 1,
             "rating": 5,
-            "text" : "Working with ROK for our interior remodel has been a pain-free experience from start to finish. Excellent service."
+            "text" : "Working with ESPD for our interior remodel has been a pain-free experience from start to finish. Excellent service."
         }
     ]
     
@@ -898,7 +1020,8 @@ def seed_database():
         existing_cat = Category.query.filter_by(title=item['title']).first()
         if not existing_cat:
             new_cat = Category(
-                title=item['title']
+                title=item['title'],
+                description=item['description']
             )
             db.session.add(new_cat)
             db.session.commit()
@@ -925,6 +1048,7 @@ def seed_database():
             db.session.flush()
             new_service = Service(
                 title=item["title"],
+                trade_title=item['trade_title'],
                 slug=item["slug"],
                 short_desc=item["short_desc"],
                 desc=item["desc"],
@@ -994,7 +1118,8 @@ def seed_database():
                 short_desc=item["short_desc"],
                 desc=item["desc"],
                 featured=item["featured"],
-                type = item["type"]
+                type = item["type"],
+                completed_at = item["completed_at"]
             )
             new_project.services.extend(all_services)
             new_project.location = first_location

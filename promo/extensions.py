@@ -11,6 +11,6 @@ mail = Mail()
 
 # For Flask-Admin, you can set the name and template style here, 
 # but don't bind it to an app context yet.
-admin = Admin(name='Rok Group Admin')
+admin = Admin(name='ESPD Admin')
 
 login_manager = LoginManager()

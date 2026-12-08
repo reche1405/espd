@@ -1,19 +1,19 @@
 <header>
     <div class="content">
-        <div class="flex col">
+        <div class="flex align-center g-3">
         <a href="/">
             <img class="nav-logo" src="/static/img/logo.png" alt="Logo">   
         </a>
-        <p class="small-text spaced-text grey-text caps">The Rok Group</p>
+        {# <p class="grey-text caps">East Sussex<br>Property Developments</p> #}
         </div>
         <nav class="md-hide">
             
             <ul>
-                <li><a class="nav-link normal-weight {% if page and page.tag == 'Home' %}nav-link--active{% endif %}" href="/">Home</a></li>
-                <li><a class="nav-link normal-weight {% if page and page.tag == 'Services' or service %}nav-link--active{% endif %}" href="/services">Services</a></li>
-                <li><a class="nav-link normal-weight {% if page and page.tag == 'Projects' or project or unit %}nav-link--active{% endif %}" href="/projects">Projects</a></li>
-                <li><a class="nav-link normal-weight {% if page and page.tag == 'Blog' or article %}nav-link--active{% endif %}" href="/blog">Blog</a></li>
-                <li><a class="nav-link normal-weight {% if page and page.tag == 'Contact' %}nav-link--active{% endif %}" href="/contact">Contact</a></li>
+                <li><a class="nav-link semi-bold {% if page and page.tag == 'Home' %}nav-link--active{% endif %}" href="/">Home</a></li>
+                <li><a class="nav-link semi-bold {% if page and page.tag == 'Services' or service %}nav-link--active{% endif %}" href="/services">Services</a></li>
+                <li><a class="nav-link semi-bold {% if page and page.tag == 'Projects' or project or unit %}nav-link--active{% endif %}" href="/projects">Projects</a></li>
+                <li><a class="nav-link semi-bold {% if page and page.tag == 'Blog' or article %}nav-link--active{% endif %}" href="/blog">Blog</a></li>
+                <li><a class="nav-link semi-bold {% if page and page.tag == 'Contact' %}nav-link--active{% endif %}" href="/contact">Contact</a></li>
             </ul>
         </nav>
         <nav class="md-hide "> 
@@ -60,13 +60,13 @@
         </div>
         <img class="nav-logo pt-6 inline-auto" src="/static/img/logo.png" alt="Logo">
         <ul class="px-3 py-3">
-            <li><a class="nav-link normal-weight {% if page and page.tag == 'Home' %}nav-link--active{% endif %}" href="/">Home</a></li>
-            <li><a class="nav-link normal-weight {% if page and page.tag == 'Services' or service %}nav-link--active{% endif %}" href="/services">Services</a></li>
-            <li><a class="nav-link normal-weight {% if page and page.tag == 'Projects' or project or unit  %}nav-link--active{% endif %}" href="/projects">Projects</a></li>
-            <li><a class="nav-link normal-weight {% if page and page.tag == 'Blog' or article %}nav-link--active{% endif %}" href="/blog">Blog</a></li>
-            <li><a class="nav-link normal-weight {% if page and page.tag == 'Contact' %}nav-link--active{% endif %}" href="/contact">Contact</a></li>
+            <li><a class="nav-link semi-bold {% if page and page.tag == 'Home' %}nav-link--active{% endif %}" href="/">Home</a></li>
+            <li><a class="nav-link semi-bold {% if page and page.tag == 'Services' or service %}nav-link--active{% endif %}" href="/services">Services</a></li>
+            <li><a class="nav-link semi-bold {% if page and page.tag == 'Projects' or project or unit  %}nav-link--active{% endif %}" href="/projects">Projects</a></li>
+            <li><a class="nav-link semi-bold {% if page and page.tag == 'Blog' or article %}nav-link--active{% endif %}" href="/blog">Blog</a></li>
+            <li><a class="nav-link semi-bold {% if page and page.tag == 'Contact' %}nav-link--active{% endif %}" href="/contact">Contact</a></li>
         </ul>
-        <a class="nav-link" href="mailto:info@therokgroup.co.uk">info@therokgroup.co.uk</a>
+        <a class="nav-link" href="mailto:info@eastsussexpropertydevelopments.co.uk">info@eastsussexpropertydevelopments.co.uk</a>
 
         <div class="flex row g-3 justify-center footer-socials">
         {% for link in socials %}

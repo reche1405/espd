@@ -3,11 +3,11 @@
 {% block hero %}
     <section class="hero short">
         <div class="slider light">
-            <img alt="The Rok Group Van" title="A Van bearing the ROK Group logo." src="/static/img/slider/service-placeholder.jpg"/>
+            <img alt="East Sussex Property Developments Van" title="A Van bearing East Sussex Property Developments logo." src="/static/img/slider/services-banner.jpg"/>
         </div>
-        <div class="hero__body content grid center-y g-3 full-height col-2 pt-4">
+        <div class="hero__body content grid ink-text center-y g-3 full-height col-2 pt-4">
             <div>
-                <h1 class="display x-large-text">{{ page.title }}</h1>
+                <h1 class="display lower x-large-text">{#{{ page.title }}#}Our Services</h1>
                 <p class=" my-6 sm-my-3">
                   {{ page.subtitle }}
                 </p>
@@ -18,42 +18,38 @@
     {% endblock hero %}
     {% block main %}
 
-    <section class="soft py-6 sm-py-3">
+    <section class="pale py-6 sm-py-3">
         {% for category in categories %}
-            <div class="contnt">
-            <h2 class="inline-auto text-center mt-6 large-text display">{{category.title}}</h2>
+            <div class="content">
+            <h2 class="mt-6 large-text display lower">{{category.title}}</h2>
             </div>
             <div class="grid content col-3 md-col-2 py-4 mt-3 g-4 sm-g-2">
-                {% for service in category.services %}
-                
-                <div class=" round-1 animate-on-scroll">
-                    <div class="card no-border shadow-3">
-                        <div class="card__image dark">
-                            {% if service.featured_media %}
-                            <img alt="{{ service.title }}" title="{{ service.title }}" src="{{ service.featured_media.get_absolute_url() }}"/>
-                            {% else %}
-                            <img  src="/static/img/slider/service-placeholder.jpg" alt="{{ service.title }}" title="{{ service.title }}"/>
-                            {% endif %}
-                            <div class="card__image-overlay">
-                                <div class="full-width flex gold-text  g-3 pt-2">
-                                    {{ service.svg|safe }}
-                                </div>
-
-                            </div>
-
-                        </div>
-                    </div>
-                        <div class="pl-2 pr-3">
-
-                            <h2 class="mt-4 normal-weight mb-1 wrap-pretty display pt-2" style="font-size:1.55rem; letter-spacing: 0.05rem; line-height:1;">{{ service.title }}</h2>
-                            <p class="pr-3">{{ service.short_desc }}</p>
-                            
-                                <a href="/services/{{service.slug}}" class="semi-bold caps gold-text mb-2">MORE INFO</a>
-                        
-                        </div>
-                    
+                <div>
+                    <p>{{category.description}}</p>
                 </div>
-                    {% endfor %}
+                <div class="grid span-2 col-2 md-collapse g-3 sm-g-2">
+                    {% for service in category.services %}
+                    
+                    <div class="  animate-on-scroll card white no-border round-1 p-3 shadow-3">
+                        <div class="" style="width:80px; height:80px; margin-inline:auto; margin-top:1rem; border-radius:50%; background-color:#f3f3f5; display:flex; align-items:center; justify-content:center;">
+                            <div style="transform:scale(2); display:flex; align-items:center; justify-content:center; transform-origin:center;">
+                           {{ service.svg|safe }}
+                           </div>
+                        </div>
+                            <div class="pl-2 pr-3">
+
+                                <h2 class="mt-4  mb-1 wrap-pretty display lower text-center pt-2" style="font-size:1.55rem; letter-spacing: 0.05rem; line-height:1;">{{ service.title }}</h2>
+                                
+                                    <a href="/services/{{service.slug}}" style="display:block;" class="semi-bold caps gold-text text-center mb-2 mx-auto">
+                                                            <span class="spacedish-text small-text">MORE INFO</span>
+
+                                    </a>
+                            
+                            </div>
+                        
+                    </div>
+                        {% endfor %}
+                </div>
             </div>
         {% endfor %}
     </section>
@@ -120,7 +116,7 @@
                     <span class="small-text spaced-text gold-text semi-bold caps">Our target audience</span>
             <h2 class="display white-text large-text">Everyone is welcome</h2>
             <p class="white-text py-3">
-                Alongside homeowners, we also work with construction professionals and property developers who want a reliable, high-quality contractor to partner with on residential projects across the South East. Our clients value our expertise, our commitment to a polished finish and our clear communication throughout the project lifecycle.
+                Alongside homeowners, we also work with construction professionals and Property Developmentswho want a reliable, high-quality contractor to partner with on residential projects across the South East. Our clients value our expertise, our commitment to a polished finish and our clear communication throughout the project lifecycle.
             </p>
         </div>
         
@@ -143,7 +139,7 @@
                         Commercial
                     </span>
                     <p class="px-3" style="max-width:28ch; margin-inline:auto;"> 
-                        Property developers and construction professionals.
+                        Property Developmentsand construction professionals.
                     </p>
                 </div>
                 <div class="card clear p-3 shadow-4 text-center">

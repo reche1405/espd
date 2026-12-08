@@ -2,17 +2,17 @@
 {% extends 'base.html' %}
 {% block hero %}
     <section class="hero short">
-        <div class="slider dark">
-            {% if project.featured_media %}
-                <img alt="{{ project.title }}" title="{{ project.title }}" src="{{ project.featured_media.get_absolute_url() }}"/>
-            {% else %}
-                <img alt="{{ project.title }}" title="{{ project.title }}" src="/static/img/slider/rok-van-hero.jpg"/>
-            {% endif %}
+        <div class="slider light">
+            
+                <img alt="{{ project.title }}" title="{{ project.title }}" src="/static/img/slider/project-detail-banner.jpg"/>
+          
         </div>
         <div class="hero__body content grid center-y g-3 full-height col-2 pt-4">
             <div>
-                <h1 class="display white-text x-large-text">{{ project.title }}</h1>
-                <p class="white-text my-6 sm-my-3">{{ project.short_desc }}</p>
+                <h1 class="display lower ink-text x-large-text">{{ project.title }}</h1>
+                <p class=" my-6 sm-my-3">
+                  A {{ project.type or "Residential" }} project in {{ project.location.title }}. Including {{ project.services[0:3]|map(attribute='title')|join(', ') }} {% if project.services|length > 3 %}and more{% endif %}.
+                </p>
                 
             </div>
             <div>
@@ -33,7 +33,6 @@
                             <span class="semi-bold">{{ project.review.rating }}</span>
                         </div>
                     </div>
-                    <p class="review white-text">{{ project.review.text }}</p>
                 </div>
                 {% else %}
 
@@ -54,35 +53,31 @@
     {% endblock hero %}
     {% block main %}
 
-    <section class="light pb-6 pt-6 my-6">
-        <div class="grid content pb-4 pt-6 g-6 text-center justify-center">
-            <div>
-                <div class="text-center">
+    <section class="light pb-6  my-6">
+        <div class="content pb-4 g-6  justify-center">
+            <div class="grid col-2">
+                <div class="">
                     <h3 class="small-text spaced-text gold-text semi-bold caps">About the Project</h3>
-                    <h2 class="display large-text pb-3 pt-1 mx-auto">Project Overview</h2>
+                    <h2 class="display lower semilarge-text  pt-1">Project Brief</h2>
+                    <p class="ink-text my-6 sm-my-3">{{ project.short_desc }}</p>
+
+
+                    <h2 class="display lower semilarge-text">Project Writeup</h2>
                     {% set paras = project.desc.split('\n') %}
-                    <p class="px-2">
-                        {% for para in paras %}
-                            <span class="block">{{ para }}</span>
-                        {% endfor %}
-                    </p>
+                    <div class="my-4">
+                        <p class="px-2">
+                            {% for para in paras %}
+                                <span class="block">{{ para }}</span>
+                            {% endfor %}
+                        </p>
+                    </div>
                     <div class="flex wrap g-2 pt-4 mt-4 justify-center">
                         {% for service in project.services %}
                             <span title="{{ service.title }}" class="card__tag white-text">{{ service.title|truncate(12) }}</span>
                         {% endfor %}
                     </div> 
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="dark py-4 no-pad">
-        <div class=" content py-6  align-center text-center">
-            <div class="pb-5">
-                <h3 class="small-text spaced-text gold-text semi-bold caps">Gallery</h3>
-                    <h2 class="display large-text inline-auto">The finished space in detail</h2>
-            </div>
-            <div class="gallery-frame">
+                 <div class="gallery-frame">
                 <div class="carousel">
                     <div class="carousel-track" id="carouselTrack">
                         <!-- Slides will be dynamically inserted here -->
@@ -110,11 +105,10 @@
 
                 </div>
             </div>
+            </div>
         </div>
-    </div>
-
-            
     </section>
+
 {% if project.units %}
   
 <section class="dark pt-3">

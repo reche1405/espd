@@ -26,7 +26,8 @@ body:has(.carousel) {
         .carousel {
             position: relative;
             overflow: hidden;
-            background: #000;
+            background: #767782;
+            border-radius: .75rem;
             aspect-ratio: 12 / 16;
             min-height:calc(100svh - 6rem);
             max-height:100svh;

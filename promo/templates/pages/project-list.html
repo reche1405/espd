@@ -2,13 +2,13 @@
 {% extends 'base.html' %}
 {% block hero %}
     <section class="hero short">
-        <div class="slider dark">
-            <img alt="The Rok Group Van" title="A Van bearing the ROK Group logo." src="static/img/slider/rok-van-hero.jpg"/>
+        <div class="slider light">
+            <img alt="East Sussex Property Developments Van" title="A Van bearing East Sussex Property Developments logo." src="static/img/slider/portfolio-banner.jpg"/>
         </div>
         <div class="hero__body content grid center-y g-3 full-height col-2 pt-4">
             <div>
-                <h1 class="display white-text x-large-text">{{ page.title }}</h1>
-                <p class=" white-text my-6 sm-my-3">
+                <h1 class="display lower ink-text x-large-text">{{ page.title }}</h1>
+                <p class=" ink-text my-6 sm-my-3">
                     {{ page.subtitle }}
                 </p>
             </div>
@@ -20,52 +20,58 @@
     {% block main %}
     <section class="pale py-6 sm-py-3">
         
-        <div class="grid content col-3 py-4 mt-3 g-6 sm-g-3 " id="project-list">
+        <div class="content" id="project-list">
             {% for project in projects %}
-            
-            
-            <div class="card white shadow-4">
-                <div class="card__image">
-                    {% if project.featured_media %}
-                        <img alt="{{ project.title }}" title="{{ project.title }}" src="{{ project.featured_media.get_absolute_url() }}"/>
-                    {% else %}
-                        <img  src="/static/img/slider/project-placeholder.jpg" alt="{{ project.title }}" title="{{ project.title }}"/>
-                    {% endif %}
-                    <div class="card__image-overlay gold-text">
-                        <div class="flex g-2 align-center">
-                            {% for service in project.services %}
-                                {{ service.svg|safe }}
-                            {% endfor %}
-                        </div>
+            <div class="p-2 grid col-3">
+                <div class="span-2  card white shadow-4 relative grid col-2 md-collapse"> 
+                
+                    <div class="projects__image">
+                        {% if project.featured_media %}
+                            <img alt="{{ project.title }}" title="{{ project.title }}" src="{{ project.featured_media.get_absolute_url() }}"/>
+                        {% else %}
+                            <img  src="/static/img/slider/project-placeholder.jpg" alt="{{ project.title }}" title="{{ project.title }}"/>
+                        {% endif %}
+                       
+                    </div>
+               
+                 
+                    <div class="">
                         
+                        <a href="/projects/{{ project.slug }}" class="card__link">
+                            <div class="card__body py-1 px-4">
+                        
+                                <div class="flex space-between align-start pt-4">
+                                    <h2 class="normal-weight display  " style="line-height:1;">{{ project.title }}</h2>
+                                    {% if project.featured %}
+                                        <div>
+                                            <span class="card__tag white-text">FEATURED</span>
+                                        </div>
+                                    {% else %}
+                            
+                                        <div>
+                                            <span class="card__tag alt caps">{{ project.type or 'Residential' }}</span>
+                                        </div>
+                                    {% endif %}
+                                </div>
+                            
+                                
+                                <p class="pb-2 pt-1" style="">{{ project.short_desc }}</p>
+                                <div class="pb-2">
+                                    <span class="caps spaced-text small-text gold-text" >Learn More</span>
+                                </div>    
+                            </div>
+                        </a>
                     </div>
                 </div>
-                <a href="/projects/{{ project.slug }}" class="card__link">
-                    <div class="card__body py-1 px-4">
-                       
-                            <div class="flex space-between align-start pt-4">
-                                <h2 class="normal-weight display  " style="line-height:1;">{{ project.title }}</h2>
-                                {% if project.featured %}
-                                    <div>
-                                        <span class="card__tag white-text">FEATURED</span>
-                                    </div>
-                                {% else %}
-                           
-                                    <div>
-                                        <span class="card__tag alt caps">{{ project.type or 'Residential' }}</span>
-                                    </div>
-                                {% endif %}
-                            </div>
-                      
-                        
-                        <p class="pb-2 pt-1" style="">{{ project.short_desc|truncate(135) }}</p>
-                            <div class="pb-2">
-                            <span class="caps spaced-text small-text gold-text" >Learn More</span>
-                            </div>
-                            
-                        
+                <div class="flex col align-center gold-text justify-center sm-hide">
+                    <div class="flex g-2 align-center">
+                        {% for service in project.services %}
+                            {{ service.svg|safe }}
+                        {% endfor %}
+
                     </div>
-                </a>
+                    <span class="small-text spacedish-text caps semi-bold">{{ project.completed_at.strftime("%B, %Y") }}</span>
+                </div>
             </div>
             {% endfor %}
         </div>
@@ -106,7 +112,7 @@
                     <div class="card soft py-6 px-4 shadow-3 text-center align-center flex col" >
                         <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#cba968" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy-icon lucide-trophy"><path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"/><path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"/><path d="M18 9h1.5a1 1 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/><path d="M6 9H4.5a1 1 0 0 1 0-5H6"/></svg>
                         <span style="font-size: 1.5rem;" class="normal-weight my-4">Proven Quality</span>
-                        <p>Our award-winning standards ensure that every ROK Group project meets the highest expectations.</p>
+                        <p>Our award-winning standards ensure that every ESPD project meets the highest expectations.</p>
                     </div>
                 </div>
             </div>
