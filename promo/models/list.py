@@ -28,7 +28,7 @@ class List(db.Model):
 
     @classmethod
     def get_home(cls):
-        tags = ['why-rok', 'home-hero']
+        tags = ['why-espd', 'home-hero']
         tag_list = cls.query.filter(cls.tag.in_(tags)).all()
         return {x.tag: x for x in tag_list}
 

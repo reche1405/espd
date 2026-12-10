@@ -43,23 +43,23 @@ def seed_database():
     
     services_data = [
         {
-            "title": "Groundworks",
-            "trade_title" : "Excavators",
+            "title": "Groundwork",
+            "trade_title" : "Groundsmen",
             "category_id" : 1,
-            "slug": "groundworks",
-            "short_desc": "We engineer stable structural baselines, executing deep excavations and pouring reinforced foundations to eliminate future settlement risks.",
+            "slug": "groundwork",
+            "short_desc": "Create a solid foundation for your project with expertly managed groundworks, ensuring long-term stability, reliable drainage, and preparation for every stage of construction.",
             "desc": (
-                "Set the fundamental parameters of your structure with our high-intensity groundworks and concrete division. "
-                "We execute deep topographical excavations, install complex subsurface drainage paths, construct robust earth-retaining walls, and pour steel-reinforced concrete ground beams. "
-                "Our engineers focus entirely on geotechnically sound preparation to eliminate future settlement risks."
+                "Give your development the strongest possible start with professional groundworks designed to support the success of the entire build. "
+                "From excavation and site preparation to drainage installation, retaining structures, and reinforced concrete works, every element is carefully planned to create a stable, dependable base. "
+                "By establishing the correct levels, controlling water effectively, and preparing the ground for future construction phases, you can move forward with confidence knowing your project is built on secure foundations."
             ),
             "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="Icons" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><path d="M18,22H6c-2.2,0-4,1.8-4,4s1.8,4,4,4h12c2.2,0,4-1.8,4-4S20.2,22,18,22z M7.9,26.4c0,0.1-0.1,0.2-0.2,0.3 C7.5,26.9,7.3,27,7,27c-0.1,0-0.1,0-0.2,0c-0.1,0-0.1,0-0.2-0.1c-0.1,0-0.1-0.1-0.2-0.1c0,0-0.1-0.1-0.1-0.1 c-0.1-0.1-0.2-0.2-0.2-0.3C6,26.3,6,26.1,6,26c0-0.3,0.1-0.5,0.3-0.7c0,0,0.1-0.1,0.1-0.1c0.1,0,0.1-0.1,0.2-0.1 c0.1,0,0.1,0,0.2-0.1c0.3-0.1,0.7,0,0.9,0.3C7.9,25.5,8,25.7,8,26C8,26.1,8,26.3,7.9,26.4z M12.9,26.4c0,0.1-0.1,0.2-0.2,0.3 c0,0-0.1,0.1-0.2,0.1c0,0-0.1,0.1-0.2,0.1c-0.1,0-0.1,0-0.2,0.1c-0.1,0-0.1,0-0.2,0c-0.3,0-0.5-0.1-0.7-0.3 c-0.1-0.1-0.2-0.2-0.2-0.3c0-0.1-0.1-0.3-0.1-0.4c0-0.3,0.1-0.5,0.3-0.7c0.2-0.2,0.6-0.3,0.9-0.3c0.1,0,0.1,0,0.2,0.1 c0.1,0,0.1,0.1,0.2,0.1c0.1,0,0.1,0.1,0.2,0.1c0,0,0.1,0.1,0.1,0.1c0,0.1,0.1,0.1,0.1,0.2c0,0.1,0,0.1,0.1,0.2c0,0.1,0,0.1,0,0.2 C13,26.1,13,26.3,12.9,26.4z M17.7,26.7c0,0-0.1,0.1-0.2,0.1c0,0-0.1,0.1-0.2,0.1c-0.1,0-0.1,0-0.2,0.1c-0.1,0-0.1,0-0.2,0 c-0.1,0-0.1,0-0.2,0c-0.1,0-0.1,0-0.2-0.1c-0.1,0-0.1-0.1-0.2-0.1c0,0-0.1-0.1-0.1-0.1C16.1,26.5,16,26.3,16,26c0-0.1,0-0.1,0-0.2 c0-0.1,0-0.1,0.1-0.2c0-0.1,0-0.1,0.1-0.2c0-0.1,0.1-0.1,0.1-0.1c0,0,0.1-0.1,0.1-0.1c0.1,0,0.1-0.1,0.2-0.1c0.1,0,0.1,0,0.2-0.1 c0.1,0,0.3,0,0.4,0c0.1,0,0.1,0,0.2,0.1c0.1,0,0.1,0.1,0.2,0.1c0.1,0,0.1,0.1,0.2,0.1c0,0,0.1,0.1,0.1,0.1c0,0.1,0.1,0.1,0.1,0.2 c0,0.1,0,0.1,0.1,0.2c0,0.1,0,0.1,0,0.2C18,26.3,17.9,26.5,17.7,26.7z"/><path d="M30,14c0-0.1,0-0.2-0.1-0.3c0,0,0,0,0,0l-5-11C24.7,2.2,24.4,2,24,2h-3c0,0,0,0,0,0h-4c-0.2,0-0.3,0-0.5,0.1 c0,0-0.1,0-0.1,0.1c0,0,0,0,0,0v0c-0.1,0.1-0.2,0.1-0.2,0.2l-6,8c0,0.1-0.1,0.1-0.1,0.2c0,0,0,0,0,0.1c0,0.1-0.1,0.2-0.1,0.3 c0,0,0,0,0,0v4H8c-2.8,0-5,2.2-5,5c0,0.6,0.4,1,1,1h15c0.6,0,1-0.4,1-1v-4c0-0.1,0-0.2-0.1-0.4c0,0,0-0.1-0.1-0.1 c0-0.1,0-0.1-0.1-0.2l-3.7-4.6L17.8,4h2.6L25,14.1l-2,0.6V14c0-0.6-0.4-1-1-1s-1,0.4-1,1v2c0,0,0,0,0,0.1c0,0.1,0,0.1,0,0.2 c0,0.1,0.1,0.2,0.1,0.3c0,0,0,0.1,0,0.1l1.1,1.7c0.7,1.1,2,1.8,3.3,1.8c1.9,0,3.5-1.3,3.9-3.2l0.5-2.6C30,14.1,30,14.1,30,14 C30,14,30,14,30,14z M12,12h2.5l2.4,3h-0.4c-0.8,0-1.6-0.5-2-1.4c-0.2-0.4-0.5-0.6-0.9-0.6H12V12z M14.8,7.6L14.2,10H13L14.8,7.6z  M22.6,4h0.8l4.3,9.4l-0.7,0.2L22.6,4z"/></svg>',
             "benefits_list": [
-                "Provides an unyielding, geotechnically verified structural footprint.",
-                "Diverts destructive surface stormwater safely away from foundations.",
-                "Prevents dangerous structural shifting or uneven building settlement.",
-                "Creates perfect structural datums for subsequent frame trades.",
-                "Excellent sub-base preparation for roads, paths, and slabs."
+                "Build with confidence on a stable and properly prepared foundation.",
+                "Reduce the risk of future movement, settlement, and costly structural issues.",
+                "Protect your property with effective drainage and water management solutions.",
+                "Keep construction running smoothly with accurate site levels and preparation.",
+                "Create a durable base for driveways, pathways, slabs, and external works."
             ]
         },
         {
@@ -67,19 +67,19 @@ def seed_database():
             "trade_title" : "Bricklayers",
             "category_id" : 2,
             "slug": "bricklaying",
-            "short_desc": "We build high-capacity load-bearing envelopes and hand-dress premium facades to secure the physical durability of your building asset.",
+            "short_desc": "Bring your vision to life with precision bricklaying that delivers lasting strength, professional craftsmanship, and an attractive finish that adds value to your property.",
             "desc": (
-                "Establish solid building parameters with our specialist bricklaying and structural masonry solutions. "
-                "We construct load-bearing exterior brick envelopes, internal blockwork acoustic partitions, retaining earth walls, and elegant natural stone features. "
-                "Our bricklayers focus heavily on meticulous alignment, structurally verified mortar mixes, and seamless historical pointing matching."
+                "Create durable, visually impressive structures with professional bricklaying tailored to the needs of your project. "
+                "Whether you're constructing new walls, extensions, boundary features, or structural masonry elements, high-quality brickwork provides the strength, stability, and appearance your development depends on. "
+                "By ensuring accurate alignment, consistent finishes, and robust construction methods, you can achieve a property that not only looks exceptional but also stands the test of time."
             ),
             "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="bricklaying-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><g><path d="M9,19v-4c0-0.6-0.4-1-1-1H1c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h7C8.6,20,9,19.6,9,19z"/><path d="M31,14h-7c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h7c0.6,0,1-0.4,1-1v-4C32,14.4,31.6,14,31,14z"/><path d="M12,14c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h8c0.6,0,1-0.4,1-1v-4c0-0.6-0.4-1-1-1H12z"/><path d="M6,12h8c0.6,0,1-0.4,1-1V7c0-0.6-0.4-1-1-1H6C5.4,6,5,6.4,5,7v4C5,11.6,5.4,12,6,12z"/><path d="M18,12h8c0.6,0,1-0.4,1-1V7c0-0.6-0.4-1-1-1h-8c-0.6,0-1,0.4-1,1v4C17,11.6,17.4,12,18,12z"/><path d="M14,22H6c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h8c0.6,0,1-0.4,1-1v-4C15,22.4,14.6,22,14,22z"/><path d="M26,22h-8c-0.6,0-1,0.4-1,1v4c0,0.6,0.4,1,1,1h8c0.6,0,1-0.4,1-1v-4C27,22.4,26.6,22,26,22z"/></g></svg>',
             "benefits_list": [
-                "Maximum load-bearing capacities for multi-story additions.",
-                "Outstanding built-in fire-resistance characteristics.",
-                "Virtually zero long-term degradation or maintenance costs.",
-                "Superior thermal mass attributes for climate regulation.",
-                "Excellent acoustic dampening between adjacent spaces."
+                "Achieve a high-quality finish that enhances the appearance of your property.",
+                "Benefit from durable construction designed for long-term performance.",
+                "Increase property value with professionally built brickwork features.",
+                "Ensure structural integrity through accurate and dependable workmanship.",
+                "Create walls, extensions, and external features that complement the overall design."
             ]
         },
         {
@@ -87,19 +87,19 @@ def seed_database():
             "trade_title" : "Carpenters",
             "category_id" : 2,
             "slug": "carpentry",
-            "short_desc": "We erect precision structural timber frameworks, configure complex heavy formwork, and install bespoke millwork to optimize internal space layouts.",
+            "short_desc": "Transform your property with expert carpentry that combines precision craftsmanship, practical functionality, and high-quality finishes tailored to your space.",
             "desc": (
-                "From structural skeletal frames to high-end architectural finishes, our carpentry services cover all timber requirements. "
-                "We execute first-fix roofing frameworks, heavy concrete shuttering formwork, and precise window/door installations. "
-                "Our joiners also craft premium second-fix details including skirting, bespoke fitted cabinetry, and high-end millwork pieces."
+                "Enhance the comfort, character, and value of your property with professional carpentry solutions designed around your requirements. "
+                "From structural timber frameworks and roofing components to bespoke interior features, fitted storage, doors, and finishing joinery, quality carpentry helps bring every element of a project together. "
+                "With careful attention to detail, precise workmanship, and durable materials, you can achieve beautifully finished spaces that are both functional and built to last."
             ),
             "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32" xml:space="preserve"><path d="M31,22.9h-1.9c0.3-2.1,0.3-4.1-0.1-6.1c-0.1-0.3-0.3-0.6-0.6-0.7c-0.3-0.1-0.6-0.1-0.9,0l-0.6,0.4c-0.7-1.9-1.8-3.7-3.2-5.2 c-0.2-0.2-0.5-0.4-0.8-0.3c-0.3,0-0.6,0.2-0.8,0.5l-0.4,0.6c-1.6-1.3-3.4-2.3-5.4-3C16,9,15.7,9.1,15.4,9.3C15.2,9.5,15,9.8,15,10.1 v0.7c-2.1-0.3-4.1-0.3-6.1,0.1c-0.3,0.1-0.6,0.3-0.7,0.6s-0.1,0.6,0,0.9l0.4,0.6c-1.9,0.7-3.7,1.8-5.2,3.2C3.1,16.5,3,16.8,3,17.1 c0,0.3,0.2,0.6,0.5,0.8l0.6,0.4c-1.2,1.4-2,3-2.7,4.7H1c-0.6,0-1,0.4-1,1s0.4,1,1,1h1.2h5.8h16.2h3.8H31c0.6,0,1-0.4,1-1 S31.6,22.9,31,22.9z M19,22.9c0-1.6-1.3-2.9-3-2.9s-3,1.3-3,2.9H7c0.5-4.5,4.4-8.1,9-8.1s8.5,3.5,9,8.1H19z"/></svg>',
             "benefits_list": [
-                "Structural precision for perfectly plumb walls and roofs.",
-                "Bespoke, custom-tailored storage and design layout options.",
-                "Utilizes premium timber species for lasting aesthetic beauty.",
-                "Increases the luxurious feel and value of interior spaces.",
-                "Seamless integration with electrical and plumbing access pathways."
+                "Create attractive, functional spaces tailored to your lifestyle and needs.",
+                "Add value and character to your property with skilled craftsmanship.",
+                "Enjoy durable timber installations designed for long-term performance.",
+                "Achieve a seamless finish that complements the overall design of your project.",
+                "Benefit from bespoke solutions that maximise space, practicality, and aesthetics."
             ]
         },
         {
@@ -107,39 +107,39 @@ def seed_database():
             "trade_title" : "Roofers",
             "category_id" : 2,
             "slug": "roofing",
-            "short_desc": "We seal the entire building envelope against harsh elements, deploying multi-layer waterproofing barriers to eliminate water damage vectors.",
+            "short_desc": "Protect your property with professional roofing solutions that enhance weather resistance, improve durability, and provide long-term peace of mind.",
             "desc": (
-                "Protect your asset from the elements with our comprehensive roofing and external envelope services. "
-                "We specialize in full structural roof installations, localized leak repairs, tile replacements, flat-roof GRP systems, and advanced below-grade basement tanking. "
-                "Our team deploys cutting-edge weather protection wrappers and liquid membranes to keep your entire asset completely dry."
+                "Secure your home or development with high-quality roofing designed to withstand the elements while complementing the appearance of your property. "
+                "Whether you're installing a new roof, replacing ageing materials, or upgrading roofing components, expert workmanship helps ensure reliable protection and lasting performance. "
+                "By investing in a well-constructed roof, you can safeguard your property from weather-related damage, improve energy efficiency, and maintain the value and integrity of your building for years to come."
             ),
             "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><g><path d="M29,19h-4.5c-0.3,0-0.5-0.1-0.7-0.3L16,10.5l-7.8,8.2C8,18.9,7.8,19,7.5,19H3c-0.4,0-0.8-0.2-0.9-0.6 C1.9,18,2,17.6,2.3,17.3l13-14c0.4-0.4,1.1-0.4,1.5,0l13,14c0.3,0.3,0.3,0.7,0.2,1.1C29.8,18.8,29.4,19,29,19z"/></g><path d="M24.5,21c-0.8,0-1.6-0.3-2.2-0.9L16,13.4l-6.3,6.7C9.1,20.7,8.3,21,7.5,21H6v7c0,0.6,0.4,1,1,1h18c0.6,0,1-0.4,1-1v-7H24.5z"/></svg>',
             "benefits_list": [
-                "Guarantees total weatherproofing against harsh elements.",
-                "Prevents expensive timber rot and internal structural damage.",
-                "Improves roof insulation to lock in building heat.",
-                "Prevents catastrophic basement flooding and damp ingress.",
-                "Saves thousands in structural water damage restorations."
+                "Protect your property from rain, wind, and other harsh weather conditions.",
+                "Reduce the risk of costly water ingress and structural damage.",
+                "Improve the long-term value and appearance of your property.",
+                "Benefit from durable roofing systems designed for lasting performance.",
+                "Enhance energy efficiency and comfort throughout the building."
             ]
         },
         {
-            "title": "Drywall & Partitioning",
-            "trade_title" : "Drywall installers",
+            "title": "Partitioning",
+            "trade_title" : "Partitioniers",
             "category_id" : 2,
-            "slug": "drywall-and-partitioning",
-            "short_desc": "We isolate internal thermal and acoustic pathways, assembling specialized fire-rated partitions to maximize room-to-room containment.",
+            "slug": "partitioning",
+             "short_desc": "Maximise the functionality of your property by creating flexible, well-organised spaces that support changing needs without the cost of major structural alterations.",
             "desc": (
-                "Craft interior space plans with our high-speed drywall and ceiling installation workflows. "
-                "We erect heavy-duty metal stud frame networks, hang specialized fire/moisture drywall boards, and lay down extensive high-performance acoustic and thermal insulation batts. "
-                "Our tapers and jointers finish with flawless joint sanding, ensuring surfaces are ready for fast decorating."
+                "Transform open areas into practical, efficient environments with professional partitioning solutions designed around the way you use your space. "
+                "Whether you're creating additional rooms, improving privacy, defining work areas, or optimising the layout of a commercial or residential property, expertly installed partitions provide a fast and effective solution. "
+                "By making better use of available space, you can improve comfort, organisation, and functionality while maintaining a clean, professional finish that complements the overall design of the property."
             ),
             "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-brick-wall-icon lucide-brick-wall"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M12 9v6"/><path d="M16 15v6"/><path d="M16 3v6"/><path d="M3 15h18"/><path d="M3 9h18"/><path d="M8 15v6"/><path d="M8 3v6"/></svg>',
             "benefits_list": [
-                "Rapid internal room configuration and layout adjustments.",
-                "Enforces strict fire-retardant barriers between rooms.",
-                "Traps internal ambient heat to cut structural energy waste.",
-                "Creates flat, uniform surfaces free from structural buckling.",
-                "Conceals ugly electrical feeds and mechanical ventilation lines."
+                "Create additional rooms or zones without major structural work.",
+                "Improve privacy and separation within homes, offices, or commercial spaces.",
+                "Make better use of available floor space and building layouts.",
+                "Adapt spaces more easily to changing requirements and future needs.",
+                "Achieve a clean, professional finish that enhances the overall environment."
             ]
         },
         {
@@ -147,19 +147,19 @@ def seed_database():
             "trade_title" : "Plasterers",
             "category_id" : 2,
             "slug": "plastering",
-            "short_desc": "We flatten and restore damaged structural substrates, applying crisp skim coats and external render to establish ideal paint-ready surfaces.",
+            "short_desc": "Achieve smooth, flawless walls and ceilings that create the perfect foundation for decorating, improving both the appearance and value of your property.",
             "desc": (
-                "Achieve flat, flawless, and highly durable surfaces with our professional plastering and rendering services. "
-                "We handle premium internal skimming, crisp dry-lining installations, and intensive surface restorations. "
-                "For exterior envelopes, our high-grade rendering shields your masonry from weather damage while modernizing your property's exterior aesthetic."
+                "Transform interior spaces with professional plastering that delivers clean, durable surfaces ready for painting, wallpapering, or finishing treatments. "
+                "Whether you're renovating existing rooms, repairing damaged surfaces, or completing a new build, high-quality plastering helps create a polished and professional appearance throughout the property. "
+                "By ensuring smooth, even finishes and long-lasting durability, you can enhance the overall look, feel, and quality of your living or working environment while preparing it for years of use."
             ),
             "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><path d="M28.4,3.6c-0.7-0.7-1.6-0.9-2.5-0.8h0l-14,2.7C10.6,5.8,9.6,6.7,9.2,8c-0.4,1.2-0.1,2.5,0.8,3.4l4.6,4.6l-0.9,0.9l-0.8-0.8 c-0.4-0.4-1-0.4-1.4-0.1l-7.6,6.4c-0.9,0.7-1.4,1.8-1.4,2.9c0,1.1,0.4,2.2,1.2,3c0.8,0.8,1.8,1.2,2.9,1.2c0.1,0,0.1,0,0.2,0 c1.1,0,2.2-0.6,2.9-1.4l6.4-7.6c0.3-0.4,0.3-1-0.1-1.4l-0.8-0.8l0.9-0.9l4.6,4.6c0.7,0.7,1.5,1,2.4,1c0.3,0,0.7-0.1,1-0.2 c1.2-0.4,2.2-1.4,2.4-2.7l2.7-14C29.3,5.2,29,4.3,28.4,3.6z"/></svg>',
             "benefits_list": [
-                "Creates perfectly smooth surfaces for seamless painting.",
-                "Greatly improves property insulation and thermal efficiency.",
-                "Effectively seals out external damp and structural moisture.",
-                "Modernizes dated brickwork facades and external walls.",
-                "Adds an excellent extra layer of internal acoustic soundproofing."
+                "Create perfectly smooth surfaces ready for decoration and finishing.",
+                "Improve the appearance and overall quality of interior spaces.",
+                "Repair damaged or uneven walls and ceilings for a refreshed look.",
+                "Increase the value and appeal of your property with professional finishes.",
+                "Enjoy durable surfaces designed to withstand everyday wear and tear."
             ]
         },
         {
@@ -167,41 +167,41 @@ def seed_database():
             "trade_title" : "Electricians",
             "category_id" : 1,
             "slug": "electrical-work",
-            "short_desc": "We eliminate power and gas hazards, implementing fully certified rewires, modern consumer units, and energy-efficient heating networks.",
+            "short_desc": "Power your property with safe, reliable electrical installations that enhance convenience, improve functionality, and support modern living and working environments.",
             "desc": (
-                "Our certified electrical and mechanical services provide complete safety, compliance, and modern functionality for your property infrastructure. "
-                "We handle everything from full house rewires and consumer unit upgrades to high-efficiency boiler installations and complex central heating layouts. "
-                "Every job is strictly tested and certified to adhere to current safety and building regulations."
+                "Create a property that is fully equipped for the demands of everyday life with professional electrical installations designed around your needs. "
+                "From integrated wiring and consumer units to plug sockets, lighting systems, switches, and specialist electrical fittings, quality electrical work ensures every space is safe, efficient, and practical to use. "
+                "By investing in expertly installed electrical systems, you can improve comfort, support future technologies, and enjoy dependable performance throughout your home or commercial property for years to come."
             ),
             "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"> <path d="M29.7,17.3l-13-14c-0.4-0.4-1.1-0.4-1.5,0l-13,14C2,17.6,1.9,18,2.1,18.4C2.2,18.8,2.6,19,3,19h3v9c0,0.6,0.4,1,1,1h7 c0.6,0,1-0.4,1-1s-0.4-1-1-1H8v-8.2c0.1,0,0.2-0.1,0.2-0.2l7.8-8.2l7.8,8.2c0.1,0.1,0.1,0.1,0.2,0.2V27h-5c-1.1,0-2-0.9-2-2 c0,0,0-0.1,0-0.1c1.7-0.4,3-2,3-3.9v-3c0-0.6-0.4-1-1-1v-2c0-0.6-0.4-1-1-1s-1,0.4-1,1v2h-2v-2c0-0.6-0.4-1-1-1s-1,0.4-1,1v2	c-0.6,0-1,0.4-1,1v3c0,1.9,1.3,3.4,3,3.9c0,0,0,0.1,0,0.1c0,2.2,1.8,4,4,4h6c0.6,0,1-0.4,1-1v-9h3c0.4,0,0.8-0.2,0.9-0.6 C30.1,18,30,17.6,29.7,17.3z"/></svg>',
             "benefits_list": [
-                "Full regulatory compliance and safety certification.",
-                "Eliminates dangerous fire, electrical shock, and leak hazards.",
-                "Reduces energy bills with modern, smart control systems and boilers.",
-                "Ensures consistent, reliable power delivery and hot water distribution.",
-                "Future-proofs your property for high-load modern appliances."
+                "Enjoy safe and reliable electrical systems throughout your property.",
+                "Enhance convenience with well-planned power, lighting, and socket locations.",
+                "Improve the functionality of living and working spaces.",
+                "Support modern appliances, technologies, and future electrical requirements.",
+                "Increase property value with professionally installed electrical infrastructure."
             ]
         },
         {
-                    "title": "Plumbing",
-                    "trade_title" : "Plumbers",
-                    "category_id" : 1,
-                    "slug": "plumbing",
-                    "short_desc": "We eliminate power and gas hazards, implementing fully certified rewires, modern consumer units, and energy-efficient heating networks.",
-                    "desc": (
-                        "Our certified electrical and mechanical services provide complete safety, compliance, and modern functionality for your property infrastructure. "
-                        "We handle everything from full house rewires and consumer unit upgrades to high-efficiency boiler installations and complex central heating layouts. "
-                        "Every job is strictly tested and certified to adhere to current safety and building regulations."
-                    ),
-                    "svg" : '<svg fill="currentColor" width="24px" height="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g> <path d="M18.8,25c-0.5,0.5-0.8,1.2-0.8,2v2c0,0.6,0.4,1,1,1h10c0.6,0,1-0.4,1-1v-2c0-0.8-0.3-1.5-0.8-2H18.8z"></path> <path d="M13.2,7C13.7,6.5,14,5.8,14,5V3c0-0.6-0.4-1-1-1H3C2.4,2,2,2.4,2,3v2c0,0.8,0.3,1.5,0.8,2H13.2z"></path> <path d="M18.7,20h1.1c0.1,0,0.2,0.1,0.2,0.2V23h8v-4c0-3.9-3.1-7-7-7h-2.3c-0.3-0.6-1-1-1.7-1h-2c-0.7,0-1.4,0.4-1.7,1h-1.1 c-0.1,0-0.2-0.1-0.2-0.2V9H4v4c0,3.9,3.1,7,7,7h2.3c0.3,0.6,1,1,1.7,1h2C17.7,21,18.4,20.6,18.7,20z"></path> </g> </g></svg>',
-                    "benefits_list": [
-                        "Full regulatory compliance and safety certification.",
-                        "Eliminates dangerous fire, electrical shock, and leak hazards.",
-                        "Reduces energy bills with modern, smart control systems and boilers.",
-                        "Ensures consistent, reliable power delivery and hot water distribution.",
-                        "Future-proofs your property for high-load modern appliances."
-                    ]
-                },
+            "title": "Plumbing",
+            "trade_title" : "Plumbers",
+            "category_id" : 1,
+            "slug": "plumbing",
+             "short_desc": "Equip your property with dependable plumbing systems that provide efficient water distribution, reliable drainage, and everyday comfort throughout your home or commercial space.",
+            "desc": (
+                "Ensure your property functions smoothly with professional plumbing installations designed to support modern living and working environments. "
+                "From water supply pipework and drainage systems to kitchens, bathrooms, sanitaryware, and utility connections, quality plumbing creates the infrastructure that keeps a building operating efficiently. "
+                "By investing in expertly installed plumbing systems, you can improve comfort, reduce the risk of future issues, and enjoy reliable access to clean water and effective waste management for years to come."
+            ),
+            "svg" : '<svg fill="currentColor" width="24px" height="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 32 32" xml:space="preserve"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><!-- Uploaded to: SVG Repo, www.svgrepo.com, Generator: SVG Repo Mixer Tools --> <g> <path d="M18.8,25c-0.5,0.5-0.8,1.2-0.8,2v2c0,0.6,0.4,1,1,1h10c0.6,0,1-0.4,1-1v-2c0-0.8-0.3-1.5-0.8-2H18.8z"></path> <path d="M13.2,7C13.7,6.5,14,5.8,14,5V3c0-0.6-0.4-1-1-1H3C2.4,2,2,2.4,2,3v2c0,0.8,0.3,1.5,0.8,2H13.2z"></path> <path d="M18.7,20h1.1c0.1,0,0.2,0.1,0.2,0.2V23h8v-4c0-3.9-3.1-7-7-7h-2.3c-0.3-0.6-1-1-1.7-1h-2c-0.7,0-1.4,0.4-1.7,1h-1.1 c-0.1,0-0.2-0.1-0.2-0.2V9H4v4c0,3.9,3.1,7,7,7h2.3c0.3,0.6,1,1,1.7,1h2C17.7,21,18.4,20.6,18.7,20z"></path> </g> </g></svg>',
+            "benefits_list": [
+                "Enjoy reliable access to clean water throughout your property.",
+                "Improve the functionality and comfort of kitchens, bathrooms, and utility spaces.",
+                "Reduce the risk of leaks, blockages, and costly water-related damage.",
+                "Benefit from efficient drainage and waste management systems.",
+                "Increase the value and long-term performance of your property with professional plumbing installations."
+            ]
+        },
                 
         
         {
@@ -209,19 +209,19 @@ def seed_database():
             "trade_title" : "Glazers",
             "category_id" : 2,
             "slug": "glazing",
-            "short_desc": "We reinforce building frontages and optimize daylight capture, installing high-security double/triple glazing with strict weather seals.",
+            "short_desc": "Enhance your property with high-quality glazing and window installations that improve natural light, energy efficiency, security, and overall comfort.",
             "desc": (
-                "Maximize natural light capture and thermal performance with our advanced glazing solutions. "
-                "We coordinate the safe installation of structural double/triple glazed window frameworks, glass bi-fold entries, robust retail storefront facades, and sprawling multistory curtain walls. "
-                "Our glass technicians enforce perfect weatherproofing seals and heavy-duty hardware alignment on every pane."
+                "Transform the appearance and performance of your property with professionally installed windows and glazing solutions. "
+                "Whether you're upgrading existing units or fitting windows as part of a new build, quality glazing helps create brighter, more comfortable living and working spaces while improving the building's thermal performance. "
+                "By investing in modern window installations, you can reduce heat loss, enhance security, minimise external noise, and add lasting value to your property through improved aesthetics and functionality."
             ),
             "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><g><path d="M17,15h13V3c0-0.6-0.4-1-1-1H17V15z M25.7,5.3c0.4,0.4,0.4,1,0,1.4l-5,5C20.5,11.9,20.3,12,20,12s-0.5-0.1-0.7-0.3 c-0.4-0.4-0.4-1,0-1.4l5-5C24.7,4.9,25.3,4.9,25.7,5.3z M19.3,6.3l1-1c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1,1C20.5,7.9,20.3,8,20,8 s-0.5-0.1-0.7-0.3C18.9,7.3,18.9,6.7,19.3,6.3z"/><path d="M15,15V2H3C2.4,2,2,2.4,2,3v12H15z M4.3,6.3l1-1c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1,1C5.5,7.9,5.3,8,5,8S4.5,7.9,4.3,7.7 C3.9,7.3,3.9,6.7,4.3,6.3z M4.3,10.3l5-5c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-5,5C5.5,11.9,5.3,12,5,12s-0.5-0.1-0.7-0.3 C3.9,11.3,3.9,10.7,4.3,10.3z"/><path d="M15,17H2v12c0,0.6,0.4,1,1,1h12V17z M4.3,20.3l1-1c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1,1C5.5,21.9,5.3,22,5,22 s-0.5-0.1-0.7-0.3C3.9,21.3,3.9,20.7,4.3,20.3z M5.7,25.7C5.5,25.9,5.3,26,5,26s-0.5-0.1-0.7-0.3c-0.4-0.4-0.4-1,0-1.4l5-5 c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4L5.7,25.7z"/><path d="M17,17v13h12c0.6,0,1-0.4,1-1V17H17z M19.3,20.3l1-1c0.4-0.4,1-0.4,1.4,0s0.4,1,0,1.4l-1,1C20.5,21.9,20.3,22,20,22 s-0.5-0.1-0.7-0.3C18.9,21.3,18.9,20.7,19.3,20.3z M25.7,20.7l-5,5C20.5,25.9,20.3,26,20,26s-0.5-0.1-0.7-0.3c-0.4-0.4-0.4-1,0-1.4 l5-5c0.4-0.4,1-0.4,1.4,0S26.1,20.3,25.7,20.7z"/></g></svg>',
             "benefits_list": [
-                "Advanced U-value optimization to trap internal ambient heat.",
-                "Outstanding noise reduction from bustling urban streets.",
-                "Dramatically maximizes natural day-lighting into core rooms.",
-                "High-security toughened glass combinations to stop intrusions.",
-                "Imparts a highly striking, modern architectural facade appearance."
+                "Increase natural light to create brighter and more inviting spaces.",
+                "Improve energy efficiency and reduce heat loss throughout the property.",
+                "Enhance security with modern, professionally installed window systems.",
+                "Reduce external noise for a quieter and more comfortable environment.",
+                "Boost the appearance and value of your property with attractive glazing solutions."
             ]
         },
         {
@@ -229,99 +229,99 @@ def seed_database():
             "trade_title" : "Floor Tilers",
             "category_id" : 3,
             "slug": "floor-tiling",
-            "short_desc": "We level subfloors and seal wet zones, installing precision-aligned hardwood, porcelain, and safety vinyl to handle heavy daily wear.",
+            "short_desc": "Enhance your property with professionally installed floor tiling that combines durability, practicality, and timeless style for busy residential and commercial spaces.",
             "desc": (
-                "Get a professional surface transformation using our comprehensive covering and tiling services. "
-                "We carefully analyze subfloor moisture levels, apply self-leveling screeds, and install premium ceramic, porcelain, solid hardwood, or Luxury Vinyl Tiles (LVT). "
-                "From geometric layouts to complete wet-room tanking, we guarantee watertight, long-lasting finishes."
+                "Create attractive, hard-wearing floors that are built to withstand everyday use while complementing the design of your property. "
+                "Whether you're renovating a kitchen, bathroom, hallway, living area, or commercial space, quality floor tiling provides a durable and low-maintenance surface that performs for years to come. "
+                "By choosing expertly laid floor tiles, you can achieve a flawless finish that improves the appearance of your interior, simplifies cleaning and maintenance, and adds lasting value to your property."
             ),
             "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-inspection-panel-icon lucide-inspection-panel"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>',
             "benefits_list": [
-                "Flawlessly level surfaces without squeaks or structural dips.",
-                "Highly durable composition designed for punishing foot traffic.",
-                "Complete water and moisture resistance for wet zones and bathrooms.",
-                "Provides an insulated underfoot barrier that dampens impact sound.",
-                "Extremely easy to clean and maintain over time."
+                "Achieve a stylish, professional finish that enhances the overall appearance of your space.",
+                "Benefit from durable flooring designed to withstand heavy daily use.",
+                "Enjoy low-maintenance surfaces that are easy to clean and care for.",
+                "Improve the value and appeal of your property with high-quality tiled flooring.",
+                "Choose from a wide range of finishes to match your design preferences and interior style."
             ]
         },
-         {
-                    "title": "Wall Tiling",
-                "trade_title" : "Wall tilers",
-                    "category_id" : 3,
-                    "slug": "wall-tiling",
-                    "short_desc": "We level subfloors and seal wet zones, installing precision-aligned hardwood, porcelain, and safety vinyl to handle heavy daily wear.",
-                    "desc": (
-                        "Get a professional surface transformation using our comprehensive covering and tiling services. "
-                        "We carefully analyze subfloor moisture levels, apply self-leveling screeds, and install premium ceramic, porcelain, solid hardwood, or Luxury Vinyl Tiles (LVT). "
-                        "From geometric layouts to complete wet-room tanking, we guarantee watertight, long-lasting finishes."
-                    ),
-                    "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-inspection-panel-icon lucide-inspection-panel"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>',
-                    "benefits_list": [
-                        "Flawlessly level surfaces without squeaks or structural dips.",
-                        "Highly durable composition designed for punishing foot traffic.",
-                        "Complete water and moisture resistance for wet zones and bathrooms.",
-                        "Provides an insulated underfoot barrier that dampens impact sound.",
-                        "Extremely easy to clean and maintain over time."
-                    ]
-                },
+        {
+            "title": "Wall Tiling",
+            "trade_title" : "Wall tilers",
+            "category_id" : 3,
+            "slug": "wall-tiling",
+            "short_desc": "Elevate the appearance and practicality of your interiors with expertly installed wall tiling that delivers lasting durability, easy maintenance, and a premium finish.",
+            "desc": (
+                "Enhance kitchens, bathrooms, utility rooms, and commercial spaces with professional wall tiling designed to combine style with everyday practicality. "
+                "Whether you're creating a contemporary feature wall, protecting surfaces in high-moisture areas, or completing a full renovation, quality wall tiling provides an attractive and durable solution. "
+                "By choosing expertly fitted tiles, you can achieve a flawless finish that is easy to maintain, resistant to daily wear, and capable of enhancing both the appearance and value of your property for years to come."
+            ),
+            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-inspection-panel-icon lucide-inspection-panel"><rect width="18" height="18" x="3" y="3" rx="2"/></svg>',
+            "benefits_list": [
+                "Create elegant, professional-looking interiors with a high-quality finish.",
+                "Protect walls from moisture, stains, and everyday wear and tear.",
+                "Enjoy low-maintenance surfaces that are simple to clean and maintain.",
+                "Enhance the value and visual appeal of your property.",
+                "Choose from a wide range of styles, colours, and finishes to suit your design goals."
+            ]
+        },
         {
             "title": "Painting",
             "trade_title" : "Painters",
             "category_id" : 3,
             "slug": "painting",
-            "short_desc": "We resolve substrate defects via power sanding and priming, delivering premium architectural paint and wallpaper coatings.",
+             "short_desc": "Refresh and personalise your property with professional painting services that enhance appearance, protect surfaces, and create spaces you'll enjoy for years to come.",
             "desc": (
-                "Bring your spaces to life with our comprehensive painting and decorating services. "
-                "We specialize in meticulous surface preparation—including power sanding, defect filling, and specialized stain-blocking primers—to guarantee a long-lasting finish. "
-                "From interior walls and woodwork trim to weather-resistant exterior rendering coatings and professional wallpaper hanging, we use premium materials to achieve a stunning aesthetic."
+                "Transform the look and feel of your property with high-quality painting that brings colour, character, and a flawless finish to every room. "
+                "Whether you're updating a single space, renovating an entire property, or completing a new build, professional painting helps create clean, attractive environments that reflect your style and vision. "
+                "By investing in expertly applied finishes, you can improve the overall appearance of your property, protect surfaces from everyday wear, and increase both the comfort and value of your home or commercial space."
             ),
             "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-paint-bucket-icon lucide-paint-bucket"><path d="M11 7 6 2"/><path d="M18.992 12H2.041"/><path d="M21.145 18.38A3.34 3.34 0 0 1 20 16.5a3.3 3.3 0 0 1-1.145 1.88c-.575.46-.855 1.02-.855 1.595A2 2 0 0 0 20 22a2 2 0 0 0 2-2.025c0-.58-.285-1.13-.855-1.595"/><path d="m8.5 4.5 2.148-2.148a1.205 1.205 0 0 1 1.704 0l7.296 7.296a1.205 1.205 0 0 1 0 1.704l-7.592 7.592a3.615 3.615 0 0 1-5.112 0l-3.888-3.888a3.615 3.615 0 0 1 0-5.112L5.67 7.33"/></svg>',
             "benefits_list": [
-                "Dramatically improves overall property curb appeal.",
-                "Complete color and space customization to your unique taste.",
-                "Erases surface wear and tear while protecting structural substrates.",
-                "Makes aged living and working environments feel brand new.",
-                "Boosts competitive buyer interest when listing on the market."
+                "Create bright, attractive spaces that reflect your personal style or brand.",
+                "Enhance the appearance and perceived value of your property.",
+                "Protect walls, ceilings, and woodwork from everyday wear and tear.",
+                "Refresh tired or outdated interiors and exteriors with a modern finish.",
+                "Enjoy a professional, long-lasting result that elevates the overall quality of your space."
             ]
         },
-         {
-                    "title": "Decorating",
-                    "trade_title" : "Decorators",
-                    "category_id" : 3,
-                    "slug": "decorating",
-                    "short_desc": "We resolve substrate defects via power sanding and priming, delivering premium architectural paint and wallpaper coatings.",
-                    "desc": (
-                        "Bring your spaces to life with our comprehensive painting and decorating services. "
-                        "We specialize in meticulous surface preparation—including power sanding, defect filling, and specialized stain-blocking primers—to guarantee a long-lasting finish. "
-                        "From interior walls and woodwork trim to weather-resistant exterior rendering coatings and professional wallpaper hanging, we use premium materials to achieve a stunning aesthetic."
-                    ),
-                    "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-paint-bucket-icon lucide-paint-bucket"><path d="M11 7 6 2"/><path d="M18.992 12H2.041"/><path d="M21.145 18.38A3.34 3.34 0 0 1 20 16.5a3.3 3.3 0 0 1-1.145 1.88c-.575.46-.855 1.02-.855 1.595A2 2 0 0 0 20 22a2 2 0 0 0 2-2.025c0-.58-.285-1.13-.855-1.595"/><path d="m8.5 4.5 2.148-2.148a1.205 1.205 0 0 1 1.704 0l7.296 7.296a1.205 1.205 0 0 1 0 1.704l-7.592 7.592a3.615 3.615 0 0 1-5.112 0l-3.888-3.888a3.615 3.615 0 0 1 0-5.112L5.67 7.33"/></svg>',
-                    "benefits_list": [
-                        "Dramatically improves overall property curb appeal.",
-                        "Complete color and space customization to your unique taste.",
-                        "Erases surface wear and tear while protecting structural substrates.",
-                        "Makes aged living and working environments feel brand new.",
-                        "Boosts competitive buyer interest when listing on the market."
-                    ]
-                },
+        {
+            "title": "Decorating",
+            "trade_title" : "Decorators",
+            "category_id" : 3,
+            "slug": "decorating",
+            "short_desc": "Bring personality, style, and sophistication to your property with professional decorating that transforms ordinary spaces into environments you'll be proud to showcase.",
+            "desc": (
+                "Create interiors that reflect your vision with expert decorating designed to enhance both the appearance and atmosphere of your property. "
+                "Whether you're refreshing a single room, renovating an entire home, or completing a commercial project, professional decorating helps bring together colours, finishes, textures, and design elements to achieve a cohesive and polished result. "
+                "By investing in high-quality decorating, you can create spaces that feel welcoming, stylish, and uniquely tailored to your preferences while increasing the overall appeal and value of your property."
+            ),
+            "svg" : '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-paint-bucket-icon lucide-paint-bucket"><path d="M11 7 6 2"/><path d="M18.992 12H2.041"/><path d="M21.145 18.38A3.34 3.34 0 0 1 20 16.5a3.3 3.3 0 0 1-1.145 1.88c-.575.46-.855 1.02-.855 1.595A2 2 0 0 0 20 22a2 2 0 0 0 2-2.025c0-.58-.285-1.13-.855-1.595"/><path d="m8.5 4.5 2.148-2.148a1.205 1.205 0 0 1 1.704 0l7.296 7.296a1.205 1.205 0 0 1 0 1.704l-7.592 7.592a3.615 3.615 0 0 1-5.112 0l-3.888-3.888a3.615 3.615 0 0 1 0-5.112L5.67 7.33"/></svg>',
+            "benefits_list": [
+                "Create beautiful, personalised spaces that reflect your style and taste.",
+                "Enhance the atmosphere and character of your home or commercial property.",
+                "Achieve a polished, professionally finished appearance throughout your interiors.",
+                "Increase the visual appeal and overall value of your property.",
+                "Transform outdated spaces into modern, welcoming environments."
+            ]
+        },
         {
             "title": "Site Clearance",
             "trade_title" : "Clearers",
             "category_id" : 1,
             "slug": "site-clearance",
-            "short_desc": "We isolate site hazards and fast-track development timelines, executing clean structural strip-outs and certified waste clearance.",
+            "short_desc": "Prepare your site for a successful build with professional site clearance that creates a safe, organised, and construction-ready environment from day one.",
             "desc": (
-                "Prepare your site safely and efficiently with our expert demolition and strip-out services. "
-                "We orchestrate controlled structural deconstructions, internal commercial strip-outs, and precise site clearance operations. "
-                "Our licensed workflows place critical focus on rigorous safety measures, toxic or hazardous material containment, and maximum recycling of structural wreckage."
+                "Start your project on the right footing with comprehensive site clearance designed to remove obstacles and prepare land for development. "
+                "Whether you're clearing vegetation, removing debris, dismantling unwanted structures, or preparing previously used land for construction, professional site clearance helps create a clean, safe, and accessible workspace. "
+                "By ensuring the site is properly prepared before construction begins, you can improve efficiency, reduce delays, and provide the ideal conditions for a smooth and successful building project."
             ),
             "svg" : '<svg fill="currentColor" height="24px" width="24px" version="1.1" id="groundworks-icon" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"  viewBox="0 0 32 32" xml:space="preserve"><path d="M31,25h-0.6l-7.7-8.7c-0.3-0.3-0.7-0.4-1.1-0.3C21.3,16.2,21,16.6,21,17h-2.2l-1.5-7.5c0-0.2-0.1-0.3-0.1-0.5H19 c0.6,0,1-0.4,1-1s-0.4-1-1-1h-4.7H12h-1c-1.7,0-3,1.3-3,3v3H4v-2c0-0.6-0.4-1-1-1s-1,0.4-1,1v2.2c-1.2,0.4-2,1.5-2,2.8v4 c0,0.5,0.1,1,0.3,1.4C0.1,21.9,0,22.4,0,23c0,2.2,1.8,4,4,4s4-1.8,4-4h4c0,2.2,1.8,4,4,4s4-1.8,4-4c0-1-0.4-2-1.1-2.7 c0-0.1,0.1-0.2,0.1-0.3v-1h2v3.6c0,1.2,0.5,2.3,1.3,3.1c0.8,0.8,1.9,1.3,3.1,1.3H30c0,0,0,0,0,0c0,0,0,0,0,0h1c0.6,0,1-0.4,1-1 S31.6,25,31,25z M14.3,9c0.5,0,0.9,0.4,1,0.9l1.3,6.4L13,14.7V9H14.3z M11,9v4.8l-1-0.4V10C10,9.4,10.4,9,11,9z M4,25 c-1.1,0-2-0.9-2-2s0.9-2,2-2s2,0.9,2,2S5.1,25,4,25z M16,25c-1.1,0-2-0.9-2-2s0.9-2,2-2s2,0.9,2,2S17.1,25,16,25z"/></svg>',
             "benefits_list": [
-                "Maintains rigorous site safety standards to eliminate risk.",
-                "Accelerates follow-on construction schedules via fast clearances.",
-                "Guarantees fully legal, documented hazardous waste disposal.",
-                "Minimizes dust, vibration, and noise impact on neighbors.",
-                "Promotes green building via meticulous material salvaging."
+                "Create a clean and construction-ready site from the outset of your project.",
+                "Improve safety by removing hazards, waste, and unwanted obstructions.",
+                "Reduce the risk of delays caused by poor site preparation.",
+                "Enable easier access for construction teams, equipment, and materials.",
+                "Establish the ideal foundation for efficient and successful project delivery."
             ]
         },
       
@@ -329,7 +329,7 @@ def seed_database():
 
     projects_data = [
         {
-            "title": "Collingwood Bachelor",
+            "title": "Seaford Extension",
             "slug": "collingwood-bachelor",
             "short_desc": "Full-scale interior and exterior renovation of a block of residential flats, transforming dilapidated units into modern, compliant, and highly rentable living spaces.",
             "desc": (
@@ -340,58 +340,15 @@ def seed_database():
             "featured": True,
             "type": "Commerical",
             "completed_at" : datetime.date(year=2026, month=2, day=19),
-            "units": [
-                {
-                    "title": "Flat One",
-                    "description": "The first of the set of flats, with some extra text here that explains it...",   
-                    "slug" : "flat-one"
-                },
-                {
-                    "title": "Flat Two",
-                    "description": "The second of the set of flats, with some extra text here that explains it...",   
-                    "slug" : "flat-two"
-
-                },
-                {
-                    "title": "Flat Three",
-                    "description": "The third of the set of flats, with some extra text here that explains it...",   
-                    "slug" : "flat-three"
-
-                },
-                {
-                    "title": "Flat Four",
-                    "description": "The third of the set of flats, with some extra text here that explains it...",   
-                    "slug" : "flat-four"
-
-                },
-                {
-                    "title": "Flat Five",
-                    "description": "The third of the set of flats, with some extra text here that explains it...",   
-                    "slug" : "flat-five"
-
-                },
-                {
-                    "title": "Flat Six",
-                    "description": "The third of the set of flats, with some extra text here that explains it...",   
-                    "slug" : "flat-six"
-
-                },
-                 {
-                    "title": "Penthouse",
-                    "description": "Overlooking the ... with some other desciption here about the unit.",   
-                    "slug" : "penthouse"
-
-                },
-
-            ]
         },
         {
-            "title": "Langley Play House Installation",
+            "title": "Langley Play House",
             "slug": "langley-play-house",
-            "short_desc": "Full-scale structural restoration, internal modernization, and extensive environmental landscaping of a traditional agricultural barn and its surrounding acreage.",
+            "short_desc": "Custom design and construction of a charming multi-story children's playhouse, featuring quality timber craftsmanship and a safe, imaginative outdoor play space.",
             "desc": (
-                "This comprehensive project focused on rescuing and transforming a neglected heritage barn while completely rejuvenating the surrounding topography. "
-                "The structural phase required extensive bricklaying and masonry stabilization to rebuild collapsing external walls, mend foundational cracking, and reinforce the primary timber frame supports. "
+                "This project involved the design and installation of a bespoke children's playhouse, created to provide a fun, safe, and imaginative space for outdoor play. "
+                "The build focused on quality timber construction, with careful attention to sturdy framing, weatherproofing, and child-friendly detailing throughout. "
+                "The finished playhouse was installed and finished on-site, blending naturally into the surrounding garden setting."
             ),
             "featured": True,
             "type" : "Residential",
@@ -558,34 +515,34 @@ def seed_database():
     ]
     meta_data = [
         {
-            "title": "Welcome to East Sussex Property Developments | Premium Construction & Trade Services",
-            "description": "East Sussex Property Developments delivers expert, fully certified construction, electrical, plumbing, plastering, and decorating services across Greater London and the Home Counties.",
-            "keywords": "ESPD, construction services, commercial fit-out, home renovations, certified electricians, professional plumbing, plastering contracting, London decorators"
+            "title": "East Sussex Property Developments | Property Development Services",
+            "description": "East Sussex Property Developments delivers professional, fully certified construction, electrical, plumbing, and decorating services across East Sussex.",
+            "keywords": "ESPD, construction services, property developers, home renovators, certified electricians, professional plumbing, contracting, East Sussex decorators"
         },
         {
-            "title": "Our Portfolio | Commercial Builds & Residential Modernization",
+            "title": "Our Projects | Property Developments across the South East",
             "description": "Explore our recent trade projects, including historic barn restorations, high-end commercial nightclub builds in Eastbourne, and multi-unit flat renovations.",
             "keywords": "construction portfolio, building case studies, nightclub fit-out Eastbourne, barn restoration, structural brickwork examples, ESPD projects"
         },
         {
-            "title": "Our Services | Certified Electrical, Gas, Plumbing & Building",
+            "title": "Our Services | Foundational, Structural & Decorative Services",
             "description": "From structural brickwork and flawless plastering to fully certified electrical rewires and comprehensive plumbing, discover our range of premium trade services.",
             "keywords": "accredited electrical engineering, boiler installation, home extensions, plastering rendering, interior decorating, commercial plumbing services"
         },
         {
-            "title": "Contact East Sussex Property Developments | Request a Project Consultation",
+            "title": "Contact Us | Request a Free Consultation",
             "description": "Get in touch with our team today for a comprehensive consultation on your upcoming residential or commercial build across London, Kent, Sussex, and Surrey.",
             "keywords": "contact ESPD, hire builders London, emergency plumbing Sussex, commercial trade quote, request electrical inspection, construction consultation"
         },
         {
             "title": "Areas We Serve | Eastbourne, Hastings, Bexhill, Brighton",
-            "description": "Looking for reliable tradesmen in Eastbourne and the surrounding areas? East Sussex Property Developments provides expert electrical, plumbing, gas, building, and decorating services straight to your doorstep. Check our coverage map and see if we serve your postcode today.",
-            "keywords": "ESPD areas covered, ESPD trade services, local plumbers, emergency electrician, builders near me, property maintenance Sussex, multi-trade company Eastbourne, gas engineers near me, local decorators, garden maintenance coverage area"
+            "description": "Looking for reliable tradesmen in Eastbourne and the surrounding areas? East Sussex Property Developments provides expert services to your doorstep.",
+            "keywords": "East Sussex Property Developers, Property Developers East Sussex, Building Services East Susex, Tradesmen in East Sussex, Builders in Eastbourne, Builders in Bexhill "
         },
         {
-            "title": "The ESPD Blog | Thoughts & Musings from The ESPD Team",
+            "title": "Our Blog | Stay up to date with our latest thoughts.",
             "description": "Get expert home maintenance advice, seasonal property tips, and trade insights from the pros at East Sussex Property Developments. Learn how to care for your plumbing, electrics, heating, and garden with our practical guides.",
-            "keywords": "East Sussex Property Developments blog, home maintenance tips, trade insights Eastbourne, DIY property advice, plumbing guides, electrical safety tips, renovation advice, seasonal garden maintenance, local building advice, ESPD news"
+            "keywords": "East Sussex Property Developments blog, building tips, trade insights Eastbourne, DIY property advice, Construction Guides, electrical safety tips, Renovation advice, seasonal garden maintenance, local building advice, East Sussex Builders News"
         },
     ]
 
@@ -626,7 +583,7 @@ def seed_database():
             "tag": "Areas",
 
             "subtitle" : (
-                "Proudly delivering professional trade services to homes and businesses across the South East and the surrounding communities."
+                "Proudly delivering professional trade services to homes and businesses across East Sussex."
             )
         },
          {
@@ -634,54 +591,67 @@ def seed_database():
             "tag": "Blog",
 
             "subtitle" : (
-                "Proudly delivering professional trade services to homes and businesses across the South East and the surrounding communities."
+                "We have a lot to say over here ar East Sussex Property Developments. Check for regular updates."
             )
         },
     ]
     
     article_data = [
         {
-            "title" : "How to spot a cowboy tradesman",
-            "slug" : "how-to-spot-a-cowboy-tradesman",
-            "subtitle" : "When you're looking for a tradesman, you don't want to be stuck with a cowboy, top tips on how to avoid!",
-            "abstract" : "When looking for a new builder, plumber, electrician, or plumber, it can be hard to seperate the good from the bad. Here are 10 top tips to avoid a costly choise mistake.",
+            "title" : "From Blueprint to Move-In Day: The Full Range of Trade Services Under One Roof",
+            "slug" : "from-blueprint-to-move-in-day-the-full-range-of-trade-services-under-one-roof",
+            "subtitle" : "Bringing bricklaying, electrical, plumbing, carpentry, roofing, and decorating services together to create a more coordinated and efficient building experience from start to finish.",
+            "abstract" : "Every successful building project relies on multiple skilled trades working in harmony. Each stage plays an essential role in the finished result.",
             "body_one" : f"""
-                    <h1>How to Spot a Cowboy Tradesman</h1>
-                    <p class="py-1">If you’re in Eastbourne or anywhere in the South East of England, hiring a reliable tradesman is crucial. Whether you need a plumber, electrician, or builder, the last thing you want is to fall victim to a cowboy tradesman—someone who cuts corners, overcharges, or simply doesn’t deliver. But how can you tell the difference between a trustworthy professional and a cowboy? Let’s dive into some key signs to watch out for, so you can protect your home and your wallet.</p>
+                <p class="py-1">
+                    A successful building project takes more than a good plan. It depends on skilled trades working together, in the right order, with clear communication from the first foundations to the final finishing touches. When one provider coordinates the work, the whole process can feel more straightforward.
+                </p>
 
-                    <h2>What Exactly Is a Cowboy Tradesman?</h2>
-                    <p class="py-1">Before we jump into the warning signs, it’s worth clarifying. A cowboy tradesman is not just someone who’s a bit rough around the edges or inexperienced; they’re often unscrupulous, unreliable, and sometimes downright dishonest. They might offer a tempting low quote, but the quality of their work, materials, or customer service leaves a lot to be desired. In the worst cases, they might disappear mid-job or cause more damage than they fix.</p>
+                <h2>One Team for Every Stage</h2>
 
-                    <h2>Spotting the Red Flags</h2>
-                    <p class="py-1">Here are some classic warning signs that you might be dealing with a cowboy tradesman:</p>
-                    <ul>
-                        <li>Unusually Low Quotes: If a quote sounds too good to be true, it probably is. Cowboy tradesmen often undercut the market to win jobs but then inflate costs with hidden extras or use cheap materials.</li>
-                        <li>No Written Contract or Receipt: Always ask for a written quote and a receipt. Cowboys tend to avoid paperwork to dodge accountability.</li>
-                        <li>Demanding Full Payment Upfront: Legitimate tradesmen usually ask for a deposit but never the full amount before work starts.</li>
-                        <li>Lack of References or Reviews: If they can’t provide previous customer testimonials or have no verifiable online presence, be cautious.</li>
-                        <li>Unmarked Vehicles or No ID: Genuine professionals often have branded vehicles and identification badges.</li>
-                        <li>Pressure to Start Immediately: Cowboys may push you to make quick decisions or start work without proper planning or permits.</li>
-                       
-                        <li>Poor Communication: If they’re difficult to contact, don’t return calls, or are vague about timelines, it’s a sign of trouble.</li>
-                    </ul>
-                    <h2>How to Protect Yourself</h2>
-                    <p class="py-1">Now that you know the signs, here are some steps you can take to avoid cowboy tradespeople:</p>
-                    <ul>
-                        <li>Do Your Homework: Check online reviews, ask friends and neighbours for recommendations, and verify credentials.</li>
-                        <li>Get Multiple Quotes: Comparing at least three quotes helps you understand the going rate and spot suspiciously low bids.</li>
-                        <li>Ask for Written Estimates and Contracts: Everything should be clear and agreed upon in writing before work begins.</li>
-                        <li>Check Insurance and Certifications: Make sure your tradesman is insured and holds any required licences for the job.</li>
-                        <li>Trust Your Gut: If something feels off, don’t be afraid to walk away.</li>
-                    </ul>
-                    Why It Pays to Choose Local and Reputable
-                    <p class="py-1">In Eastbourne and the South East, there are plenty of skilled, trustworthy tradespeople who take pride in their work. Choosing someone local not only supports your community but also means they have a reputation to uphold nearby. Plus, they’re more likely to respond promptly and stand behind their work.</p>
+                <p class="py-1">
+                    A single provider can bring together the trades needed to take a project from a set of plans to a finished space:
+                </p>
 
-                    <p class="py-1">Don’t let cowboy tradesmen spoil your home improvement projects. By staying alert, asking the right questions, and trusting reputable professionals, you can enjoy peace of mind and results that last.</p>
+                <ul>
+                    <li><span>Bricklaying</span> creates the structure, walls, and key architectural features.</li>
+                    <li><span>Electrical work</span> installs wiring, lighting, sockets, and other essential systems.</li>
+                    <li><span>Plumbing</span> provides water supply, drainage, and the fittings that make kitchens and bathrooms functional.</li>
+                    <li><span>Carpentry</span> covers structural timber, doors, frames, storage solutions, and detailed joinery.</li>
+                    <li><span>Roofing</span> protects the building from the elements and helps make it weatherproof.</li>
+                    <li><span>Painting and decorating</span> add the final colours, finishes, and details that make a space feel complete.</li>
+                </ul>
 
-                    <p class="py-1">Next week, we’ll share tips on what questions to ask before hiring any tradesperson—stay tuned!</p>
+                <p class="py-1">
+                    Each trade has its own expertise, but the work is closely connected. Electrical and plumbing routes may need to be planned before walls are closed. Carpentry must align with the wider layout, while roofing and bricklaying need to work together to protect the structure. Finishing work comes last, once the underlying work is ready.
+                </p>
 
-                    <p class="py-1">Thanks for reading, and here’s to smooth, stress-free projects in Eastbourne and beyond!</p>
-            """,
+                <h2>Why Coordination Matters</h2>
+
+                <p class="py-1">
+                With multiple trades involved, timing and communication are essential. If one task runs late or project requirements change, the next stage may need to adjust as well. A provider coordinating the trades can help keep everyone informed, schedule work efficiently, and resolve issues before they affect the wider project.
+                </p>
+
+                <p class="py-1">
+                Having one main point of contact can also make it easier to discuss schedules, priorities, and progress. Rather than relaying updates between separate contractors, clients can work with a coordinated service provider that understands how all stages of the project fit together.
+                </p>
+
+                <h2>A Smoother Path to Move-In Day</h2>
+
+                <p class="py-1">
+                Bringing bricklaying, electrical work, plumbing, carpentry, roofing, painting, and decorating under one roof can reduce the effort involved in managing a project. It supports a more joined-up approach, from the initial plans and structural work through to the finishing details.
+                </p>
+
+                <p class="py-1">
+                The result is a clearer process, better coordination between trades, and a project that is easier to manage. When the people building, fitting, and finishing a space are working towards the same plan, moving from blueprint to move-in day can feel much more seamless.
+                </p>
+
+                <h2>Your Complete Building Partner</h2>
+
+                <p class="py-1">
+                Whether you are planning a new build, renovation, extension, or property improvement project, <span>East Sussex Property Developments</span> provides bricklaying, electrical work, plumbing, carpentry, roofing, painting, and decorating services in one place. By bringing every stage of the project together under a single trusted team, we help deliver a smoother, more coordinated experience from the first plans through to the final finishing touches. Contact <span>East Sussex Property Developments</span> to discuss your project and discover how our complete range of trade services can help bring your vision to life.
+                </p>        
+              """,
             "author" : "Fred Durst",
             "published_date" : datetime.date(datetime.datetime.now().year, datetime.datetime.now().month, datetime.datetime.now().day),
             "blog_form" : "article-short",
@@ -689,201 +659,162 @@ def seed_database():
             
         },
         {
-            "title" : "Five igns your boiler is about to fail",
-            "slug" : "five-signs-your-boiler-is-about-to-fail",
-            "subtitle" : "Don't wait for a winter freeze to find out your boiler is broken, watch for these early warning signs!",
-            "abstract" : "A broken boiler can be a costly emergency. Recognizing early symptoms like strange noises or dropping pressure can save you thousands in repairs.",
+            "title" : "Five Signs You Need a Professional Electrician (And Why You Shouldn’t DIY It)",
+            "slug" : "five-signs-you-need-a-professional-electrician-and-why-you-shouldnt-diy-it",
+            "subtitle" : "Five common electrical warning signs that could indicate a serious fault and why calling a qualified electrician is often the safest and most effective solution.",
+            "abstract" : "Electrical issues can develop gradually, making them easy to overlook until they become a safety risk. Frequent circuit breaker trips, warm outlets, flickering lights, burning smells, and outdated electrical fittings can all point to underlying problems that require professional attention.",
             "body_one" : """
-                <h1>5 Signs Your Boiler Is About to Fail</h1>
+                <h1>5 Signs You Need a Professional Electrician (And Why You Shouldn’t DIY It)</h1>
 
-                <p class="py-1">There’s nothing quite like the sudden chill of a cold shower or a frosty home to remind you that your boiler might be on its last legs. Boilers work hard, quietly powering our warmth and comfort, so when they start to falter, it’s often unexpected—and inconvenient. But if you know what signs to watch for, you can catch problems early and avoid a full breakdown when you least expect it.</p>
+                <p>
+                Electrical problems aren’t always obvious, but ignoring warning signs can put your property and the people in it at risk. If you notice any of the following issues, it is important to arrange an inspection with a qualified electrician rather than attempting a repair yourself.
+                </p>
 
-                <p class="py-1">Here are the five key signs that your boiler might be about to fail—and what you can do about it.</p>
+                <h2>1. Breakers Trip Repeatedly</h2>
 
-                <h2>1. Strange Noises</h2>
-                <p class="py-1">When your boiler starts making unusual sounds like banging, whistling, or gurgling, it’s a clear red flag. These noises can indicate trapped air, corrosion, or limescale buildup inside the system. While a bit of noise here and there might seem harmless, persistent strange sounds often signal that your boiler is struggling and needs a professional check-up.</p>
+                <p>
+                A circuit breaker may occasionally trip as part of its job to protect your electrical system. However, if it trips frequently, there may be an overloaded circuit, a faulty appliance, or another underlying problem that requires professional diagnosis. Continuously resetting a breaker without identifying the cause can allow a potentially serious issue to persist.
+                </p>
 
-                <h2>2. Water Leaks</h2>
-                <p class="py-1">Leaks around your boiler or radiators are never a good sign. They can point to corrosion, cracked components, or faulty valves. Even a small drip can lead to bigger problems over time, such as water damage or a total system failure. If you spot puddles or dampness near your boiler, it’s time to call in a technician without delay.</p>
+                <h2>2. Outlets or Switches Feel Warm</h2>
 
-                <h2>3. Inconsistent Heating or Hot Water</h2>
-                <p class="py-1">If you notice that some rooms are colder than others or the hot water supply is patchy, your boiler could be struggling to distribute heat properly. This might be caused by a failing pump, blockages in the system, or a failing thermostat. These issues usually worsen over time, so don’t wait until your home feels like an icebox.</p>
+                <p>
+                Warm outlets and switches, along with discoloration, buzzing noises, or sparking, can indicate an electrical fault. Stop using the affected outlet or switch and arrange an electrician’s inspection as soon as possible. If you notice smoke or flames, leave the area immediately and contact emergency services.
+                </p>
 
-                <h2>4. Pilot Light Keeps Going Out</h2>
-                <p class="py-1">The pilot light is the small flame that ignites the boiler’s burner. If it keeps going out, it could be due to a faulty thermocouple, a gas supply issue, or an underlying problem with the boiler’s ignition system. This isn’t just inconvenient—it’s potentially dangerous and should be fixed by a qualified engineer immediately.</p>
+                <h2>3. Lights Flicker or Dim Unexpectedly</h2>
 
-                <h2>5. Rising Energy Bills</h2>
-                <p class="py-1">Boilers that are on the decline often become less efficient, working harder to heat your home and using more fuel in the process. If you’ve noticed a sudden spike in your energy bills without a corresponding change in usage, your boiler might be wasting energy and costing you more than it should.</p>
+                <p>
+                A single flickering bulb may simply need replacing. However, if multiple lights flicker or dim, particularly when appliances are switched on, it could suggest a problem with the wiring or electrical circuits. A qualified electrician can safely investigate and identify the cause.
+                </p>
 
-                <p class="py-1">Keeping an eye out for these signs can save you from unexpected cold snaps and costly emergency repairs. Regular servicing and prompt attention to these warning signals will help ensure your boiler keeps running smoothly for years to come.</p>
+                <h2>4. You Notice Burning Smells or Unusual Buzzing</h2>
 
-                <p class="py-1">Stay warm and cozy, and remember—when in doubt, call a professional. Your boiler (and your peace of mind) will thank you!</p>
-                """,
-            "author" : "Fred Durst",
-            "published_date" : datetime.date(datetime.datetime.now().year, datetime.datetime.now().month, datetime.datetime.now().day),
-            "blog_form" : "article-short",
-        },
-        {
-            "title" : "How to prepare your garden for a summer deck installation",
-            "slug" : "how-to-prepare-your-garden-for-a-summer-deck-installation",
-            "subtitle" : "Thinking of adding a decking area? Getting the groundwork right first is crucial for a long-lasting finish.",
-            "abstract" : "Before the timber or composite boards arrive, your garden needs proper preparation. Here is how to clear, level, and treat the ground to avoid future rot.",
-            "body_one" : """
-                <h2>How to Prepare Your Garden for a Summer Deck Installation</h2>
-                <p>Installing a deck in your garden is a fantastic way to enhance outdoor living space, perfect for summer gatherings and relaxation. However, proper preparation is essential to ensure the installation process goes smoothly and your garden remains in great condition. Here’s a step-by-step guide to help you get your garden ready for a summer deck installation.</p>
+                <p>
+                A persistent burning smell, crackling sound, or unusual buzzing near an outlet, switch, or consumer unit should never be ignored. If it is safe to do so, stop using the affected area and contact a professional electrician promptly. If smoke or fire is present, evacuate the property and contact emergency services immediately.
+                </p>
 
-                <h3>Clear and Measure the Space</h3>
-                <p>Start by clearing the designated area of any plants, furniture, or debris that could obstruct the deck installation. Trim back overgrown bushes and remove any garden ornaments or stones. Next, measure the space carefully to confirm the deck dimensions with your contractor, ensuring the design fits comfortably within your garden layout.</p>
+                <h2>5. You Rely on Extension Cords or Outdated Fittings</h2>
 
-                <h3>Assess and Prepare the Ground</h3>
-                <p>Check the ground condition where the deck will be placed. If the soil is uneven, consider leveling it to create a stable foundation. Remove any large roots or rocks that might interfere with the deck’s support structures. In some cases, you may need to lay a weed barrier or gravel to improve drainage and prevent future weed growth beneath the deck.</p>
+                <p>
+                Frequent dependence on extension leads, loose outlets, or ageing electrical fittings may indicate that your property’s electrical system no longer meets your needs. An electrician can assess the installation and recommend suitable upgrades to improve both safety and convenience.
+                </p>
 
-                <h3>Plan for Accessibility and Safety</h3>
-                <p>Ensure there is easy access to the site for construction materials and equipment. Clear pathways and make arrangements to protect other parts of your garden from damage during installation. If you have underground utilities or irrigation systems, mark their locations clearly to avoid any accidental disruption.</p>
+                <h2>Why Not Handle Electrical Work Yourself?</h2>
 
-                <h3>Communicate with Your Installer</h3>
-                <p>Discuss your garden’s specifics with your deck installer. Share any concerns about plants you want to preserve or garden features to avoid. Good communication helps tailor the installation process to your garden’s unique needs, resulting in a seamless and efficient project.</p>
+                <p>
+                Electrical work can expose you to electric shock, burns, fire hazards, and serious injury. Incorrect repairs may also damage wiring, appliances, or the building itself. In many cases, electrical work must comply with relevant regulations and should be carried out by a suitably qualified professional.
+                </p>
 
-                <h3>Final Touches Before Installation</h3>
-                <p>Water your garden a day before installation to reduce dust and dirt. Remove pets and children from the area during construction for safety. Having a clean, prepared site will facilitate the work and minimize delays.</p>
-                <p>Preparing your garden properly sets the stage for a beautiful and durable deck that will be the centerpiece of your summer outdoor enjoyment.</p>
+                <p>
+                What appears to be a simple fault can often be a symptom of a larger issue hidden behind walls, ceilings, or electrical fixtures. Without the proper training, tools, and testing equipment, it can be difficult to identify the root cause safely and accurately.
+                </p>
 
-                <p>If you’re ready to transform your garden with a custom deck, <a href="/contact">contact East Sussex Property Developments</a> for a professional quote tailored to your space and vision. Let the experts help you bring your outdoor dreams to life this summer.</p>
-                """,
-            "author" : "Fred Durst",
-            "published_date" : datetime.date(datetime.datetime.now().year, datetime.datetime.now().month, datetime.datetime.now().day),
-            "blog_form" : "article-short",
-        },
-        {
-            "title" : "Should you DIY your kitchen tiling or hire a professional?",
-            "slug" : "should-you-diy-your-kitchen-tiling-or-hire-a-professional",
-            "subtitle" : "Tiling looks straightforward on video, but a bad layout can ruin the whole room. Weighing the pros and cons.",
-            "abstract" : "While painting or basic shelving are great DIY weekend tasks, tiling a kitchen splashback requires precision. We break down when to save cash or call a pro.",
-            "body_one" : """
-                <h2>Should You DIY Your Kitchen Tiling or Hire a Professional?</h2>
-                <p>Tiling your kitchen can dramatically enhance its appearance and functionality. However, when it comes to installing kitchen tiles, many homeowners face the question: should you DIY or hire a professional? Here’s a breakdown of the pros and cons of each approach to help you decide the best option for your kitchen project.</p>
+                <p>
+                A professional electrician has the expertise to diagnose faults, complete appropriate repairs, and verify that the completed work is safe. If something seems wrong with your electrical system, avoid touching exposed wiring or attempting a DIY fix, and arrange a professional inspection instead.
+                </p>
 
-                <h3>DIY Kitchen Tiling: Pros and Cons</h3>
-                <p><strong>Pros:</strong></p>
-                <ul>
-                <li>Cost Savings: Doing it yourself can save on labor costs.</li>
-                <li>Personal Satisfaction: Completing the project on your own can be very rewarding.</li>
-                <li>Flexible Schedule: You can work on the project at your own pace.</li>
-                </ul>
+                <h2>Need a Trusted Electrical Service?</h2>
 
-                <p><strong>Cons:</strong></p>
-                <ul>
-                <li>Skill Required: Tiling requires precision and experience to achieve a professional finish.</li>
-                <li>Time-Consuming: Without experience, the job can take much longer than expected.</li>
-                <li>Risk of Mistakes: Improper installation can lead to uneven tiles, water damage, or costly repairs.</li>
-                </ul>
-
-                <h3>Hiring a Professional: Pros and Cons</h3>
-                <p><strong>Pros:</strong></p>
-                <ul>
-                <li>Expertise and Quality: Professionals bring experience and skill, ensuring a flawless finish.</li>
-                <li>Time Efficiency: A professional can complete the job quickly and efficiently.</li>
-                <li>Warranty and Peace of Mind: Many professionals offer guarantees on their work, giving you confidence in the durability of your kitchen tiles.</li>
-                </ul>
-
-                <p><strong>Cons:</strong></p>
-                <ul>
-                <li>Higher Initial Cost: Hiring a pro comes with labor fees.</li>
-                <li>Scheduling: You’ll need to coordinate with the professional’s availability.</li>
-                </ul>
-
-                <h3>What to Consider Before Deciding</h3>
-                <ul>
-                <li>Your experience level with tiling.</li>
-                <li>The complexity and size of the kitchen area.</li>
-                <li>Your budget and timeline.</li>
-                <li>The value you place on quality and long-term durability.</li>
-                </ul>
-
-                <p>For many, hiring a professional is a smart investment that ensures lasting beauty and function in the kitchen. However, if you have the skills, tools, and patience, DIY can be a fulfilling project.</p>
-
-                <p>Ready to get your kitchen tiled with expert precision? Contact <a href="/contact">East Sussex Property Developments</a> for professional tiling services tailored to your style and needs. Let us help you create a kitchen that’s both stunning and durable.</p>
-            
+                <p>
+                Whether you're experiencing recurring electrical faults, planning a property renovation, upgrading outdated wiring, or simply want peace of mind that your installation is safe, <span>East Sussex Property Developments</span> can help. As part of our complete property improvement and building service, we provide professional electrical work alongside bricklaying, plumbing, carpentry, roofing, painting, and decorating. Contact <span>East Sussex Property Developments</span> today to discuss your project and discover how our fully coordinated range of trade services can support your property from start to finish.
+                </p>
             """,
             "author" : "Fred Durst",
             "published_date" : datetime.date(datetime.datetime.now().year, datetime.datetime.now().month, datetime.datetime.now().day),
             "blog_form" : "article-short",
         },
         {
-            "title" : "Understanding smart home rewiring for older properties",
-            "slug" : "understanding-smart-home-rewiring-for-older-properties",
-            "subtitle" : "Upgrading an old house with modern tech? Your current consumer unit and wiring might need an upgrade first.",
-            "abstract" : "Bringing smart lighting, smart thermostats, and EV chargers into a periodic home is exciting, but safety comes first. Here is what your electrician will look for.",
-            "body_one" : """"
-                <h2>Understanding Smart Home Rewiring for Older Properties</h2>
-                <p>Older properties often come with outdated electrical systems that may not support the demands of modern smart home technology. Rewiring these homes is essential to safely integrate smart devices and improve overall electrical performance. Here’s what you need to know about smart home rewiring for older properties.</p>
-
-                <h3>Why Rewire an Older Property for Smart Technology?</h3>
+            "title" : "The Roof Over Your Head: What Every Property Owner Should Know About Roofing Maintenance",
+            "slug" : "the-roof-over-your-head-what-every-property-owner-should-know-about-roofing-maintenance",
+            "subtitle" : "Practical roofing maintenance tips for property owners, including common warning signs, inspection routines, and when to call a professional roofer.",
+            "abstract" : "Your roof is one of the most important parts of your property, protecting it from the weather throughout the year. Regular maintenance can help identify small issues before they develop into leaks, structural damage, or costly repairs. This article outlines the most common roofing problems to watch for, including damaged tiles, leaks, blocked gutters, and signs of moisture in the attic.",
+            "body_one" : """
+                <h1></h1>
+                <p>
+                Your roof protects your property from rain, wind, sun, and changing temperatures. Regular roof maintenance can help identify small issues before they develop into leaks or costly repairs. Knowing what to look for, and when to contact a professional roofer, can help you care for your roof with confidence.
+                </p>
+                <h2>Common Roofing Problems to Watch For</h2>
+                <p>
+                Roofing materials naturally wear over time, and severe weather can accelerate deterioration. Keep an eye out for the following warning signs:
+                </p>
                 <ul>
-                    <li><strong>Safety:</strong> Older wiring may not meet current safety standards, increasing the risk of electrical faults.</li>
-                    <li><strong>Capacity:</strong> Modern smart devices require more power and reliable connections, which old wiring might not provide.</li>
-                    <li><strong>Compatibility:</strong> Updating wiring ensures seamless integration with smart hubs, lighting, security systems, and more.</li>
-                    <li><strong>Future-Proofing:</strong> Rewiring prepares your home for new technologies and energy-efficient solutions.</li>
+                    <li><span>Missing, cracked, or curling shingles or tiles</span>, which can leave the roof more vulnerable to water penetration.</li>
+                    <li><span>Leaks or water stains</span> on ceilings, walls, or within the loft or attic space.</li>
+                    <li><span>Damaged flashing</span> around chimneys, vents, skylights, and roof edges.</li>
+                    <li><span>Blocked or overflowing gutters</span>, which can prevent rainwater from draining correctly.</li>
+                    <li><span>Loose or damaged roof components</span> following strong winds, heavy rain, or falling branches.</li>
+                    <li><span>Dampness, mould, or daylight visible in the attic</span>, which may indicate a roofing or ventilation issue.</li>
                 </ul>
-
-                <h3>Key Considerations for Rewiring</h3>
+                <p>
+                Some warning signs can be spotted from the ground, while others may only become apparent during a professional inspection. For example, a ceiling stain may appear some distance away from the point where water actually entered the roof.
+                </p>
+                <h2>How Often Should You Maintain Your Roof?</h2>
+                <p>
+                A simple maintenance routine can help identify potential issues before they become more serious:
+                </p>
                 <ul>
-                    <li><strong>Assessment:</strong> A professional electrician should inspect your current wiring to identify what needs upgrading.</li>
-                    <li><strong>Planning:</strong> Tailored wiring plans ensure smart devices are properly powered and connected throughout the home.</li>
-                    <li><strong>Minimizing Disruption:</strong> Skilled electricians work efficiently to limit intrusion and restore your home quickly.</li>
-                    <li><strong>Compliance:</strong> All work must meet local electrical codes and regulations for safety and insurance purposes.</li>
+                    <li><span>Twice a year:</span> Carry out a visual inspection during spring and autumn, looking for obvious signs of damage from ground level and ensuring gutters and downpipes remain clear.</li>
+                    <li><span>After severe weather:</span> Check for visible damage following storms, strong winds, or hail. Avoid climbing onto the roof yourself.</li>
+                    <li><span>As part of regular property maintenance:</span> Inspect the attic or loft for signs of moisture, unusual odours, or daylight showing through the roof structure.</li>
+                    <li><span>Periodically:</span> Consult a roofing professional about how often your roof should receive a more detailed inspection. The ideal schedule will depend on the age, materials, condition, and exposure of the roof.</li>
                 </ul>
+                <p>
+                Routine checks are valuable, but they should not replace a professional assessment, particularly if the roof is older or has previously undergone repairs.
+                </p>
+                <h2>When Should You Call a Roofing Professional?</h2>
+                <p>
+                Contact a roofer if you notice leaks, missing or damaged roofing materials, loose flashing, sagging areas, or persistent moisture within the attic. Professional advice is also recommended following significant storm damage or whenever you are uncertain about the condition of the roof.
+                </p>
+                <p>
+                Avoid climbing onto a roof to inspect or repair it yourself. Roof surfaces can be slippery, steep, and potentially unstable, creating a serious risk of falls and injury. A qualified roofing professional has the experience, safety equipment, and expertise needed to assess the roof safely and recommend appropriate repairs.
+                </p>
+                <h2>Make Roof Care Part of Property Maintenance</h2>
 
-                <h3>Benefits of Professional Smart Home Rewiring</h3>
-                <ul>
-                    <li>Reliable and safe electrical system.</li>
-                    <li>Enhanced smart device performance.</li>
-                    <li>Increased home value and comfort.</li>
-                    <li>Peace of mind knowing the job is done right.</li>
-                </ul>
+                <p>
+                Regular roof inspections and timely repairs can help protect your property and reduce the likelihood of a minor issue developing into a larger and more expensive problem. Taking a proactive approach to maintenance can help extend the lifespan of your roof and safeguard the structure beneath it.
+                </p>
 
-                <p>Thinking about upgrading your older home with smart technology? Contact East Sussex Property Developments for premium electrical services and expert smart home rewiring solutions designed to bring your property into the modern age safely and efficiently.</p>
-            """,
+                <p>
+                If you spot signs of damage, have concerns about the condition of your roof, or simply want peace of mind, arranging a professional assessment can provide clear guidance on any work that may be required.
+                </p>
+
+                <h2>Need Professional Roofing Services?</h2>
+
+                <p>
+                Whether you require a roof inspection, repairs following storm damage, routine maintenance, or support as part of a wider property improvement project, <span>East Sussex Property Developments</span> can help. Our experienced team provides roofing services alongside bricklaying, electrical work, plumbing, carpentry, painting, and decorating, giving you access to a complete range of property services under one roof. Contact <span>East Sussex Property Developments</span> today to discuss your requirements and discover how our coordinated approach can help protect and improve your property.
+                </p>
+                """,
             "author" : "Fred Durst",
             "published_date" : datetime.date(datetime.datetime.now().year, datetime.datetime.now().month, datetime.datetime.now().day),
             "blog_form" : "article-short",
-        },
-        {
-            "title" : "How to handle damp and condensation issues before painting",
-            "slug" : "how-to-handle-damp-and-condensation-issues-before-painting",
-            "subtitle" : "Slapping a fresh coat of paint over a damp patch won't fix it. Learn how to cure the root cause.",
-            "abstract" : "Damp walls can cause blistering paint and dangerous mould growth. This guide covers diagnosing penetrative damp versus basic condensation before decorating.",
-            "body_one" : "Some text will go here.",
-            "author" : "Fred Durst",
-            "published_date" : datetime.date(datetime.datetime.now().year, datetime.datetime.now().month, datetime.datetime.now().day),
-            "blog_form" : "article-short",
-        },
+        }
 
     ]    
 
     social_data = [
         {
             'title' : 'Facebook',
-            'handle' : '@therokgroup',
-            'page_uri' : 'https://www.facebook.com/pages/therokgroup/',
+            'handle' : '@eastsussexpropertydevelopments',
+            'page_uri' : 'https://www.facebook.com/pages/eastsussexpropertydevelopments/',
             'icon' : '<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Facebook</title><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>'
         },
         {
             'title' : 'X',
-            'handle' : '@therokgroup',
-            'page_uri' : 'https://www.x.com/therokgroup/',
+            'handle' : '@eastsussexpropertydevelopments',
+            'page_uri' : 'https://www.x.com/eastsussexpropertydevelopments/',
             'icon' : '<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>X</title><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg>'
         },
         {
             'title' : 'TikTok',
-            'handle' : '@therokgroup',
-            'page_uri' : 'https://www.tiktok.com/therokgroup/',
+            'handle' : '@eastsussexpropertydevelopments',
+            'page_uri' : 'https://www.tiktok.com/eastsussexpropertydevelopments/',
             'icon' : '<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>TikTok</title><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>'
         },
          {
             'title' : 'Instagram',
-            'handle' : '@therokgroup',
-            'page_uri' : 'https://www.instagram.com/users/therokgroup/',
+            'handle' : '@eastsussexpropertydevelopments',
+            'page_uri' : 'https://www.instagram.com/users/eastsussexpropertydevelopments/',
             'icon' : '<svg role="img" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><title>Instagram</title><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>'
         },
 
@@ -914,30 +845,30 @@ def seed_database():
          
         },
         {
-            "tag" : "why-rok" ,
+            "tag" : "why-espd" ,
              "items": [
                     {
                         'order' : 0,
                         'text' : "Industry Experience",
-                        'subtext' : "With over 20 years industry experience.",
+                        'subtext' : "Couldn't ask for a better package deal.",
                         'svg' : '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar-icon lucide-calendar"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>'
                     },
                     {
                         'order' : 1,
                         'text' : "Local Knowledge",
-                        'subtext' : "Intimate knowledge of our servicable areas.",
+                        'subtext' : "The least stressful project I have ever taken on.",
                         'svg' : '<svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin-icon lucide-map-pin"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>'
                     },
                     {
                         'order' : 2,
                         'text' : "Trusted Tradesmen",
-                        'subtext' : "Our workforce is vetted to a high standard.",
+                        'subtext' : "A big thank you to East Sussex Property Developments.",
                         'svg' : '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shield-icon lucide-shield"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg>'
                     },
                     {
                         'order' : 3,
                         'text' : "No Obligation Site Visits",
-                        'subtext' : "We offer free quotes and honest advice, no strings attached.",
+                        'subtext' : "This renovation has exceeded all expectations.",
                         'svg' : '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-handshake-icon lucide-handshake"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg>'
                     },
 

@@ -41,7 +41,7 @@
                             <div class="card__body py-1 px-4">
                         
                                 <div class="flex space-between align-start pt-4">
-                                    <h2 class="normal-weight display  " style="line-height:1;">{{ project.title }}</h2>
+                                    <h2 class="normal-weight display lower " style="line-height:1;">{{ project.title }}</h2>
                                     {% if project.featured %}
                                         <div>
                                             <span class="card__tag white-text">FEATURED</span>
@@ -55,7 +55,7 @@
                                 </div>
                             
                                 
-                                <p class="pb-2 pt-1" style="">{{ project.short_desc }}</p>
+                                <p class="pb-2 pt-3" style="font-size:.95rem; line-height:1.4; letter-spacing: .03em; word-spacing: .1rem;">{{ project.short_desc }}</p>
                                 <div class="pb-2">
                                     <span class="caps spaced-text small-text gold-text" >Learn More</span>
                                 </div>    
@@ -75,7 +75,7 @@
             </div>
             {% endfor %}
         </div>
-        <div class="content full-width center mt-3">
+        <div class="content full-width center mt-6">
             <nav class="pagination">
                 {% if has_prev %}
                     <a title="Projects Page {{ prev_page_no }}" class="btn" href="?page={{ prev_page_no }}#project-list">{{ prev_page_no }}</a>
@@ -91,28 +91,33 @@
     </section>
 
     
-    <section class="soft">
+    <section class="dark">
         <div class="grid content col-2--right g-6 py-6">
             <div class="text-section">
-                        <span class="small-text spaced-text gold-text semi-bold caps">Why this matters</span>
-                <h2 class="display  large-text">Your contractor experience should be stress free</h2>
-                <p class=" my-4">
-                        Our unified approach to construction means that we can keep quality visible
-                        and expectations clear throughout the project. That means a smoother process 
-                        and a better finish.
+                        <span class="small-text spaced-text soft-text semi-bold caps">Why this matters</span>
+                <h2 class="display lower white-text large-text">Delivering Quality Developments</h2>
+                <p class=" my-4 white-text">
+                        From residential homes to larger-scale schemes, our projects demonstrate a commitment to quality construction, innovative design, and delivering value at every stage of the development journey.
                 </p>
+                <div class="flex py-4">
+                    <a href="/contact" class="cta ternary caps spaced-text px-6">
+                        <span class="semi-bold white-text">Get in Touch</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right-icon lucide-arrow-right"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+
+                    </a>
+                </div>
             </div>
             <div class="text-section">
                 <div class="grid col-2 g-3">            
                     <div class="card soft py-6 px-4 shadow-3 flex col align-center text-center">
                         <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#cba968" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-refresh-ccw-icon lucide-refresh-ccw"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/><path d="M16 16h5v5"/></svg>
-                        <span style="font-size: 1.5rem;" class="normal-weight my-4">Unified Process</span>
-                        <p>From start to finish, we manage every aspect of the project in-house. That means a smoother process and a better finish.</p>
+                        <span style="font-size: 1.5rem;" class="normal-weight my-4">Experienced Team</span>
+                        <p>Our in-house expertise allows us to manage projects efficiently while maintaining complete oversight of quality and delivery.</p>
                     </div>
                     <div class="card soft py-6 px-4 shadow-3 text-center align-center flex col" >
                         <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#cba968" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trophy-icon lucide-trophy"><path d="M10 14.66v1.626a2 2 0 0 1-.976 1.696A5 5 0 0 0 7 21.978"/><path d="M14 14.66v1.626a2 2 0 0 0 .976 1.696A5 5 0 0 1 17 21.978"/><path d="M18 9h1.5a1 1 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z"/><path d="M6 9H4.5a1 1 0 0 1 0-5H6"/></svg>
-                        <span style="font-size: 1.5rem;" class="normal-weight my-4">Proven Quality</span>
-                        <p>Our award-winning standards ensure that every ESPD project meets the highest expectations.</p>
+                        <span style="font-size: 1.5rem;" class="normal-weight my-4">Attention to Detail</span>
+                        <p>Careful planning, premium materials, and skilled craftsmanship help ensure every project exceeds expectations.</p>
                     </div>
                 </div>
             </div>

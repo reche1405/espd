@@ -21,13 +21,18 @@
             <ul>
             
                 <li >
-                    <a class="nav-link normal-weight" href="tel:+1234567890">
-                        01323 409640
+                    <a class="nav-button cta primary normal-weight" href="tel:+44 1323 409640">
+                        <svg width="18px" height="18px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16.5562 12.9062L16.1007 13.359C16.1007 13.359 15.0181 14.4355 12.0631 11.4972C9.10812 8.55901 10.1907 7.48257 10.1907 7.48257L10.4775 7.19738C11.1841 6.49484 11.2507 5.36691 10.6342 4.54348L9.37326 2.85908C8.61028 1.83992 7.13596 1.70529 6.26145 2.57483L4.69185 4.13552C4.25823 4.56668 3.96765 5.12559 4.00289 5.74561C4.09304 7.33182 4.81071 10.7447 8.81536 14.7266C13.0621 18.9492 17.0468 19.117 18.6763 18.9651C19.1917 18.9171 19.6399 18.6546 20.0011 18.2954L21.4217 16.883C22.3806 15.9295 22.1102 14.2949 20.8833 13.628L18.9728 12.5894C18.1672 12.1515 17.1858 12.2801 16.5562 12.9062Z" fill="#ffffff"/>
+                        </svg>
+                        <span>
+                            01323 409640
+                        </span>
                     </a>
                         
                 </li>
             </ul>
-            <button class="nav-button cta primary">GET CONSULTATION</button>
+           
         </nav>
 
         <nav class="md-show lg-hide">
@@ -58,7 +63,7 @@
                 </button>
             </div>
         </div>
-        <img class="nav-logo pt-6 inline-auto" src="/static/img/logo.png" alt="Logo">
+        <img class=" pt-6 inline-auto" style="width: 200px; height: auto;" src="/static/img/logo.png" alt="Logo">
         <ul class="px-3 py-3">
             <li><a class="nav-link semi-bold {% if page and page.tag == 'Home' %}nav-link--active{% endif %}" href="/">Home</a></li>
             <li><a class="nav-link semi-bold {% if page and page.tag == 'Services' or service %}nav-link--active{% endif %}" href="/services">Services</a></li>
@@ -66,20 +71,22 @@
             <li><a class="nav-link semi-bold {% if page and page.tag == 'Blog' or article %}nav-link--active{% endif %}" href="/blog">Blog</a></li>
             <li><a class="nav-link semi-bold {% if page and page.tag == 'Contact' %}nav-link--active{% endif %}" href="/contact">Contact</a></li>
         </ul>
-        <a class="nav-link" href="mailto:info@eastsussexpropertydevelopments.co.uk">info@eastsussexpropertydevelopments.co.uk</a>
+        <a class="nav-link lower" style="text-transform:lowercase;" href="mailto:info@espropertydevs.co.uk">info@espropertydevs.co.uk</a>
 
         <div class="flex row g-3 justify-center footer-socials">
         {% for link in socials %}
-        <a href="{{ link.page_uri }}" target="_blank" rel="noreferrer noopener" style="fill:#ffffff; stroke:#ffffff;">
+        <a href="{{ link.page_uri }}" target="_blank" rel="noreferrer noopener" style="fill:var(--color-ink); stroke:none;">
             {{ link.icon|safe }}
         </a>
         {% endfor %}
         </div>
         <div class="grid g-3 p-3" style="align-self:end">   
-            <a class="cta secondary full-width" href="tel:+1234567890">
-                01323 409640
+            <a class="cta primary normal-weightfull-width" href="tel:+1234567890">
+                <svg width="22px" height="22px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16.5562 12.9062L16.1007 13.359C16.1007 13.359 15.0181 14.4355 12.0631 11.4972C9.10812 8.55901 10.1907 7.48257 10.1907 7.48257L10.4775 7.19738C11.1841 6.49484 11.2507 5.36691 10.6342 4.54348L9.37326 2.85908C8.61028 1.83992 7.13596 1.70529 6.26145 2.57483L4.69185 4.13552C4.25823 4.56668 3.96765 5.12559 4.00289 5.74561C4.09304 7.33182 4.81071 10.7447 8.81536 14.7266C13.0621 18.9492 17.0468 19.117 18.6763 18.9651C19.1917 18.9171 19.6399 18.6546 20.0011 18.2954L21.4217 16.883C22.3806 15.9295 22.1102 14.2949 20.8833 13.628L18.9728 12.5894C18.1672 12.1515 17.1858 12.2801 16.5562 12.9062Z" fill="#ffffff"/>
+                        </svg>
+                        <span style="font-size:1.1rem;">01323 409640</span>
             </a>
-            <a class="cta primary" href="/contact">GET CONSULTATION</a>
         </div>
     </div>
 </div>

@@ -10,19 +10,10 @@
 		<div class="hero__body content grid center-y g-3 full-height col-2 pt-4">
 			<div>
 				<h1 class="display lower ink-text x-large-text">Our Blog</h1>
-				<p class="white-text my-6 sm-my-3">Insights, case studies and company news from East Sussex Property Developments.</p>
+				<p class="ink-text my-6 ">Insights, case studies and company news from East Sussex Property Developments.</p>
 			</div>
 			<div class="sm-hide">
-				<div class="hero-children card-stack">
-					<div class="card clear p-3 ">
-						<h3 class="gold-text caps small-text spaced-text">Industry Insights</h3>
-						<p class="white-text">Practical advice for homeowners and designers.</p>
-					</div>
-					<div class="card clear p-3 ">
-						<h3 class="gold-text caps small-text spaced-text">Project Stories</h3>
-						<p class="white-text">Behind-the-scenes of selected builds.</p>
-					</div>
-				</div>
+				
 			</div>
 		</div>
 	</section>
@@ -44,7 +35,7 @@
 						</div>
 						<div class="card__body pb-3 px-3">
 							<h3 class="small-text spaced-text gold-text semi-bold caps pt-3">{{ article.category or 'Article' }}</h3>
-							<h3 class="pb-3 pt-1 ">{{ article.title|truncate(35) }}</h3>
+							<h3 class="pb-1 pt-1 ">{{ article.title|truncate(35) }}</h3>
 							<p>{{ article.abstract|truncate(130) }}</p>
 						</div>
 					</a>
@@ -52,7 +43,7 @@
 				{% endfor %}
 			</div>
 
-			<div class="content full-width center mt-3">
+			<div class="content full-width center mt-6">
 				<nav class="pagination">
 					{% if has_prev %}
 						<a class="btn" title="Blog Page {{ prev_page_no }}" href="?page={{ prev_page_no }}#article-list">{{ prev_page_no }}</a>

@@ -100,9 +100,9 @@ def serve_media(rel_path):
 
 
 @main_bp.route("/")
-def hello_rok():
+def hello_espd():
     form = ContactForm(request.form, meta={'csrf_context': session})
-    lists = List.get_for_tags(['why-rok', 'home-hero'])
+    lists = List.get_for_tags(['why-espd', 'home-hero'])
     if not lists:
         return abort(404)
     projects = Project.get_featured()
@@ -113,7 +113,7 @@ def hello_rok():
         'areas' : Area.get_home(),
         'page' : Page.get_by_tag('Home'),
         'hero_list' : lists['home-hero'],
-        'why_rok' : lists['why-rok'],
+        'why_espd' : lists['why-espd'],
         'form' : form
     }
     return render_template("pages/index.html", **context)
@@ -328,7 +328,7 @@ def contact():
                 print(error)
             flash("There was an error parsing your message, please try again.", "error")
 
-        return redirect(url_for('main.hello_rok'))       
+        return redirect(url_for('main.hello_espd'))       
     context = {
 
         'page' : page,

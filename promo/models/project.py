@@ -49,7 +49,7 @@ class Project(db.Model):
     @classmethod
     def get_featured(cls):
         """Returns only projects marked as featured."""
-        return cls.query.filter_by(featured=True).all()
+        return cls.query.filter_by(featured=True).limit(3)
 
     @classmethod
     def get_all(cls):
