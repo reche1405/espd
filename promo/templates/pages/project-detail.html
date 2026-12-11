@@ -15,11 +15,10 @@
                 </p>
                 
             </div>
-            <div>
+        <div>
 
                 
-            </div>
-        </div>
+            
     </section>
     {% endblock hero %}
     {% block main %}
@@ -52,32 +51,33 @@
                         {% endfor %}
                     </div> 
                 </div>
-                 <div class="gallery-frame">
-                <div class="carousel">
-                    <div class="carousel-track" id="carouselTrack">
-                        <!-- Slides will be dynamically inserted here -->
-                    </div>
-                    <button class="nav-arrow prev" id="prevBtn">◀</button>
-                    <button class="nav-arrow next" id="nextBtn">▶</button>
-                    <div class="carousel-overlay">
-                        <button class="carousel-play-pause" id="playPauseBtn">
-                            <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M8 5v14l11-7z"/>
-                            </svg>
-                            <svg class="pause-icon" viewBox="0 0 24 24" fill="currentColor">
-                                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
-                            </svg>
-                        </button>
-                    </div>
-                </div>
-                <div>
-
-                    <div class="gallery-selector__viewbox">
-                        <div class="gallery-selector__scrollbox" id="thumbnailContainer">
-                            <!-- Thumbnails will be dynamically inserted here -->
+                <div style="position:relative;">
+                    <div class="gallery-frame">
+                        <div class="carousel">
+                            <div class="carousel-track" id="carouselTrack">
+                                <!-- Slides will be dynamically inserted here -->
+                            </div>
+                            <button class="nav-arrow prev" id="prevBtn">◀</button>
+                            <button class="nav-arrow next" id="nextBtn">▶</button>
+                            <div class="carousel-overlay">
+                                <button class="carousel-play-pause" id="playPauseBtn">
+                                    <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M8 5v14l11-7z"/>
+                                    </svg>
+                                    <svg class="pause-icon" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+                                    </svg>
+                                </button>
+                            </div>
                         </div>
-                    </div>
-
+                        <div style="position:relative; overflow-x:hidden; max-width:100%;">
+                            <div class="gallery-selector__viewbox">
+                                <div class="gallery-selector__scrollbox" id="thumbnailContainer">
+                                    <!-- Thumbnails will be dynamically inserted here -->
+                                </div>
+                            </div>
+                        </div>
+                    <div>
                 </div>
             </div>
             </div>
