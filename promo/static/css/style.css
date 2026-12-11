@@ -383,7 +383,7 @@ header .nav-logo, .mobile-menu .nav-logo {
 
 .mobile-menu {
     border-top:1px solid var(--color-border-grey);
-    background-color: color-mix(in srgb, var(--color-baby-ink) 50%, transparent 50%);
+    background-color: color-mix(in srgb, var(--color-baby-ink) 40%, rgba(0 , 0 , 0 , .3) 60%);
     backdrop-filter: blur(var(--blur-md));
     display:unset;
     width:100%;
@@ -985,6 +985,7 @@ section.hero {
             position:relative;
             object-fit: cover;
             opacity:1;
+            transform-origin: right center;
             transition: opacity .9s .7s ease-in;
             @starting-style {
                 opacity: 0;
