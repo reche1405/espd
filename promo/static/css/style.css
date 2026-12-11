@@ -682,6 +682,14 @@ header .nav-logo, .mobile-menu .nav-logo {
     }
     &.translucent {
         background-color:color-mix(in srgb, var(--color-white) 30%, transparent 70%);
+        border-color: rgba(255,255,255, 0.3);
+
+    }
+    &.frosted {
+        background-color:color-mix(in srgb, var(--color-white) 60%, transparent 40%);
+        border-color: rgba(255,255,255, 0.3);
+        backdrop-filter: blur(var(--blur-sm));
+
 
     }
     &.soft {
@@ -814,7 +822,8 @@ header .nav-logo, .mobile-menu .nav-logo {
 .projects__image {
     position:relative;
     padding:var(--space-3);
-    height:100%;
+    aspect-ratio: 8 / 12;
+    width:100%;
     display: grid;
     align-items: stretch;
     justify-content: stretch;
@@ -823,7 +832,11 @@ header .nav-logo, .mobile-menu .nav-logo {
         height: 100%;
         object-fit: cover;
         border-radius: .65rem;
+        position:absolute;
     }
+}
+.projects__overlay {
+    align-self:end;
 }
 .bg-card__image {
     width:100%;

@@ -21,9 +21,9 @@
     <section class="pale py-6 sm-py-3">
         
         <div class="content" id="project-list">
+            <div class="p-2 grid col-3 g-3">
             {% for project in projects %}
-            <div class="p-2 grid col-3">
-                <div class="span-2  card white shadow-4 relative grid col-2 md-collapse"> 
+                <div class="card white shadow-4 relative grid"> 
                 
                     <div class="projects__image">
                         {% if project.featured_media %}
@@ -32,48 +32,43 @@
                             <img  src="/static/img/slider/project-placeholder.jpg" alt="{{ project.title }}" title="{{ project.title }}"/>
                         {% endif %}
                        
+
+
+                        <div class="projects__overlay card frosted">
+                            
+                            <a href="/projects/{{ project.slug }}" class="card__link">
+                                <div class="card__body py-1 px-4">
+                            
+                                    <div class="flex space-between align-start pt-4">
+                                        <h2 class="normal-weight display lower " style="line-height:1;">{{ project.title }}</h2>
+                                        {% if project.featured %}
+                                            <div>
+                                                <span class="card__tag white-text">FEATURED</span>
+                                            </div>
+                                        {% else %}
+                                
+                                            <div>
+                                                <span class="card__tag alt caps">{{ project.type or 'Residential' }}</span>
+                                            </div>
+                                        {% endif %}
+                                    </div>
+                                
+                                    
+                                    <p class="pb-2 pt-3" style="font-size:.95rem; line-height:1.4; letter-spacing: .03em; word-spacing: .1rem;">{{ project.short_desc }}</p>
+                                    <div class="pb-2">
+                                        <span class="caps spaced-text small-text gold-text" >Learn More</span>
+                                    </div>    
+                                </div>
+                            </a>
+                        </div>
+
                     </div>
                
                  
-                    <div class="">
-                        
-                        <a href="/projects/{{ project.slug }}" class="card__link">
-                            <div class="card__body py-1 px-4">
-                        
-                                <div class="flex space-between align-start pt-4">
-                                    <h2 class="normal-weight display lower " style="line-height:1;">{{ project.title }}</h2>
-                                    {% if project.featured %}
-                                        <div>
-                                            <span class="card__tag white-text">FEATURED</span>
-                                        </div>
-                                    {% else %}
-                            
-                                        <div>
-                                            <span class="card__tag alt caps">{{ project.type or 'Residential' }}</span>
-                                        </div>
-                                    {% endif %}
-                                </div>
-                            
-                                
-                                <p class="pb-2 pt-3" style="font-size:.95rem; line-height:1.4; letter-spacing: .03em; word-spacing: .1rem;">{{ project.short_desc }}</p>
-                                <div class="pb-2">
-                                    <span class="caps spaced-text small-text gold-text" >Learn More</span>
-                                </div>    
-                            </div>
-                        </a>
-                    </div>
                 </div>
-                <div class="flex col align-center gold-text justify-center sm-hide">
-                    <div class="flex g-2 align-center">
-                        {% for service in project.services %}
-                            {{ service.svg|safe }}
-                        {% endfor %}
-
-                    </div>
-                    <span class="small-text spacedish-text caps semi-bold">{{ project.completed_at.strftime("%B, %Y") }}</span>
-                </div>
+            
+                {% endfor %}
             </div>
-            {% endfor %}
         </div>
         <div class="content full-width center mt-6">
             <nav class="pagination">
