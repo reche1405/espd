@@ -30,10 +30,14 @@
                 <div class="">
                     <h3 class="small-text spaced-text gold-text semi-bold caps">About the Project</h3>
                     <h2 class="display ink-text lower semilarge-text  pt-1">Project Brief</h2>
+                    <div class="title-underline my-4"></div>
+
                     <p class="ink-text my-6 ">{{ project.short_desc }}</p>
 
 
                     <h2 class="display ink-text lower semilarge-text">Project Writeup</h2>
+                    <div class="title-underline my-4"></div>
+
                     {% set paras = project.desc.split('\n') %}
                     <div class="my-6">
                         <p class="ink-text pb-3">

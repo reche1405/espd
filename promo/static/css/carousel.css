@@ -26,7 +26,7 @@ body:has(.carousel) {
         .carousel {
             position: relative;
             overflow: hidden;
-            background: #767782;
+            background: linear-gradient(-64deg, #a4a4a455, #b3b3b355, #b0b0b055, #bababa55, #b3b3b355, #a4a4a455);
             border-radius: .75rem;
             aspect-ratio: 12 / 16;
             min-height:calc(100svh - 6rem);
@@ -222,14 +222,14 @@ body:has(.carousel) {
             position: absolute;
             top: 50%;
             transform: translateY(-50%);
-            background: rgba(11, 22, 35, .3);;
-            color: #9a7441;;
+            background: rgba(11, 22, 35, .1);;
+            color: #f4f8ff;;
             border: none;
-            width: 30px;
-            height: 30px;
+            width: 50px;
+            height: 50px;
             border-radius: 50%;
             cursor: pointer;
-            font-size: 1.5rem;
+            font-size: 1.7rem;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -240,7 +240,7 @@ body:has(.carousel) {
         }
 
         .nav-arrow:hover {
-            background: rgba(255, 107, 107, 0.9);
+            background: color-mix(in srgb, var(--color-ink-soft) 70%, transparent 30%);
             transform: translateY(-50%) scale(1.1);
         }
 

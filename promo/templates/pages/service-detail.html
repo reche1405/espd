@@ -26,12 +26,15 @@
     <section class="pale py-6">
         <div class="grid content pt-4 g-6 col-2--left">
             <div class="sm-p-3">
-                <div class="sticky-top">
+                <div class="">
                     <span class="small-text spaced-text gold-text semi-bold caps">In detail</span>
                     <h2 class="display lower semilarge-text">What we do</h2>
+                    <div class="title-underline my-4"></div>
 
                     <p class="my-4 ">{{ service.desc }}</p>
                     <h2 class="display lower semilarge-text">Why we do it</h2>
+                    <div class="title-underline my-4"></div>
+
                     <div class="my-4">
                         {% for benefit in service.benefits_list.items %}
                         <div class="flex row center-y mb-3 g-3 py-1">

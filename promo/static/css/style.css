@@ -507,6 +507,12 @@ header .nav-logo, .mobile-menu .nav-logo {
 .wrap-pretty {
     text-wrap: balance;
 }
+
+.title-underline {
+    background-color: #cfcfcf55;
+    width:100%;
+    height:1px;
+}
 /* END TEXT */
 
 .error-page {
