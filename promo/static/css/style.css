@@ -1485,14 +1485,14 @@ section:has(div.slider.light) ~ .breadcrumbs {
         grid-template-columns: 1fr 1fr;
     }
 
-    .hero__body p:not(.review) {
+    .hero__body p:not(.review, .welcome-sub) {
         padding-right:1.5rem;
     }
     .welcome {
         padding-top:1rem;
     }
     .welcome-sub {
-        padding-inline:1rem !important;
+        padding-inline:1.3rem !important;
         padding-block: 5rem 0;
         margin-bottom:0;
     }
