@@ -31,7 +31,7 @@
             </div>
             <div style="position:relative;">
 
-                <div style="padding:1.5rem; border-radius:.5rem;  backdrop-filter: blur(2px); background-color:rgba(255,255,255,0.15); box-shadow: 0 0 1rem .5rem rgba(0,0,0,0.015);">
+                <div class="p-4 sm-p-3 mb-4" style="position:relative;  border-radius:.5rem;  backdrop-filter: blur(2px); background-color:rgba(255,255,255,0.15); box-shadow: 0 0 1rem .5rem rgba(0,0,0,0.015);">
                     <form method="POST" action="/contact">
                         {{form.csrf_token }}
                         <div class="grid col-2 g-3 pb-3">
@@ -73,7 +73,7 @@
         <div class="grid baby-ink col-4 g-3  pt-2 pb-4 px-2 hero-footer content">
             {% for item in why_espd.items  %}
                     
-                <div class="card ink animate-on-scroll  lg-transparent p-3 sm-p-0 hero-footer__card">
+                <div class="card ink animate-on-scroll  lg-transparent p-3 sm-p-1 hero-footer__card ">
                     <div style="flex-shrink:0;">
                         <svg width="40px" height="40px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path opacity="0.5" d="M22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C17.5228 2 22 6.47715 22 12Z" fill="#1C274C"/>
@@ -83,7 +83,7 @@
                     </div>
                     <div>
                     <span class="white-text caps  spacedish-text">★★★★★ </span>
-                    <p class="white-text"> {{item.subtext}} </p>
+                    <p class="white-text small-text sem-bold pb-2"> {{item.subtext}} </p>
                     </div>
                 </div>
             {% endfor %}
