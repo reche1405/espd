@@ -158,7 +158,7 @@ def service_location(s_slug, l_slug):
 def project_list():
     page_no = request.args.get('page')
     page_no = 1 if page_no is  None else int(page_no)
-    per_page = 3
+    per_page = 6
     project_count = max(1, Project.count())
     print(f"Project Count: {project_count}")
     _page_count = project_count / per_page
