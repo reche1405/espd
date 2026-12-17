@@ -50,41 +50,47 @@
                 </div>
             </div>
             <div class=" p-6 sm-p-0 sm-shadow-0 sm-transparent  mt-3">
-                <form method="POST" action="">
-                {{form.csrf_token }}
-                <div class="grid col-2 g-3 pb-3">
-                    <div>
-                        <label class="spaced-text caps" for="name">{{form.name.label.text}}</label>
-                            {{form.name}}
-
-                    </div>
-                    <div>
-                        <label class="spaced-text caps" for="email">{{form.email.label.text}}</label>
-                        {{form.email}}
+                <form id="contact-form" method="POST" action="/contact">
+                        {{form.csrf_token }}
+                        <div class="grid col-2 g-3 pb-3">
+                            <div>
+                                <label class="spaced-text caps" for="name">{{form.name.label.text}}</label>
+                                    {{form.name}}
+                                <span class="small-text pt-1 field-error"> {% for err in form.name.errors %}{{ err }}{% endfor %}</span> 
+    
+                            </div>
+                            <div>
+                                <label class="spaced-text caps" for="email">{{form.email.label.text}}</label>
+                                {{form.email}}
+                                <span class="small-text pt-1 field-error"> {% for err in form.email.errors %}{{ err }}{% endfor %}</span> 
+                            </div>
+                        </div>
+                            <div>
+                                <label class="spaced-text caps" for="number">{{form.number.label.text}}</label>
+                                {{form.number}}
+                                <span class="small-text pt-1 field-error"> {% for err in form.number.errors %}{{ err }}{% endfor %}</span>
+                            </div>
+                            <div>
+                                <label class="spaced-text caps" for="message">{{form.message.label.text}}</label>
+                                {{form.message}}
+                                <span class="small-text pt-1 field-error"> {% for err in form.message.errors %}{{ err }}{% endfor %}</span>
+                            </div>
+                                
+                                {{form.recaptcha()}}
+                            <p class="small-text pt-2">Share a few details and we will be in touch within two business days.</p>
+                        <div class="grid col-2 g-6 mt-3">
+                            <div>
+                                
+                                <button role="submit" type="submit" class="cta primary form-submit" disabled>ENQUIRE NOW</button>
+                            </div>
+                        </div>
+                    </form>
+                    <div class="submit-spinner" hidden>
+                        <svg viewBox="0 0 50 50" >
+                            <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="90 150" stroke-dashoffset="0"/>
+                        </svg>
                     </div>
                 </div>
-                    <label class="spaced-text caps" for="number">{{form.number.label.text}}</label>
-                    {{form.number}}
-
-                    <label class="spaced-text caps" for="message">{{form.message.label.text}}</label>
-                    {{form.message}}
-
-                    {{form.recaptcha()}}
-
-                    <p class="small-text pt-2">Share a few details and we will be in touch within two business days.</p>
-                <div class="grid col-2 g-6 mt-3">
-                    <div>
-                        
-                        <button role="submit" class="cta primary">ENQUIRE NOW</button>
-                    </div>
-                </div>
-            </form>
-            <div class="spinner" hidden>
-                <svg viewBox="0 0 50 50" >
-                    <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="90 150" stroke-dashoffset="0"/>
-                </svg>
-            </div>
-            </div>
             </div>
         </div>
     </section>

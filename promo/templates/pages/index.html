@@ -1,7 +1,7 @@
 {% extends 'base.html' %}
    {% block hero %}
      
-   
+   {#
     <section class="hero">
         <div class="slider light">
 
@@ -32,34 +32,42 @@
             <div style="position:relative;">
 
                 <div class="p-4 sm-p-0 sm-transparent mb-4" style="position:relative;  border-radius:.5rem;  backdrop-filter: blur(2px); background-color:rgba(255,255,255,0.15); box-shadow: 0 0 1rem .5rem rgba(0,0,0,0.015);">
-                    <form method="POST" action="/contact">
+                    <form id="contact-form" method="POST" action="/contact">
                         {{form.csrf_token }}
                         <div class="grid col-2 g-3 pb-3">
                             <div>
                                 <label class="spaced-text caps" for="name">{{form.name.label.text}}</label>
                                     {{form.name}}
+                                <span class="small-text pt-1 field-error"> {% for err in form.name.errors %}{{ err }}{% endfor %}</span> 
     
                             </div>
                             <div>
                                 <label class="spaced-text caps" for="email">{{form.email.label.text}}</label>
                                 {{form.email}}
+                                <span class="small-text pt-1 field-error"> {% for err in form.email.errors %}{{ err }}{% endfor %}</span> 
                             </div>
                         </div>
-                            <label class="spaced-text caps" for="number">{{form.number.label.text}}</label>
-                            {{form.number}}
-    
-                            <label class="spaced-text caps" for="message">{{form.message.label.text}}</label>
-                            {{form.message}}
-                            {{form.recaptcha()}}
+                            <div>
+                                <label class="spaced-text caps" for="number">{{form.number.label.text}}</label>
+                                {{form.number}}
+                                <span class="small-text pt-1 field-error"> {% for err in form.number.errors %}{{ err }}{% endfor %}</span>
+                            </div>
+                            <div>
+                                <label class="spaced-text caps" for="message">{{form.message.label.text}}</label>
+                                {{form.message}}
+                                <span class="small-text pt-1 field-error"> {% for err in form.message.errors %}{{ err }}{% endfor %}</span>
+                            </div>
+                                
+                                {{form.recaptcha()}}
                             <p class="small-text pt-2">Share a few details and we will be in touch within two business days.</p>
                         <div class="grid col-2 g-6 mt-3">
                             <div>
                                 
-                                <button role="submit" class="cta primary">ENQUIRE NOW</button>
+                                <button role="submit" type="submit" class="cta primary form-submit" disabled>ENQUIRE NOW</button>
                             </div>
                         </div>
                     </form>
-                    <div class="spinner" hidden>
+                    <div class="submit-spinner" hidden>
                         <svg viewBox="0 0 50 50" >
                             <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-dasharray="90 150" stroke-dashoffset="0"/>
                         </svg>
@@ -89,7 +97,39 @@
             {% endfor %}
         </div>
     </section>
+    #}
 
+    <section class="hero">
+        <svg id="house-svg" width="100%" height="100%" viewBox="0 0 508 338.66671" version="1.1" id="svg1" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg">
+            <defs id="defs1">   
+                <pattern id="minor-grid" width="8" height="8" patternUnits="userSpaceOnUse">
+                    <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#dbeafe55" stroke-width="0.5" />
+                </pattern>
+
+                <!-- Major grid: 80x80 units (10x10 minor cells) -->
+                <pattern id="major-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                <rect width="40" height="40" fill="none" />
+                <rect width="40" height="40" fill="url(#minor-grid)" />
+                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#93c5fd22" stroke-width="1" />
+                </pattern></defs>
+    <rect width="100%" height="100%" fill="url(#major-grid)" />
+    <g id="layer1" transform="translate(-732.30633,-109.00416)"><g id="g66" transform="matrix(0.70535166,0,0,0.70535166,-462.58695,8.5645782)" style="stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1"><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1823.4582,370.92829 120.2044,46.30444 15.9026,-2.61924 -0.1871,-8.04481 23.5732,-3.08695 v -6.26748 l -39.7564,6.82874 -117.5185,-38.65758 84.9651,-0.44395 146.8646,18.70887 133.4021,-25.2607 43.3032,2.34233 -72.8711,36.57585 -32.4599,-4.20952 -0.093,5.42557 17.2121,2.15154 -0.093,6.08036 14.4058,2.61924 74.4613,-44.99481 v -3.74177" id="path36" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1909.0451,364.945 -0.01,-32.23563 -11.9062,-1.05834 0.1323,-49.74166 168.275,-77.25834 120.3854,84.40209 -0.7938,43.39166 -15.7427,1.5875 0.1323,28.70729" id="path37" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1900.2346,291.20188 163.7157,-66.31022 117.475,69.85 -0.5292,29.63333 -118.5333,-28.575 -162.1909,27.8474 z" id="path38" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1897.1238,329.76879 c 0,0 163.2549,-18.33469 168.8676,-17.96052 5.6127,0.37418 118.5479,20.20558 118.5479,20.20558 v 0" id="path39" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2171.3711,321.72916 0.7937,-25.4 -11.1125,-4.7625 v 28.575" id="path40" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2169.5722,334.44875 -108.1372,-14.40857 -150.4193,12.72203 h -1.5915" id="path41" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2060.1253,320.60144 -0.018,62.67469 h 0.3979" id="path42" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1943.9433,416.95212 121.9818,47.89468 93.1702,-54.25572" id="path43" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1958.5362,414.33287 106.5506,34.17327 80.752,-41.68037" id="path44" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1959.2414,406.66041 105.907,31.36996 80.8723,-37.32309" id="path45" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1982.9981,403.55187 82.3985,22.19993 63.5774,-26.9473 v 0" id="path46" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1982.9981,397.20186 81.4464,19.61808 64.3892,-23.6171" id="path47" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2160.1263,408.51249 0.7938,-11.50938" id="path48" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2065.1847,425.64209 0.011,-8.39863" id="path49" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2065.1196,448.32767 0.031,-10.38242" id="path50" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1943.0546,404.13652 -0.049,12.9559" id="path51" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2161.4338,285.70941 -50.6074,-29.56001 -5.2385,-1.21608 -2.1515,1.59025 -0.088,48.26888" id="path52" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1931.4083,364.72227 0.036,-30.27627 74.0515,-5.79975 0.094,44.27486 z" id="path53" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2008.8631,328.45917 -0.1872,44.80401 28.6332,3.01245 -0.1729,-49.81965 z" id="path54" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2041.7906,321.70257 -0.014,59.69328" id="path55" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2097.8169,303.6052 v -46.30208 l -12.8307,-7.67292 -0.2615,51.06458" id="path56" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1927.7837,318.92927 0.038,-22.56662 14.2875,-4.13453 v 24.07708 h 0.1658" id="path58" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1945.284,315.37916 6e-4,-24.20938 34.925,-10.45104 0.6615,28.97188" id="path59" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1984.0738,309.28258 -1.029,-29.56001 37.6984,-10.85114 0.5613,33.7695" id="path60" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2023.8301,301.70549 v -34.05014 l 60.8039,-18.1476" id="path61" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1924.581,319.38537 v -25.07315 l -24.3216,-2.70952" id="path62" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2102.1144,285.51649 -38.0602,-13.37101 -163.7487,40.58784" id="path63" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2124.8044,376.49791 63.5134,-14.05641 26.7229,1.10186 -39.952,18.4773 z" id="path64" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 2006.9922,392.63058 -23.199,4.30303 v 0" id="path65" /><path style="fill:none;stroke:#0b5ba0;stroke-width:0.85064;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 1924.7794,294.21249 161.1313,-48.15417 17.1979,8.99584 v 0" id="path66" /></g><path style="fill:none;stroke:#0b5ba0;stroke-width:0.6;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill" d="m 897.49217,242.82948 -0.16302,24.41507" id="path67" /></g></svg>
+        <div class="text-center mb-3">
+            <h1 class="" style="font-weight:900; color:var(--color-ink); font-size:3.5rem; line-height:1.2; max-width:15ch; margin-inline:auto;">Homes that feel <span style="color:var(--color-ink-soft);">crafted.</span></h1>
+            <div class="py-3">
+                <span class="animate-on-scroll  spaced-text soft-text semi-bold caps mx-auto" style="max-width:30ch; display:block;">East Sussex Property Developments</span>
+            </div>
+            <div class="py-3 flex justify-center md-hide lg-hide">
+                <div>
+                <ul class="glass-badge md-hide ">
+                    <li>Accredited Team</li>
+                    <li>100+ Projects in East Sussex</li>
+                    <li>Free Consultations</li>
+                </ul>
+            </div>
+            </div>
+        </div>
+    </section>
     {% endblock hero %}
     {% block breadcrumbs %}{% endblock breadcrumbs %}
     {% block main %}
@@ -170,10 +210,10 @@
         </div>
     </section>
 
-    <section class="pale pt-4">
-        <div class="grid content py-6 sm-py-3 g-6 sm-g-3 align-center">
+    <section class="pale pt-4 no-pad">
+        <div class="grid content py-6 sm-p-3 g-6 sm-g-3 align-center">
             <div class="text-section">
-                <div class="sticky-top">
+                <div class="">
                     <h2 class="display lower text-center large-text">
                         Portfolio
                     </h2>
@@ -186,7 +226,9 @@
                    
             </div>
         </div>
-        <div style="width: 100%; position:relative; overflow-x:scroll;">
+        <div class="grid col-2">
+            <div></div>
+        <div class="sm-p-3" style="position:relative; overflow-x:scroll;">
             <div class="home-portfolio__scroller">
                 <div class="grid py-4 sm-py-2 g-4 sm-g-3 mb-6 home-portfolio__grid">
                     {% for project in projects%}
@@ -244,6 +286,7 @@
                 </div>
             </div>
         </div>
+    </div>
     </section>
     
    
@@ -284,14 +327,44 @@
     {% block extra_scripts %}
     <script src="/static/js/fs-fade.js" defer></script>
     <script>
-        const carousel = new FsFadeCarousel(document.getElementById('bg-carousel'), {
-    images: [
-      '/generated/image-1.jpg',
-      '/generated/image-2.jpg'
-    ],
-    interval: 6000,
-    fadeDuration: 1200
-  });
+document.addEventListener("DOMContentLoaded", () => {
+  const svg = document.getElementById("house-svg");
+  // Select paths, lines, polylines, and polygons
+  const elements = svg.querySelectorAll("g path, g line, g polyline, g polygon");
+  
+  const INTERVAL_TIME = 2500; // Time in ms before drawing the next property/cycle
+  const DRAW_DURATION = 6000; // Duration of the draw animation in ms
+  const PAD_TIME = 2000; // Time in ms to wait before starting the next draw cycle
+
+  function animateDraw() {
+    elements.forEach((el, index) => {
+      const length = el.getTotalLength();
+      
+      // 1. Instantly reset dashes to hidden
+      el.style.transition = "none";
+      el.style.strokeDasharray = length;
+      el.style.strokeDashoffset = length;
+      
+      // Force a reflow so the browser registers the reset
+      el.getBoundingClientRect();
+      
+      // 2. Add staggered delay so paths draw in sequence (structural foundation to details)
+      // Or remove index * 10 if you want them all drawing simultaneously
+      const staggerDelay = index * 120; // 12ms delay between each line
+      
+      el.style.transition = `stroke-dashoffset ${DRAW_DURATION}ms cubic-bezier(0.25, 1, 0.5, 1) ${staggerDelay}ms`;
+      el.style.strokeDashoffset = "0";
+    });
+  }
+
+  // Initial draw on load
+  animateDraw();
+
+  // Cycle interval (e.g., if you cycle different styles or redraw)
+  setInterval(() => {
+    animateDraw();
+  }, INTERVAL_TIME + DRAW_DURATION + PAD_TIME);
+});
 </script>
     {% endblock extra_scripts %}
    

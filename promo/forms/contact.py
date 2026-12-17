@@ -15,7 +15,10 @@ class ContactForm(Form):
         ], 
         render_kw= {
             "placeholder" : "",
-            "class" : ""
+            "required" : "true",
+            "autocapitalize" : "words",
+            "minlength" : "3", 
+            "maxlength" : "25" 
         }
     )
     email = EmailField(
@@ -25,7 +28,9 @@ class ContactForm(Form):
         ], 
         render_kw= {
             "placeholder" : "",
-            "class" : ""
+            "class" : "",
+            "required" : "true",
+            "autocapitalize" : "none"
         }
     )
     number = TelField(
@@ -35,7 +40,11 @@ class ContactForm(Form):
         ],
         render_kw= {
             "placeholder" : "",
-            "class" : " mb-3"
+            "class" : " mb-3",
+            "required" : "true",
+            "minlength" : "11", 
+            "maxlength" : "15"
+
         }
     )
     message = TextAreaField(
@@ -45,6 +54,7 @@ class ContactForm(Form):
         ],
         render_kw= {
             "placeholder" : "",
-            "class" : ""
+            "class" : "",
+            "required" : "true"
         })
     recaptcha = RecaptchaField()
