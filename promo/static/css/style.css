@@ -385,6 +385,7 @@ header {
             content: '';
             position: absolute;
             left:25%; 
+            bottom:-.25rem;
             width:50%;
             height: 2px;
             background-color: var(--color-ink);
